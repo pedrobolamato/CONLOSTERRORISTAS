@@ -1,139 +1,27 @@
-SITUAÇÕES 30/11/26
+SITUAÇÕES 01/12/26
 Nome: SABRINA ALMEIDA
 Frequência: Semanal
 Valor contrato: 800
-Valor a receber: 12765
+Valor a receber: 12865
 Vencimento: 09/08/26
-Dias vencidos: 113
+Dias vencidos: 114
 Data de registro: 08/07/26
 Cliente de: Águia
 Juros: 26.875%
 Vezes pago: 3
 Total pago: 645
-Multa quitação: 11750
+Multa quitação: 11850
 Valor juros: 215
-Multa pagamento atual: 3570
-Pagamento esperado: 7225
+Multa pagamento atual: 3610
+Pagamento esperado: 7265
 
 Nome: RÔMULO TINOCO CORDEIRO FERNANDES
 Frequência: Semanal
 Valor contrato: 1000
 Valor a receber: 1000
 Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 02/07/26
-Cliente de: Águia
-Parcelas: 4
-Parcelas pagas: 0
-Total pago: 0
-Em aberto: 1000
-Valor parcela: 250
-Multa pagamento atual: 40
-Pagamento esperado: 290
-
-Nome: LEONIDIA PIRES LOPES
-Frequência: Semanal
-Valor contrato: 1000
-Valor a receber: 14720
-Vencimento: 18/07/26
-Dias vencidos: 135
-Data de registro: 02/07/26
-Cliente de: Águia
-Juros: 27%
-Vezes pago: 1
-Total pago: 270
-Multa quitação: 13450
-Valor juros: 270
-Multa pagamento atual: 3960
-Pagamento esperado: 9360
-
-Nome: KELLY ANNE DOS SANTOS COSTA
-Frequência: Semanal
-Valor contrato: 1000
-Valor a receber: 1750
-Vencimento: 02/08/26
-Dias vencidos: 120
-Data de registro: 03/07/26
-Cliente de: Águia
-Parcelas: 5
-Parcelas pagas: 0
-Total pago: 0
-Em aberto: 1750
-Valor parcela: 350
-Multa pagamento atual: 3700
-Pagamento esperado: 10000
-
-Nome: LEONIDIA PIRES LOPES
-Frequência: Diária
-Valor contrato: 1000
-Valor a receber: 1862
-Vencimento: 20/07/26
-Dias vencidos: 114
-Data de registro: 03/07/26
-Cliente de: Águia
-Parcelas: 286
-Parcelas pagas: 3
-Total pago: 294
-Em aberto: 1862
-Valor parcela: 98
-Multa pagamento atual: 60
-Pagamento esperado: 11330
-
-Nome: KARINE TAYNÁ REBELO REGO
-Frequência: Semanal
-Valor contrato: 1000
-Valor a receber: 1269
-Vencimento: 02/08/26
-Dias vencidos: 120
-Data de registro: 06/07/26
-Cliente de: Águia
-Parcelas: 3
-Parcelas pagas: 0
-Total pago: 0
-Em aberto: 1269
-Valor parcela: 423
-Multa pagamento atual: 3700
-Pagamento esperado: 11314
-
-Nome: KATALEN KAREN DOS REIS TAVARES
-Frequência: Diária
-Valor contrato: 800
-Valor a receber: 950
-Vencimento: 07/09/26
-Dias vencidos: 72
-Data de registro: 06/07/26
-Cliente de: Águia
-Parcelas: 189
-Parcelas pagas: 4
-Total pago: 200
-Em aberto: 950
-Valor parcela: 50
-Multa pagamento atual: 60
-Pagamento esperado: 3710
-
-Nome: FRANCISCO PAULO DOROTEU DOS SANTOS
-Frequência: Semanal
-Valor contrato: 1000
-Valor a receber: 15420
-Vencimento: 11/07/26
-Dias vencidos: 142
-Data de registro: 02/07/26
-Cliente de: Águia
-Juros: 27%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 14150
-Valor juros: 270
-Multa pagamento atual: 4065
-Pagamento esperado: 9735
-
-Nome: ELIZA CRISTINA MARCOLINO DE OLIVEIRA
-Frequência: Semanal
-Valor contrato: 739
-Valor a receber: 1000
-Vencimento: 29/11/26
 Dias vencidos: 1
-Data de registro: 07/07/26
+Data de registro: 02/07/26
 Cliente de: Águia
 Parcelas: 4
 Parcelas pagas: 0
@@ -143,12 +31,108 @@ Valor parcela: 250
 Multa pagamento atual: 80
 Pagamento esperado: 330
 
+Nome: LEONIDIA PIRES LOPES
+Frequência: Semanal
+Valor contrato: 1000
+Valor a receber: 14820
+Vencimento: 18/07/26
+Dias vencidos: 136
+Data de registro: 02/07/26
+Cliente de: Águia
+Juros: 27%
+Vezes pago: 1
+Total pago: 270
+Multa quitação: 13550
+Valor juros: 270
+Multa pagamento atual: 4000
+Pagamento esperado: 9400
+
+Nome: KELLY ANNE DOS SANTOS COSTA
+Frequência: Semanal
+Valor contrato: 1000
+Valor a receber: 1750
+Vencimento: 02/08/26
+Dias vencidos: 121
+Data de registro: 03/07/26
+Cliente de: Águia
+Parcelas: 5
+Parcelas pagas: 0
+Total pago: 0
+Em aberto: 1750
+Valor parcela: 350
+Multa pagamento atual: 3740
+Pagamento esperado: 10040
+
+Nome: LEONIDIA PIRES LOPES
+Frequência: Diária
+Valor contrato: 1000
+Valor a receber: 1862
+Vencimento: 20/07/26
+Dias vencidos: 115
+Data de registro: 03/07/26
+Cliente de: Águia
+Parcelas: 288
+Parcelas pagas: 3
+Total pago: 294
+Em aberto: 1862
+Valor parcela: 98
+Multa pagamento atual: 60
+Pagamento esperado: 11428
+
+Nome: KARINE TAYNÁ REBELO REGO
+Frequência: Semanal
+Valor contrato: 1000
+Valor a receber: 1269
+Vencimento: 02/08/26
+Dias vencidos: 121
+Data de registro: 06/07/26
+Cliente de: Águia
+Parcelas: 3
+Parcelas pagas: 0
+Total pago: 0
+Em aberto: 1269
+Valor parcela: 423
+Multa pagamento atual: 3740
+Pagamento esperado: 11354
+
+Nome: KATALEN KAREN DOS REIS TAVARES
+Frequência: Diária
+Valor contrato: 800
+Valor a receber: 950
+Vencimento: 07/09/26
+Dias vencidos: 73
+Data de registro: 06/07/26
+Cliente de: Águia
+Parcelas: 191
+Parcelas pagas: 4
+Total pago: 200
+Em aberto: 950
+Valor parcela: 50
+Multa pagamento atual: 60
+Pagamento esperado: 3760
+
+Nome: FRANCISCO PAULO DOROTEU DOS SANTOS
+Frequência: Semanal
+Valor contrato: 1000
+Valor a receber: 15520
+Vencimento: 11/07/26
+Dias vencidos: 143
+Data de registro: 02/07/26
+Cliente de: Águia
+Juros: 27%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 14250
+Valor juros: 270
+Multa pagamento atual: 4105
+Pagamento esperado: 9775
+
 Nome: ALEXSANDRO DO NASCIMENTO RIBEIRO
 Frequência: Semanal
 Valor contrato: 900
 Valor a receber: 1250
 Vencimento: 06/12/26
-Dias vencidos: -6
+Dias vencidos: -5
 Data de registro: 07/07/26
 Cliente de: Águia
 Parcelas: 5
@@ -159,28 +143,44 @@ Valor parcela: 250
 Multa pagamento atual: 0
 Pagamento esperado: 250
 
+Nome: ELIZA CRISTINA MARCOLINO DE OLIVEIRA
+Frequência: Semanal
+Valor contrato: 739
+Valor a receber: 1000
+Vencimento: 29/11/26
+Dias vencidos: 2
+Data de registro: 07/07/26
+Cliente de: Águia
+Parcelas: 4
+Parcelas pagas: 0
+Total pago: 0
+Em aberto: 1000
+Valor parcela: 250
+Multa pagamento atual: 120
+Pagamento esperado: 370
+
 Nome: ELIAS MARCOLINO DE OLIVEIRA
 Frequência: Semanal
 Valor contrato: 500
-Valor a receber: 11590
+Valor a receber: 11690
 Vencimento: 13/08/26
-Dias vencidos: 109
+Dias vencidos: 110
 Data de registro: 21/07/26
 Cliente de: Águia
 Juros: 28%
 Vezes pago: 2
 Total pago: 280
-Multa quitação: 10950
+Multa quitação: 11050
 Valor juros: 140
-Multa pagamento atual: 3520
-Pagamento esperado: 5760
+Multa pagamento atual: 3560
+Pagamento esperado: 5800
 
 Nome: SAMUEL BRANDÃO DA COSTA
 Frequência: Semanal
 Valor contrato: 800
 Valor a receber: 750
 Vencimento: 15/09/26
-Dias vencidos: 76
+Dias vencidos: 77
 Data de registro: 22/07/26
 Cliente de: Águia
 Parcelas: 5
@@ -188,15 +188,15 @@ Parcelas pagas: 2
 Total pago: 500
 Em aberto: 750
 Valor parcela: 250
-Multa pagamento atual: 2686
-Pagamento esperado: 5436
+Multa pagamento atual: 2726
+Pagamento esperado: 5726
 
 Nome: SUZIANY MONTEIRO DA SILVA
 Frequência: Mensal
 Valor contrato: 800
 Valor a receber: 1500
 Vencimento: 06/12/26
-Dias vencidos: -6
+Dias vencidos: -5
 Data de registro: 22/07/26
 Cliente de: Águia
 Parcelas: 6
@@ -212,7 +212,7 @@ Frequência: Semanal
 Valor contrato: 1000
 Valor a receber: 2000
 Vencimento: 24/11/26
-Dias vencidos: 6
+Dias vencidos: 7
 Data de registro: 13/07/26
 Cliente de: Águia
 Parcelas: 10
@@ -220,15 +220,15 @@ Parcelas pagas: 0
 Total pago: 0
 Em aberto: 2000
 Valor parcela: 200
-Multa pagamento atual: 400
-Pagamento esperado: 600
+Multa pagamento atual: 440
+Pagamento esperado: 840
 
 Nome: CLARA HORTENCIA DE QUEIROZ RODRIGUES
 Frequência: Personalizado
 Valor contrato: 700
 Valor a receber: 1290
 Vencimento: 16/09/26
-Dias vencidos: 75
+Dias vencidos: 76
 Data de registro: 16/07/26
 Cliente de: Águia
 Juros: 27.14286%
@@ -242,41 +242,41 @@ Pagamento esperado: 550
 Nome: CAMILA DE SOUZA BENTES
 Frequência: Semanal
 Valor contrato: 2000
-Valor a receber: 14440
+Valor a receber: 14540
 Vencimento: 05/08/26
-Dias vencidos: 117
+Dias vencidos: 118
 Data de registro: 06/07/26
 Cliente de: Águia
 Juros: 27%
 Vezes pago: 0
 Total pago: 0
-Multa quitação: 11900
+Multa quitação: 12000
 Valor juros: 540
-Multa pagamento atual: 3762
-Pagamento esperado: 12942
+Multa pagamento atual: 3802
+Pagamento esperado: 12982
 
 Nome: JULIANA CAMPELO DE SOUZA
 Frequência: Semanal
 Valor contrato: 940
-Valor a receber: 12544
+Valor a receber: 12644
 Vencimento: 17/08/26
-Dias vencidos: 105
+Dias vencidos: 106
 Data de registro: 07/07/26
 Cliente de: Águia
 Juros: 27%
 Vezes pago: 4
 Total pago: 1016
-Multa quitação: 11350
+Multa quitação: 11450
 Valor juros: 254
-Multa pagamento atual: 3620
-Pagamento esperado: 7684
+Multa pagamento atual: 3660
+Pagamento esperado: 7724
 
 Nome: GRAZIELA VASCONCELOS DE OLIVEIRA
 Frequência: Semanal
 Valor contrato: 1000
 Valor a receber: 1360
 Vencimento: 13/08/26
-Dias vencidos: 109
+Dias vencidos: 110
 Data de registro: 01/07/26
 Cliente de: Águia
 Parcelas: 4
@@ -284,15 +284,15 @@ Parcelas pagas: 0
 Total pago: 0
 Em aberto: 1360
 Valor parcela: 340
-Multa pagamento atual: 3500
-Pagamento esperado: 8940
+Multa pagamento atual: 3540
+Pagamento esperado: 8980
 
 Nome: LUANA CASTRO REIS
 Frequência: Personalizado
 Valor contrato: 1000
 Valor a receber: 1270
 Vencimento: 20/11/26
-Dias vencidos: 10
+Dias vencidos: 11
 Data de registro: 14/07/26
 Cliente de: Águia
 Juros: 27%
@@ -308,7 +308,7 @@ Frequência: Semanal
 Valor contrato: 500
 Valor a receber: 1750
 Vencimento: 27/08/26
-Dias vencidos: 95
+Dias vencidos: 96
 Data de registro: 14/07/26
 Cliente de: Águia
 Parcelas: 8
@@ -316,15 +316,15 @@ Parcelas pagas: 1
 Total pago: 250
 Em aberto: 1750
 Valor parcela: 250
-Multa pagamento atual: 3200
-Pagamento esperado: 6700
+Multa pagamento atual: 3240
+Pagamento esperado: 6740
 
 Nome: TAIZA VITOR DA SILVA
 Frequência: Semanal
 Valor contrato: 2000
 Valor a receber: 2500
 Vencimento: 19/09/26
-Dias vencidos: 72
+Dias vencidos: 73
 Data de registro: 14/07/26
 Cliente de: Águia
 Parcelas: 10
@@ -332,207 +332,15 @@ Parcelas pagas: 0
 Total pago: 0
 Em aberto: 2500
 Valor parcela: 250
-Multa pagamento atual: 2740
-Pagamento esperado: 5490
-
-Nome: RICARDO VASCONCELOS DO NASCIMENTO
-Frequência: Semanal
-Valor contrato: 1000
-Valor a receber: 1200
-Vencimento: 22/11/26
-Dias vencidos: 8
-Data de registro: 06/10/26
-Cliente de: Apexis
-Parcelas: 10
-Parcelas pagas: 4
-Total pago: 800
-Em aberto: 1200
-Valor parcela: 200
-Multa pagamento atual: 360
-Pagamento esperado: 760
-
-Nome: RAIANE DE SOUSA SILVA
-Frequência: Quinzenal
-Valor contrato: 1000
-Valor a receber: 1360
-Vencimento: 02/12/26
-Dias vencidos: -2
-Data de registro: 03/10/26
-Cliente de: Apexis
-Juros: 36%
-Vezes pago: 3
-Total pago: 1080
-Multa quitação: 0
-Valor juros: 360
-Multa pagamento atual: 0
-Pagamento esperado: 360
-
-Nome: RAFAEL SILVA PINHEIRO
-Frequência: Semanal
-Valor contrato: 483
-Valor a receber: 15409
-Vencimento: 12/07/26
-Dias vencidos: 141
-Data de registro: 20/05/26
-Cliente de: Apexis
-Juros: 26.1%
-Vezes pago: 6
-Total pago: 756
-Multa quitação: 14800
-Valor juros: 126
-Multa pagamento atual: 4015
-Pagamento esperado: 6661
-
-Nome: JOELMA MANGABEIRA CRUZ
-Frequência: Semanal
-Valor contrato: 500
-Valor a receber: 935
-Vencimento: 06/12/26
-Dias vencidos: -6
-Data de registro: 29/03/26
-Cliente de: Apexis
-Juros: 27%
-Vezes pago: 35
-Total pago: 4725
-Multa quitação: 300
-Valor juros: 135
-Multa pagamento atual: 0
-Pagamento esperado: 135
-
-Nome: Leudecea Araujo Dos Santos
-Frequência: Semanal
-Valor contrato: 459
-Valor a receber: 1177
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 02/02/26
-Cliente de: Apexis
-Juros: 25.8%
-Vezes pago: 39
-Total pago: 4602
-Multa quitação: 600
-Valor juros: 118
-Multa pagamento atual: 0
-Pagamento esperado: 118
-
-Nome: JANER CARNEIRO LIMA
-Frequência: Semanal
-Valor contrato: 600
-Valor a receber: 1400
-Vencimento: 27/11/26
-Dias vencidos: 3
-Data de registro: 21/05/26
-Cliente de: Apexis
-Parcelas: 8
-Parcelas pagas: 1
-Total pago: 200
-Em aberto: 1400
-Valor parcela: 200
-Multa pagamento atual: 200
-Pagamento esperado: 400
-
-Nome: MOACIR MIGUEL DE LIMA JUNIOR
-Frequência: Mensal
-Valor contrato: 700
-Valor a receber: 66000
-Vencimento: 11/09/26
-Dias vencidos: 80
-Data de registro: 16/05/26
-Cliente de: Apexis
-Parcelas: 15
-Parcelas pagas: 0
-Total pago: 0
-Em aberto: 66000
-Valor parcela: 4400
-Multa pagamento atual: 3480
-Pagamento esperado: 16680
-
-Nome: MARCELO MARTINS DE LIMA  CAMBARA
-Frequência: Semanal
-Valor contrato: 1470
-Valor a receber: 500
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 18/05/26
-Cliente de: Apexis
-Parcelas: 12
-Parcelas pagas: 10
-Total pago: 2500
-Em aberto: 500
-Valor parcela: 250
-Multa pagamento atual: 0
-Pagamento esperado: 250
-
-Nome: GERSON RODRIGUES DA SILVA
-Frequência: Semanal
-Valor contrato: 600
-Valor a receber: 1008
-Vencimento: 03/12/26
-Dias vencidos: -3
-Data de registro: 04/06/26
-Cliente de: Apexis
-Juros: 26.32%
-Vezes pago: 24
-Total pago: 3792
-Multa quitação: 250
-Valor juros: 158
-Multa pagamento atual: 0
-Pagamento esperado: 158
-
-Nome: MARCOS FELIPE OLIVEIRA DA SILVA_
-Frequência: Semanal
-Valor contrato: 1200
-Valor a receber: 1512
-Vencimento: 05/12/26
-Dias vencidos: -5
-Data de registro: 26/09/26
-Cliente de: Apexis
-Juros: 26%
-Vezes pago: 9
-Total pago: 2808
-Multa quitação: 0
-Valor juros: 312
-Multa pagamento atual: 0
-Pagamento esperado: 312
-
-Nome: BRUCE WENDERSON NERES VIANA
-Frequência: Quinzenal
-Valor contrato: 833
-Valor a receber: 1133
-Vencimento: 06/12/26
-Dias vencidos: -6
-Data de registro: 07/10/26
-Cliente de: Apexis
-Juros: 36%
-Vezes pago: 3
-Total pago: 900
-Multa quitação: 0
-Valor juros: 300
-Multa pagamento atual: 0
-Pagamento esperado: 300
-
-Nome: MARKSON DIEMY PACHECO
-Frequência: Semanal
-Valor contrato: 700
-Valor a receber: 1200
-Vencimento: 27/11/26
-Dias vencidos: 3
-Data de registro: 23/09/26
-Cliente de: Apexis
-Parcelas: 8
-Parcelas pagas: 2
-Total pago: 400
-Em aberto: 1200
-Valor parcela: 200
-Multa pagamento atual: 160
-Pagamento esperado: 360
+Multa pagamento atual: 2780
+Pagamento esperado: 5530
 
 Nome: WANDALLA DAPHANY DA SILVA ALCANTARA
 Frequência: Quinzenal
 Valor contrato: 438
 Valor a receber: 596
 Vencimento: 09/12/26
-Dias vencidos: -9
+Dias vencidos: -8
 Data de registro: 10/10/26
 Cliente de: Apexis
 Juros: 36%
@@ -543,12 +351,236 @@ Valor juros: 158
 Multa pagamento atual: 0
 Pagamento esperado: 158
 
+Nome: BRUCE WENDERSON NERES VIANA
+Frequência: Quinzenal
+Valor contrato: 833
+Valor a receber: 1133
+Vencimento: 06/12/26
+Dias vencidos: -5
+Data de registro: 07/10/26
+Cliente de: Apexis
+Juros: 36%
+Vezes pago: 3
+Total pago: 900
+Multa quitação: 0
+Valor juros: 300
+Multa pagamento atual: 0
+Pagamento esperado: 300
+
+Nome: RICARDO VASCONCELOS DO NASCIMENTO
+Frequência: Semanal
+Valor contrato: 1000
+Valor a receber: 1200
+Vencimento: 22/11/26
+Dias vencidos: 9
+Data de registro: 06/10/26
+Cliente de: Apexis
+Parcelas: 10
+Parcelas pagas: 4
+Total pago: 800
+Em aberto: 1200
+Valor parcela: 200
+Multa pagamento atual: 400
+Pagamento esperado: 800
+
+Nome: SILDEVAN DE SOUZA SANTOS
+Frequência: Semanal
+Valor contrato: 1000
+Valor a receber: 1260
+Vencimento: 04/12/26
+Dias vencidos: -3
+Data de registro: 28/08/26
+Cliente de: Apexis
+Juros: 26%
+Vezes pago: 13
+Total pago: 3380
+Multa quitação: 0
+Valor juros: 260
+Multa pagamento atual: 0
+Pagamento esperado: 260
+
+Nome: LETÍCIA FREIRE DE LIMA
+Frequência: Mensal
+Valor contrato: 3000
+Valor a receber: 10000
+Vencimento: 23/12/26
+Dias vencidos: -22
+Data de registro: 02/10/26
+Cliente de: Apexis
+Parcelas: 20
+Parcelas pagas: 0
+Total pago: 0
+Em aberto: 10000
+Valor parcela: 500
+Multa pagamento atual: 0
+Pagamento esperado: 500
+
+Nome: LUIZ EDUARDO SILVA
+Frequência: Semanal
+Valor contrato: 988
+Valor a receber: 500
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 30/03/26
+Cliente de: Apexis
+Parcelas: 18
+Parcelas pagas: 13
+Total pago: 1300
+Em aberto: 500
+Valor parcela: 100
+Multa pagamento atual: 0
+Pagamento esperado: 100
+
+Nome: Leudecea Araujo Dos Santos
+Frequência: Semanal
+Valor contrato: 459
+Valor a receber: 1177
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 02/02/26
+Cliente de: Apexis
+Juros: 25.8%
+Vezes pago: 39
+Total pago: 4602
+Multa quitação: 600
+Valor juros: 118
+Multa pagamento atual: 40
+Pagamento esperado: 158
+
+Nome: JANER CARNEIRO LIMA
+Frequência: Semanal
+Valor contrato: 600
+Valor a receber: 1400
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 21/05/26
+Cliente de: Apexis
+Parcelas: 8
+Parcelas pagas: 1
+Total pago: 200
+Em aberto: 1400
+Valor parcela: 200
+Multa pagamento atual: 110
+Pagamento esperado: 310
+
+Nome: MOACIR MIGUEL DE LIMA JUNIOR
+Frequência: Mensal
+Valor contrato: 700
+Valor a receber: 66000
+Vencimento: 11/09/26
+Dias vencidos: 81
+Data de registro: 16/05/26
+Cliente de: Apexis
+Parcelas: 15
+Parcelas pagas: 0
+Total pago: 0
+Em aberto: 66000
+Valor parcela: 4400
+Multa pagamento atual: 3520
+Pagamento esperado: 16720
+
+Nome: MARCELO MARTINS DE LIMA  CAMBARA
+Frequência: Semanal
+Valor contrato: 1470
+Valor a receber: 500
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 18/05/26
+Cliente de: Apexis
+Parcelas: 12
+Parcelas pagas: 10
+Total pago: 2500
+Em aberto: 500
+Valor parcela: 250
+Multa pagamento atual: 40
+Pagamento esperado: 290
+
+Nome: LUZINETE MENEZES MORAIS
+Frequência: Diária
+Valor contrato: 3000
+Valor a receber: 3150
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 17/12/25
+Cliente de: Apexis
+Parcelas: 171
+Parcelas pagas: 108
+Total pago: 5400
+Em aberto: 3150
+Valor parcela: 50
+Multa pagamento atual: 0
+Pagamento esperado: 50
+
+Nome: MARCOS FELIPE OLIVEIRA DA SILVA_
+Frequência: Semanal
+Valor contrato: 1200
+Valor a receber: 1512
+Vencimento: 05/12/26
+Dias vencidos: -4
+Data de registro: 26/09/26
+Cliente de: Apexis
+Juros: 26%
+Vezes pago: 9
+Total pago: 2808
+Multa quitação: 0
+Valor juros: 312
+Multa pagamento atual: 0
+Pagamento esperado: 312
+
+Nome: REGIS AGUIAR DA SILVA
+Frequência: Semanal
+Valor contrato: 500
+Valor a receber: 630
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 27/10/26
+Cliente de: Apexis
+Juros: 26%
+Vezes pago: 4
+Total pago: 520
+Multa quitação: 0
+Valor juros: 130
+Multa pagamento atual: 0
+Pagamento esperado: 130
+
+Nome: ANGELICA GOMES DAMASCENO
+Frequência: Mensal
+Valor contrato: 1000
+Valor a receber: 2960
+Vencimento: 13/11/26
+Dias vencidos: 18
+Data de registro: 23/09/26
+Cliente de: Apexis
+Juros: 26%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 1700
+Valor juros: 1000
+Multa pagamento atual: 920
+Pagamento esperado: 1920
+
+Nome: MARKSON DIEMY PACHECO
+Frequência: Semanal
+Valor contrato: 700
+Valor a receber: 1200
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 23/09/26
+Cliente de: Apexis
+Parcelas: 8
+Parcelas pagas: 2
+Total pago: 400
+Em aberto: 1200
+Valor parcela: 200
+Multa pagamento atual: -70
+Pagamento esperado: 130
+
 Nome: BRENO ROGÉRIO CRUZ
 Frequência: Semanal
 Valor contrato: 960
 Valor a receber: 7000
 Vencimento: 28/11/26
-Dias vencidos: 2
+Dias vencidos: 3
 Data de registro: 13/02/26
 Cliente de: Apexis
 Parcelas: 40
@@ -556,47 +588,47 @@ Parcelas pagas: 12
 Total pago: 3000
 Em aberto: 7000
 Valor parcela: 250
-Multa pagamento atual: 120
-Pagamento esperado: 370
+Multa pagamento atual: 160
+Pagamento esperado: 410
 
 Nome: RAIMUNDA SOUSA DA COSTA
 Frequência: Semanal
 Valor contrato: 1500
-Valor a receber: 5090
+Valor a receber: 5190
 Vencimento: 01/11/26
-Dias vencidos: 29
+Dias vencidos: 30
 Data de registro: 16/09/26
 Cliente de: Apexis
 Juros: 26%
 Vezes pago: 4
 Total pago: 1560
-Multa quitação: 3200
+Multa quitação: 3300
 Valor juros: 390
-Multa pagamento atual: 1240
-Pagamento esperado: 3190
+Multa pagamento atual: 1280
+Pagamento esperado: 3230
 
 Nome: WILSON GRUDTNER NETO_
 Frequência: Diária
 Valor contrato: 1500
-Valor a receber: 3750
-Vencimento: 30/11/26
+Valor a receber: 3800
+Vencimento: 01/12/26
 Dias vencidos: 0
 Data de registro: 14/09/26
 Cliente de: Apexis
-Parcelas: 79
+Parcelas: 80
 Parcelas pagas: 4
 Total pago: 200
-Em aberto: 3750
+Em aberto: 3800
 Valor parcela: 50
-Multa pagamento atual: 120
-Pagamento esperado: 170
+Multa pagamento atual: 160
+Pagamento esperado: 210
 
 Nome: ELLEN NADYA CAVALCANTE HOFFMANN
 Frequência: Quinzenal
 Valor contrato: 1500
 Valor a receber: 1950
 Vencimento: 09/12/26
-Dias vencidos: -9
+Dias vencidos: -8
 Data de registro: 09/11/26
 Cliente de: Apexis
 Juros: 30%
@@ -612,7 +644,7 @@ Frequência: Semanal
 Valor contrato: 624
 Valor a receber: 1359
 Vencimento: 05/12/26
-Dias vencidos: -5
+Dias vencidos: -4
 Data de registro: 23/02/26
 Cliente de: Apexis
 Juros: 26.4%
@@ -623,348 +655,44 @@ Valor juros: 165
 Multa pagamento atual: 0
 Pagamento esperado: 165
 
+Nome: GERSON RODRIGUES DA SILVA
+Frequência: Semanal
+Valor contrato: 600
+Valor a receber: 1008
+Vencimento: 03/12/26
+Dias vencidos: -2
+Data de registro: 04/06/26
+Cliente de: Apexis
+Juros: 26.32%
+Vezes pago: 24
+Total pago: 3792
+Multa quitação: 250
+Valor juros: 158
+Multa pagamento atual: 0
+Pagamento esperado: 158
+
 Nome: LAISA DA COSTA GARCIA_
 Frequência: Semanal
 Valor contrato: 900
-Valor a receber: 1252
+Valor a receber: 1352
 Vencimento: 28/11/26
-Dias vencidos: 2
+Dias vencidos: 3
 Data de registro: 07/11/26
 Cliente de: Apexis
 Juros: 28%
 Vezes pago: 1
 Total pago: 252
-Multa quitação: 100
+Multa quitação: 200
 Valor juros: 252
-Multa pagamento atual: 130
-Pagamento esperado: 382
-
-Nome: JOSÉ EUDSON NOGUEIRA DE SOUZA
-Frequência: Semanal
-Valor contrato: 200
-Valor a receber: 752
-Vencimento: 03/12/26
-Dias vencidos: -3
-Data de registro: 10/09/26
-Cliente de: Apexis
-Juros: 26%
-Vezes pago: 10
-Total pago: 520
-Multa quitação: 500
-Valor juros: 52
-Multa pagamento atual: 0
-Pagamento esperado: 52
-
-Nome: ANGELICA GOMES DAMASCENO
-Frequência: Mensal
-Valor contrato: 1000
-Valor a receber: 2860
-Vencimento: 13/11/26
-Dias vencidos: 17
-Data de registro: 23/09/26
-Cliente de: Apexis
-Juros: 26%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 1600
-Valor juros: 1000
-Multa pagamento atual: 880
-Pagamento esperado: 1880
-
-Nome: KETHELEN RAMAYANE DA SILVA FERREIRA
-Frequência: Diária
-Valor contrato: 800
-Valor a receber: 975
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 22/10/26
-Cliente de: Apexis
-Parcelas: 27
-Parcelas pagas: 14
-Total pago: 1050
-Em aberto: 975
-Valor parcela: 75
-Multa pagamento atual: 95
-Pagamento esperado: 170
-
-Nome: DAVID DOS SANTOS LEAL
-Frequência: Quinzenal
-Valor contrato: 1000
-Valor a receber: 1410
-Vencimento: 01/12/26
-Dias vencidos: -1
-Data de registro: 17/10/26
-Cliente de: Apexis
-Juros: 36%
-Vezes pago: 2
-Total pago: 720
-Multa quitação: 50
-Valor juros: 360
-Multa pagamento atual: 0
-Pagamento esperado: 360
-
-Nome: GERMANDO DA SILVA PEREIRA
-Frequência: Semanal
-Valor contrato: 854
-Valor a receber: 1526
-Vencimento: 04/12/26
-Dias vencidos: -4
-Data de registro: 16/10/26
-Cliente de: Apexis
-Juros: 26%
-Vezes pago: 5
-Total pago: 1110
-Multa quitação: 450
-Valor juros: 222
-Multa pagamento atual: 0
-Pagamento esperado: 222
-
-Nome: VICTOR DOS SANTOS REIS
-Frequência: Semanal
-Valor contrato: 600
-Valor a receber: 756
-Vencimento: 04/12/26
-Dias vencidos: -4
-Data de registro: 16/10/26
-Cliente de: Apexis
-Juros: 26%
-Vezes pago: 6
-Total pago: 936
-Multa quitação: 0
-Valor juros: 156
-Multa pagamento atual: 0
-Pagamento esperado: 156
-
-Nome: ADRIANA ORLANDO DA SILVA
-Frequência: Mensal
-Valor contrato: 858
-Valor a receber: 4000
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 22/12/25
-Cliente de: Apexis
-Parcelas: 10
-Parcelas pagas: 0
-Total pago: 0
-Em aberto: 4000
-Valor parcela: 400
-Multa pagamento atual: 0
-Pagamento esperado: 400
-
-Nome: MIRIAM CLAUDIA MONTEIRO LOPES
-Frequência: Semanal
-Valor contrato: 800
-Valor a receber: 3200
-Vencimento: 03/12/26
-Dias vencidos: -3
-Data de registro: 19/10/26
-Cliente de: Apexis
-Parcelas: 18
-Parcelas pagas: 2
-Total pago: 400
-Em aberto: 3200
-Valor parcela: 200
-Multa pagamento atual: 0
-Pagamento esperado: 200
-
-Nome: JOSE VANIO DA COSTA RIBEIRO
-Frequência: Diária
-Valor contrato: 1000
-Valor a receber: 2000
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 19/10/26
-Cliente de: Apexis
-Parcelas: 43
-Parcelas pagas: 27
-Total pago: 3375
-Em aberto: 2000
-Valor parcela: 125
-Multa pagamento atual: 0
-Pagamento esperado: 125
-
-Nome: NILJANIO OLIVEIRA DE MAGALHÃES
-Frequência: Semanal
-Valor contrato: 1000
-Valor a receber: 3500
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 20/10/26
-Cliente de: Apexis
-Parcelas: 15
-Parcelas pagas: 1
-Total pago: 250
-Em aberto: 3500
-Valor parcela: 250
-Multa pagamento atual: 40
-Pagamento esperado: 290
-
-Nome: RAIMUNDA SOUSA DA COSTA
-Frequência: Semanal
-Valor contrato: 1000
-Valor a receber: 1360
-Vencimento: 02/12/26
-Dias vencidos: -2
-Data de registro: 21/10/26
-Cliente de: Apexis
-Juros: 26%
-Vezes pago: 5
-Total pago: 1300
-Multa quitação: 100
-Valor juros: 260
-Multa pagamento atual: 0
-Pagamento esperado: 260
-
-Nome: REGIS AGUIAR DA SILVA
-Frequência: Semanal
-Valor contrato: 500
-Valor a receber: 630
-Vencimento: 01/12/26
-Dias vencidos: -1
-Data de registro: 27/10/26
-Cliente de: Apexis
-Juros: 26%
-Vezes pago: 4
-Total pago: 520
-Multa quitação: 0
-Valor juros: 130
-Multa pagamento atual: 0
-Pagamento esperado: 130
-
-Nome: FABRÍCIO DA SILVA PROFIRO
-Frequência: Diária
-Valor contrato: 1000
-Valor a receber: 4350
-Vencimento: 25/11/26
-Dias vencidos: 4
-Data de registro: 25/08/26
-Cliente de: Apexis
-Parcelas: 99
-Parcelas pagas: 6
-Total pago: 300
-Em aberto: 4350
-Valor parcela: 50
-Multa pagamento atual: 200
-Pagamento esperado: 450
-
-Nome: KAIO JOSÉ ANDRADE ANACLETO GOMES
-Frequência: Diária
-Valor contrato: 800
-Valor a receber: 1120
-Vencimento: 11/11/26
-Dias vencidos: 16
-Data de registro: 27/10/26
-Cliente de: Apexis
-Parcelas: 52
-Parcelas pagas: 4
-Total pago: 320
-Em aberto: 1120
-Valor parcela: 80
-Multa pagamento atual: 80
-Pagamento esperado: 1440
-
-Nome: AIRNES DA PAIXÃO MONTEIRO_
-Frequência: Semanal
-Valor contrato: 1000
-Valor a receber: 3120
-Vencimento: 24/11/26
-Dias vencidos: 6
-Data de registro: 09/09/26
-Cliente de: Apexis
-Parcelas: 21
-Parcelas pagas: 8
-Total pago: 1920
-Em aberto: 3120
-Valor parcela: 240
-Multa pagamento atual: 90
-Pagamento esperado: 330
-
-Nome: KETIA RAYANE PEREIRA DE SOUZA
-Frequência: Semanal
-Valor contrato: 732
-Valor a receber: 1520
-Vencimento: 29/11/26
-Dias vencidos: 1
-Data de registro: 15/05/26
-Cliente de: Apexis
-Juros: 25.65%
-Vezes pago: 27
-Total pago: 5076
-Multa quitação: 600
-Valor juros: 188
-Multa pagamento atual: 120
-Pagamento esperado: 308
-
-Nome: EDILENE ASSUNÇÃO GOMES COSTA
-Frequência: Semanal
-Valor contrato: 460
-Valor a receber: 580
-Vencimento: 03/12/26
-Dias vencidos: -3
-Data de registro: 22/10/26
-Cliente de: Apexis
-Juros: 26%
-Vezes pago: 5
-Total pago: 600
-Multa quitação: 0
-Valor juros: 120
-Multa pagamento atual: 0
-Pagamento esperado: 120
-
-Nome: JAQUELINE DA SILVA PEIXOTO
-Frequência: Diária
-Valor contrato: 700
-Valor a receber: 204
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 22/10/26
-Cliente de: Apexis
-Parcelas: 25
-Parcelas pagas: 22
-Total pago: 1496
-Em aberto: 204
-Valor parcela: 68
-Multa pagamento atual: 0
-Pagamento esperado: 68
-
-Nome: YURI GABRIEL LIMA DE FREITAS
-Frequência: Semanal
-Valor contrato: 600
-Valor a receber: 756
-Vencimento: 04/12/26
-Dias vencidos: -4
-Data de registro: 23/10/26
-Cliente de: Apexis
-Juros: 26%
-Vezes pago: 5
-Total pago: 780
-Multa quitação: 0
-Valor juros: 156
-Multa pagamento atual: 0
-Pagamento esperado: 156
-
-Nome: ÁLVARO PEREIRA VIANA
-Frequência: Diária
-Valor contrato: 900
-Valor a receber: 960
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 20/05/26
-Cliente de: Apexis
-Parcelas: 83
-Parcelas pagas: 59
-Total pago: 2360
-Em aberto: 960
-Valor parcela: 40
-Multa pagamento atual: 120
-Pagamento esperado: 160
+Multa pagamento atual: 170
+Pagamento esperado: 422
 
 Nome: SILVANA DA SILVA CADETE
 Frequência: Quinzenal
 Valor contrato: 1500
 Valor a receber: 2140
 Vencimento: 01/12/26
-Dias vencidos: -1
+Dias vencidos: 0
 Data de registro: 17/10/26
 Cliente de: Apexis
 Juros: 36%
@@ -975,44 +703,108 @@ Valor juros: 540
 Multa pagamento atual: 0
 Pagamento esperado: 540
 
-Nome: GERFESON TOBIAS LIMA
+Nome: DAVID DOS SANTOS LEAL
+Frequência: Quinzenal
+Valor contrato: 550
+Valor a receber: 798
+Vencimento: 16/12/26
+Dias vencidos: -15
+Data de registro: 17/10/26
+Cliente de: Apexis
+Juros: 36%
+Vezes pago: 3
+Total pago: 594
+Multa quitação: 50
+Valor juros: 198
+Multa pagamento atual: 0
+Pagamento esperado: 198
+
+Nome: GERMANDO DA SILVA PEREIRA
 Frequência: Semanal
-Valor contrato: 900
-Valor a receber: 1184
-Vencimento: 05/12/26
-Dias vencidos: -5
-Data de registro: 24/10/26
+Valor contrato: 854
+Valor a receber: 1526
+Vencimento: 04/12/26
+Dias vencidos: -3
+Data de registro: 16/10/26
 Cliente de: Apexis
 Juros: 26%
 Vezes pago: 5
-Total pago: 1170
-Multa quitação: 50
-Valor juros: 234
+Total pago: 1110
+Multa quitação: 450
+Valor juros: 222
 Multa pagamento atual: 0
-Pagamento esperado: 234
+Pagamento esperado: 222
 
-Nome: Hiltards Amaral Dos Santos Justino
+Nome: JOSE VANIO DA COSTA RIBEIRO
+Frequência: Diária
+Valor contrato: 1000
+Valor a receber: 1875
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 19/10/26
+Cliente de: Apexis
+Parcelas: 43
+Parcelas pagas: 28
+Total pago: 3500
+Em aberto: 1875
+Valor parcela: 125
+Multa pagamento atual: 0
+Pagamento esperado: 125
+
+Nome: NILJANIO OLIVEIRA DE MAGALHÃES
 Frequência: Semanal
 Valor contrato: 1000
-Valor a receber: 1860
-Vencimento: 30/11/26
+Valor a receber: 3500
+Vencimento: 01/12/26
 Dias vencidos: 0
-Data de registro: 14/10/26
+Data de registro: 20/10/26
+Cliente de: Apexis
+Parcelas: 15
+Parcelas pagas: 1
+Total pago: 250
+Em aberto: 3500
+Valor parcela: 250
+Multa pagamento atual: -150
+Pagamento esperado: 100
+
+Nome: RAIMUNDA SOUSA DA COSTA
+Frequência: Semanal
+Valor contrato: 1000
+Valor a receber: 1360
+Vencimento: 02/12/26
+Dias vencidos: -1
+Data de registro: 21/10/26
 Cliente de: Apexis
 Juros: 26%
-Vezes pago: 3
-Total pago: 780
-Multa quitação: 600
+Vezes pago: 5
+Total pago: 1300
+Multa quitação: 100
 Valor juros: 260
-Multa pagamento atual: 60
-Pagamento esperado: 320
+Multa pagamento atual: 0
+Pagamento esperado: 260
+
+Nome: VICTOR DOS SANTOS REIS
+Frequência: Semanal
+Valor contrato: 600
+Valor a receber: 756
+Vencimento: 04/12/26
+Dias vencidos: -3
+Data de registro: 16/10/26
+Cliente de: Apexis
+Juros: 26%
+Vezes pago: 6
+Total pago: 936
+Multa quitação: 0
+Valor juros: 156
+Multa pagamento atual: 0
+Pagamento esperado: 156
 
 Nome: VICTOR ENRIQUE ARAÚJO MONTALVÃO_
 Frequência: Semanal
 Valor contrato: 577
 Valor a receber: 777
 Vencimento: 02/12/26
-Dias vencidos: -2
+Dias vencidos: -1
 Data de registro: 21/10/26
 Cliente de: Apexis
 Juros: 26%
@@ -1023,12 +815,204 @@ Valor juros: 150
 Multa pagamento atual: 0
 Pagamento esperado: 150
 
+Nome: KAIO JOSÉ ANDRADE ANACLETO GOMES
+Frequência: Diária
+Valor contrato: 800
+Valor a receber: 1120
+Vencimento: 11/11/26
+Dias vencidos: 17
+Data de registro: 27/10/26
+Cliente de: Apexis
+Parcelas: 54
+Parcelas pagas: 4
+Total pago: 320
+Em aberto: 1120
+Valor parcela: 80
+Multa pagamento atual: 80
+Pagamento esperado: 1520
+
+Nome: KETHELEN RAMAYANE DA SILVA FERREIRA
+Frequência: Diária
+Valor contrato: 800
+Valor a receber: 975
+Vencimento: 30/11/26
+Dias vencidos: 1
+Data de registro: 22/10/26
+Cliente de: Apexis
+Parcelas: 27
+Parcelas pagas: 14
+Total pago: 1050
+Em aberto: 975
+Valor parcela: 75
+Multa pagamento atual: 95
+Pagamento esperado: 245
+
+Nome: ADRIANA ORLANDO DA SILVA
+Frequência: Mensal
+Valor contrato: 858
+Valor a receber: 3600
+Vencimento: 30/12/26
+Dias vencidos: -29
+Data de registro: 22/12/25
+Cliente de: Apexis
+Parcelas: 10
+Parcelas pagas: 1
+Total pago: 400
+Em aberto: 3600
+Valor parcela: 400
+Multa pagamento atual: 0
+Pagamento esperado: 400
+
+Nome: EDILENE ASSUNÇÃO GOMES COSTA
+Frequência: Semanal
+Valor contrato: 460
+Valor a receber: 580
+Vencimento: 03/12/26
+Dias vencidos: -2
+Data de registro: 22/10/26
+Cliente de: Apexis
+Juros: 26%
+Vezes pago: 5
+Total pago: 600
+Multa quitação: 0
+Valor juros: 120
+Multa pagamento atual: 0
+Pagamento esperado: 120
+
+Nome: Hiltards Amaral Dos Santos Justino
+Frequência: Semanal
+Valor contrato: 1000
+Valor a receber: 1910
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 14/10/26
+Cliente de: Apexis
+Juros: 26%
+Vezes pago: 3
+Total pago: 780
+Multa quitação: 650
+Valor juros: 260
+Multa pagamento atual: 100
+Pagamento esperado: 360
+
+Nome: JAQUELINE DA SILVA PEIXOTO
+Frequência: Diária
+Valor contrato: 700
+Valor a receber: 204
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 22/10/26
+Cliente de: Apexis
+Parcelas: 25
+Parcelas pagas: 22
+Total pago: 1496
+Em aberto: 204
+Valor parcela: 68
+Multa pagamento atual: 40
+Pagamento esperado: 108
+
+Nome: YURI GABRIEL LIMA DE FREITAS
+Frequência: Semanal
+Valor contrato: 600
+Valor a receber: 756
+Vencimento: 04/12/26
+Dias vencidos: -3
+Data de registro: 23/10/26
+Cliente de: Apexis
+Juros: 26%
+Vezes pago: 5
+Total pago: 780
+Multa quitação: 0
+Valor juros: 156
+Multa pagamento atual: 0
+Pagamento esperado: 156
+
+Nome: GERFESON TOBIAS LIMA
+Frequência: Semanal
+Valor contrato: 900
+Valor a receber: 1184
+Vencimento: 05/12/26
+Dias vencidos: -4
+Data de registro: 24/10/26
+Cliente de: Apexis
+Juros: 26%
+Vezes pago: 5
+Total pago: 1170
+Multa quitação: 50
+Valor juros: 234
+Multa pagamento atual: 0
+Pagamento esperado: 234
+
+Nome: KETIA RAYANE PEREIRA DE SOUZA
+Frequência: Semanal
+Valor contrato: 732
+Valor a receber: 1520
+Vencimento: 29/11/26
+Dias vencidos: 2
+Data de registro: 15/05/26
+Cliente de: Apexis
+Juros: 25.65%
+Vezes pago: 27
+Total pago: 5076
+Multa quitação: 600
+Valor juros: 188
+Multa pagamento atual: 160
+Pagamento esperado: 348
+
+Nome: MIRIAM CLAUDIA MONTEIRO LOPES
+Frequência: Semanal
+Valor contrato: 800
+Valor a receber: 3200
+Vencimento: 03/12/26
+Dias vencidos: -2
+Data de registro: 19/10/26
+Cliente de: Apexis
+Parcelas: 18
+Parcelas pagas: 2
+Total pago: 400
+Em aberto: 3200
+Valor parcela: 200
+Multa pagamento atual: 0
+Pagamento esperado: 200
+
+Nome: ÁLVARO PEREIRA VIANA
+Frequência: Diária
+Valor contrato: 900
+Valor a receber: 1000
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 20/05/26
+Cliente de: Apexis
+Parcelas: 84
+Parcelas pagas: 59
+Total pago: 2360
+Em aberto: 1000
+Valor parcela: 40
+Multa pagamento atual: 160
+Pagamento esperado: 200
+
+Nome: POLIANA DA COSTA MARQUES
+Frequência: Quinzenal
+Valor contrato: 801
+Valor a receber: 1341
+Vencimento: 07/12/26
+Dias vencidos: -6
+Data de registro: 12/03/26
+Cliente de: Apexis
+Juros: 36.2%
+Vezes pago: 17
+Total pago: 4930
+Multa quitação: 250
+Valor juros: 290
+Multa pagamento atual: 0
+Pagamento esperado: 290
+
 Nome: GESSELIA MENDES RODRIGUES
 Frequência: Quinzenal
 Valor contrato: 2700
 Valor a receber: 4095
-Vencimento: 29/11/26
-Dias vencidos: 1
+Vencimento: 29/12/26
+Dias vencidos: -28
 Data de registro: 03/06/26
 Cliente de: Apexis
 Juros: 35%
@@ -1044,7 +1028,7 @@ Frequência: Quinzenal
 Valor contrato: 600
 Valor a receber: 820
 Vencimento: 02/12/26
-Dias vencidos: -2
+Dias vencidos: -1
 Data de registro: 20/07/26
 Cliente de: Apexis
 Juros: 36.66667%
@@ -1059,8 +1043,8 @@ Nome: GESSELIA MENDES RODRIGUES
 Frequência: Semanal
 Valor contrato: 4000
 Valor a receber: 6050
-Vencimento: 23/11/26
-Dias vencidos: 7
+Vencimento: 23/12/26
+Dias vencidos: -22
 Data de registro: 08/07/26
 Cliente de: Apexis
 Juros: 25%
@@ -1069,14 +1053,30 @@ Total pago: 12000
 Multa quitação: 1050
 Valor juros: 1000
 Multa pagamento atual: 30
-Pagamento esperado: 2030
+Pagamento esperado: 1030
+
+Nome: AURILEIA DOS SANTOS AIRES
+Frequência: Semanal
+Valor contrato: 1274
+Valor a receber: 9360
+Vencimento: 04/12/26
+Dias vencidos: -3
+Data de registro: 04/04/26
+Cliente de: Apexis
+Parcelas: 50
+Parcelas pagas: 11
+Total pago: 2640
+Em aberto: 9360
+Valor parcela: 240
+Multa pagamento atual: 0
+Pagamento esperado: 240
 
 Nome: CAROLINNE WANDERLEY DUARTE MACHADO
 Frequência: Semanal
 Valor contrato: 500
 Valor a receber: 635
 Vencimento: 03/12/26
-Dias vencidos: -3
+Dias vencidos: -2
 Data de registro: 02/07/26
 Cliente de: Apexis
 Juros: 27%
@@ -1092,7 +1092,7 @@ Frequência: Personalizado
 Valor contrato: 1400
 Valor a receber: 550
 Vencimento: 10/09/26
-Dias vencidos: 81
+Dias vencidos: 82
 Data de registro: 25/06/26
 Cliente de: Apexis
 Juros: 100%
@@ -1108,7 +1108,7 @@ Frequência: Semanal
 Valor contrato: 1000
 Valor a receber: 1258
 Vencimento: 01/12/26
-Dias vencidos: -1
+Dias vencidos: 0
 Data de registro: 16/06/26
 Cliente de: Apexis
 Juros: 25.8%
@@ -1119,44 +1119,28 @@ Valor juros: 258
 Multa pagamento atual: 0
 Pagamento esperado: 258
 
-Nome: AURILEIA DOS SANTOS AIRES
-Frequência: Semanal
-Valor contrato: 1274
-Valor a receber: 9360
-Vencimento: 04/12/26
-Dias vencidos: -4
-Data de registro: 04/04/26
-Cliente de: Apexis
-Parcelas: 50
-Parcelas pagas: 11
-Total pago: 2640
-Em aberto: 9360
-Valor parcela: 240
-Multa pagamento atual: 0
-Pagamento esperado: 240
-
 Nome: ERMÍNIO DA COSTA NASCIMENTO
 Frequência: Semanal
 Valor contrato: 480
 Valor a receber: 1110
-Vencimento: 30/11/26
-Dias vencidos: 0
+Vencimento: 06/12/26
+Dias vencidos: -5
 Data de registro: 09/06/26
 Cliente de: Apexis
 Juros: 27%
-Vezes pago: 23
-Total pago: 2990
+Vezes pago: 24
+Total pago: 3120
 Multa quitação: 500
 Valor juros: 130
-Multa pagamento atual: 40
-Pagamento esperado: 170
+Multa pagamento atual: 0
+Pagamento esperado: 130
 
 Nome: ERICKSSON SILVA DO NASCIMENTO
 Frequência: Personalizado
 Valor contrato: 345
 Valor a receber: 1338
 Vencimento: 26/07/26
-Dias vencidos: 127
+Dias vencidos: 128
 Data de registro: 05/06/26
 Cliente de: Apexis
 Juros: 27%
@@ -1167,28 +1151,28 @@ Valor juros: 1338
 Multa pagamento atual: 200
 Pagamento esperado: 1538
 
-Nome: DIJACI JOSE DA SILVA
+Nome: TAMIRIS WALKER
 Frequência: Semanal
-Valor contrato: 500
-Valor a receber: 735
-Vencimento: 04/12/26
-Dias vencidos: -4
-Data de registro: 06/03/26
+Valor contrato: 482
+Valor a receber: 657
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 31/08/26
 Cliente de: Apexis
-Juros: 26.99%
-Vezes pago: 38
-Total pago: 5130
-Multa quitação: 100
-Valor juros: 135
-Multa pagamento atual: 0
-Pagamento esperado: 135
+Juros: 26%
+Vezes pago: 12
+Total pago: 1500
+Multa quitação: 50
+Valor juros: 125
+Multa pagamento atual: 40
+Pagamento esperado: 165
 
 Nome: VICTOR CLENIO MENDONÇA SILVA
 Frequência: Personalizado
 Valor contrato: 985
 Valor a receber: 1239
 Vencimento: 22/09/26
-Dias vencidos: 69
+Dias vencidos: 70
 Data de registro: 04/06/26
 Cliente de: Apexis
 Juros: 25.8%
@@ -1203,7 +1187,7 @@ Nome: IZAIAS MORA DE SOUZA
 Frequência: Diária
 Valor contrato: 1200
 Valor a receber: 1600
-Vencimento: 30/11/26
+Vencimento: 01/12/26
 Dias vencidos: 0
 Data de registro: 17/07/26
 Cliente de: Apexis
@@ -1212,15 +1196,15 @@ Parcelas pagas: 46
 Total pago: 2300
 Em aberto: 1600
 Valor parcela: 50
-Multa pagamento atual: 80
-Pagamento esperado: 130
+Multa pagamento atual: 20
+Pagamento esperado: 70
 
 Nome: ZELIA PEREIRA PINTO
 Frequência: Semanal
 Valor contrato: 793
 Valor a receber: 4290
-Vencimento: 28/11/26
-Dias vencidos: 2
+Vencimento: 01/12/26
+Dias vencidos: 0
 Data de registro: 06/05/26
 Cliente de: Apexis
 Parcelas: 40
@@ -1228,14 +1212,14 @@ Parcelas pagas: 7
 Total pago: 910
 Em aberto: 4290
 Valor parcela: 130
-Multa pagamento atual: 120
-Pagamento esperado: 250
+Multa pagamento atual: -10
+Pagamento esperado: 120
 
 Nome: GILMAR MALHEIRO DE SOUZA
 Frequência: Semanal
 Valor contrato: 812
 Valor a receber: 2121
-Vencimento: 30/11/26
+Vencimento: 01/12/26
 Dias vencidos: 0
 Data de registro: 06/05/26
 Cliente de: Apexis
@@ -1244,15 +1228,15 @@ Vezes pago: 28
 Total pago: 5852
 Multa quitação: 1100
 Valor juros: 209
-Multa pagamento atual: 0
-Pagamento esperado: 209
+Multa pagamento atual: 40
+Pagamento esperado: 249
 
 Nome: MARCELA PINHO TAVARES
 Frequência: Semanal
 Valor contrato: 474
 Valor a receber: 1296
 Vencimento: 04/12/26
-Dias vencidos: -4
+Dias vencidos: -3
 Data de registro: 17/04/26
 Cliente de: Apexis
 Juros: 25.65%
@@ -1267,7 +1251,7 @@ Nome: ANTONIO JUNIOR COSTA
 Frequência: Semanal
 Valor contrato: 1150
 Valor a receber: 2545
-Vencimento: 30/11/26
+Vencimento: 01/12/26
 Dias vencidos: 0
 Data de registro: 16/04/26
 Cliente de: Apexis
@@ -1276,15 +1260,31 @@ Vezes pago: 29
 Total pago: 8555
 Multa quitação: 1100
 Valor juros: 295
-Multa pagamento atual: -100
-Pagamento esperado: 195
+Multa pagamento atual: -140
+Pagamento esperado: 155
+
+Nome: JOAO CARLOS DO NASCIMENTO LIMA
+Frequência: Semanal
+Valor contrato: 500
+Valor a receber: 885
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 28/03/26
+Cliente de: Apexis
+Juros: 27%
+Vezes pago: 34
+Total pago: 4590
+Multa quitação: 250
+Valor juros: 135
+Multa pagamento atual: -10
+Pagamento esperado: 125
 
 Nome: JANINNY APARECIDA SANTOS FRANÇA BRAGA
 Frequência: Quinzenal
 Valor contrato: 600
 Valor a receber: 820
 Vencimento: 07/12/26
-Dias vencidos: -7
+Dias vencidos: -6
 Data de registro: 11/04/26
 Cliente de: Apexis
 Juros: 36.59%
@@ -1298,56 +1298,40 @@ Pagamento esperado: 220
 Nome: ANDREZA DE OLIVEIRA AZEVEDO
 Frequência: Semanal
 Valor contrato: 1000
-Valor a receber: 15458
+Valor a receber: 15558
 Vencimento: 15/07/26
-Dias vencidos: 138
+Dias vencidos: 139
 Data de registro: 04/04/26
 Cliente de: Apexis
 Juros: 25.8%
 Vezes pago: 11
 Total pago: 2838
-Multa quitação: 14200
+Multa quitação: 14300
 Valor juros: 258
-Multa pagamento atual: 4005
-Pagamento esperado: 9165
+Multa pagamento atual: 4045
+Pagamento esperado: 9205
 
-Nome: JOAO CARLOS DO NASCIMENTO LIMA
+Nome: JOELMA MANGABEIRA CRUZ
 Frequência: Semanal
 Valor contrato: 500
-Valor a receber: 885
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 28/03/26
+Valor a receber: 935
+Vencimento: 06/12/26
+Dias vencidos: -5
+Data de registro: 29/03/26
 Cliente de: Apexis
 Juros: 27%
-Vezes pago: 34
-Total pago: 4590
-Multa quitação: 250
+Vezes pago: 35
+Total pago: 4725
+Multa quitação: 300
 Valor juros: 135
-Multa pagamento atual: 80
-Pagamento esperado: 215
-
-Nome: LUIZ EDUARDO SILVA
-Frequência: Semanal
-Valor contrato: 988
-Valor a receber: 500
-Vencimento: 01/12/26
-Dias vencidos: -1
-Data de registro: 30/03/26
-Cliente de: Apexis
-Parcelas: 18
-Parcelas pagas: 13
-Total pago: 1300
-Em aberto: 500
-Valor parcela: 100
 Multa pagamento atual: 0
-Pagamento esperado: 100
+Pagamento esperado: 135
 
 Nome: THIAGO WESLEY GOMES BRITO
 Frequência: Mensal
 Valor contrato: 1000
 Valor a receber: 4000
-Vencimento: 30/11/26
+Vencimento: 01/12/26
 Dias vencidos: 0
 Data de registro: 05/06/26
 Cliente de: Apexis
@@ -1356,31 +1340,63 @@ Parcelas pagas: 2
 Total pago: 2000
 Em aberto: 4000
 Valor parcela: 1000
-Multa pagamento atual: 0
-Pagamento esperado: 1000
+Multa pagamento atual: 40
+Pagamento esperado: 1040
 
-Nome: LETÍCIA FREIRE DE LIMA
-Frequência: Mensal
-Valor contrato: 3000
-Valor a receber: 10000
-Vencimento: 23/12/26
-Dias vencidos: -23
-Data de registro: 02/10/26
+Nome: RAIANE DE SOUSA SILVA
+Frequência: Quinzenal
+Valor contrato: 1000
+Valor a receber: 1360
+Vencimento: 02/12/26
+Dias vencidos: -1
+Data de registro: 03/10/26
 Cliente de: Apexis
-Parcelas: 20
-Parcelas pagas: 0
-Total pago: 0
-Em aberto: 10000
-Valor parcela: 500
+Juros: 36%
+Vezes pago: 3
+Total pago: 1080
+Multa quitação: 0
+Valor juros: 360
 Multa pagamento atual: 0
-Pagamento esperado: 500
+Pagamento esperado: 360
+
+Nome: AIRNES DA PAIXÃO MONTEIRO_
+Frequência: Semanal
+Valor contrato: 1000
+Valor a receber: 2880
+Vencimento: 07/12/26
+Dias vencidos: -6
+Data de registro: 09/09/26
+Cliente de: Apexis
+Parcelas: 21
+Parcelas pagas: 9
+Total pago: 2160
+Em aberto: 2880
+Valor parcela: 240
+Multa pagamento atual: 0
+Pagamento esperado: 240
+
+Nome: WANESSA SILVA NOLVAZ
+Frequência: Semanal
+Valor contrato: 864
+Valor a receber: 1089
+Vencimento: 05/12/26
+Dias vencidos: -4
+Data de registro: 05/09/26
+Cliente de: Apexis
+Juros: 26%
+Vezes pago: 12
+Total pago: 2700
+Multa quitação: 0
+Valor juros: 225
+Multa pagamento atual: 0
+Pagamento esperado: 225
 
 Nome: DAYANNA SOARES DA SILVA
 Frequência: Quinzenal
 Valor contrato: 800
 Valor a receber: 970
 Vencimento: 02/12/26
-Dias vencidos: -2
+Dias vencidos: -1
 Data de registro: 03/09/26
 Cliente de: Apexis
 Juros: 15%
@@ -1396,7 +1412,7 @@ Frequência: Semanal
 Valor contrato: 980
 Valor a receber: 1386
 Vencimento: 02/12/26
-Dias vencidos: -2
+Dias vencidos: -1
 Data de registro: 02/09/26
 Cliente de: Apexis
 Juros: 21%
@@ -1412,7 +1428,7 @@ Frequência: Semanal
 Valor contrato: 1000
 Valor a receber: 2500
 Vencimento: 06/12/26
-Dias vencidos: -6
+Dias vencidos: -5
 Data de registro: 01/09/26
 Cliente de: Apexis
 Parcelas: 20
@@ -1428,23 +1444,23 @@ Frequência: Diária
 Valor contrato: 1000
 Valor a receber: 498
 Vencimento: 01/10/26
-Dias vencidos: 51
+Dias vencidos: 52
 Data de registro: 01/09/26
 Cliente de: Apexis
-Parcelas: 139
+Parcelas: 141
 Parcelas pagas: 17
 Total pago: 1411
 Em aberto: 498
 Valor parcela: 83
 Multa pagamento atual: 7
-Pagamento esperado: 4323
+Pagamento esperado: 4406
 
 Nome: VITÓRIA GABRIELLA DE ARARAUNO SILVA
 Frequência: Semanal
 Valor contrato: 1000
 Valor a receber: 1860
 Vencimento: 01/12/26
-Dias vencidos: -1
+Dias vencidos: 0
 Data de registro: 01/09/26
 Cliente de: Apexis
 Juros: 26%
@@ -1459,88 +1475,24 @@ Nome: GEISA DE OLIVEIRA LANÇONI
 Frequência: Quinzenal
 Valor contrato: 1480
 Valor a receber: 2276
-Vencimento: 30/11/26
-Dias vencidos: 0
+Vencimento: 15/12/26
+Dias vencidos: -14
 Data de registro: 31/08/26
 Cliente de: Apexis
 Juros: 36%
-Vezes pago: 5
-Total pago: 2665
+Vezes pago: 6
+Total pago: 3198
 Multa quitação: 263
 Valor juros: 533
 Multa pagamento atual: 0
 Pagamento esperado: 533
-
-Nome: TAMIRIS WALKER
-Frequência: Semanal
-Valor contrato: 482
-Valor a receber: 657
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 31/08/26
-Cliente de: Apexis
-Juros: 26%
-Vezes pago: 12
-Total pago: 1500
-Multa quitação: 50
-Valor juros: 125
-Multa pagamento atual: 0
-Pagamento esperado: 125
-
-Nome: SILDEVAN DE SOUZA SANTOS
-Frequência: Semanal
-Valor contrato: 1000
-Valor a receber: 1260
-Vencimento: 04/12/26
-Dias vencidos: -4
-Data de registro: 28/08/26
-Cliente de: Apexis
-Juros: 26%
-Vezes pago: 13
-Total pago: 3380
-Multa quitação: 0
-Valor juros: 260
-Multa pagamento atual: 0
-Pagamento esperado: 260
-
-Nome: VICTOR GABRIEL LIMA DOS SANTOS
-Frequência: Diária
-Valor contrato: 1500
-Valor a receber: 4500
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 24/03/26
-Cliente de: Apexis
-Parcelas: 151
-Parcelas pagas: 26
-Total pago: 936
-Em aberto: 4500
-Valor parcela: 36
-Multa pagamento atual: 120
-Pagamento esperado: 156
-
-Nome: POLIANA DA COSTA MARQUES
-Frequência: Quinzenal
-Valor contrato: 801
-Valor a receber: 1341
-Vencimento: 07/12/26
-Dias vencidos: -7
-Data de registro: 12/03/26
-Cliente de: Apexis
-Juros: 36.2%
-Vezes pago: 17
-Total pago: 4930
-Multa quitação: 250
-Valor juros: 290
-Multa pagamento atual: 0
-Pagamento esperado: 290
 
 Nome: JOSIANE CRISTINA DA SILVA
 Frequência: Mensal
 Valor contrato: 900
 Valor a receber: 4000
 Vencimento: 10/12/26
-Dias vencidos: -10
+Dias vencidos: -9
 Data de registro: 11/07/26
 Cliente de: Apexis
 Parcelas: 2
@@ -1551,12 +1503,76 @@ Valor parcela: 2000
 Multa pagamento atual: 0
 Pagamento esperado: 2000
 
+Nome: DIJACI JOSE DA SILVA
+Frequência: Semanal
+Valor contrato: 500
+Valor a receber: 735
+Vencimento: 04/12/26
+Dias vencidos: -3
+Data de registro: 06/03/26
+Cliente de: Apexis
+Juros: 26.99%
+Vezes pago: 38
+Total pago: 5130
+Multa quitação: 100
+Valor juros: 135
+Multa pagamento atual: 0
+Pagamento esperado: 135
+
+Nome: VICTOR GABRIEL LIMA DOS SANTOS
+Frequência: Diária
+Valor contrato: 1500
+Valor a receber: 4464
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 24/03/26
+Cliente de: Apexis
+Parcelas: 151
+Parcelas pagas: 27
+Total pago: 972
+Em aberto: 4464
+Valor parcela: 36
+Multa pagamento atual: 0
+Pagamento esperado: 36
+
+Nome: DHEMES DOS SANTOS SILVA
+Frequência: Semanal
+Valor contrato: 600
+Valor a receber: 758
+Vencimento: 03/12/26
+Dias vencidos: -2
+Data de registro: 19/03/26
+Cliente de: Apexis
+Juros: 26.3%
+Vezes pago: 36
+Total pago: 5688
+Multa quitação: 0
+Valor juros: 158
+Multa pagamento atual: 0
+Pagamento esperado: 158
+
+Nome: FABRÍCIO DA SILVA PROFIRO
+Frequência: Diária
+Valor contrato: 1000
+Valor a receber: 4350
+Vencimento: 25/11/26
+Dias vencidos: 5
+Data de registro: 25/08/26
+Cliente de: Apexis
+Parcelas: 101
+Parcelas pagas: 6
+Total pago: 300
+Em aberto: 4350
+Valor parcela: 50
+Multa pagamento atual: 200
+Pagamento esperado: 500
+
 Nome: GEANE ALVES PALHANO
 Frequência: Mensal
 Valor contrato: 1200
 Valor a receber: 3500
 Vencimento: 07/12/26
-Dias vencidos: -7
+Dias vencidos: -6
 Data de registro: 25/08/26
 Cliente de: Apexis
 Parcelas: 7
@@ -1572,7 +1588,7 @@ Frequência: Mensal
 Valor contrato: 1000
 Valor a receber: 3500
 Vencimento: 15/12/26
-Dias vencidos: -15
+Dias vencidos: -14
 Data de registro: 22/08/26
 Cliente de: Apexis
 Parcelas: 7
@@ -1586,41 +1602,25 @@ Pagamento esperado: 500
 Nome: DAVI VIEIRA DA SILVA
 Frequência: Diária
 Valor contrato: 1000
-Valor a receber: 1300
-Vencimento: 28/11/26
-Dias vencidos: 1
+Valor a receber: 1200
+Vencimento: 01/12/26
+Dias vencidos: 0
 Data de registro: 20/08/26
 Cliente de: Apexis
 Parcelas: 49
-Parcelas pagas: 23
-Total pago: 1150
-Em aberto: 1300
+Parcelas pagas: 25
+Total pago: 1250
+Em aberto: 1200
 Valor parcela: 50
-Multa pagamento atual: 60
-Pagamento esperado: 160
-
-Nome: DHEMES DOS SANTOS SILVA
-Frequência: Semanal
-Valor contrato: 600
-Valor a receber: 758
-Vencimento: 03/12/26
-Dias vencidos: -3
-Data de registro: 19/03/26
-Cliente de: Apexis
-Juros: 26.3%
-Vezes pago: 36
-Total pago: 5688
-Multa quitação: 0
-Valor juros: 158
 Multa pagamento atual: 0
-Pagamento esperado: 158
+Pagamento esperado: 50
 
 Nome: ANA MARIA DE OLIVEIRA CANDEIRA
 Frequência: Semanal
 Valor contrato: 778
 Valor a receber: 980
 Vencimento: 04/12/26
-Dias vencidos: -4
+Dias vencidos: -3
 Data de registro: 14/08/26
 Cliente de: Apexis
 Juros: 26%
@@ -1636,7 +1636,7 @@ Frequência: Mensal
 Valor contrato: 900
 Valor a receber: 1500
 Vencimento: 25/10/26
-Dias vencidos: 36
+Dias vencidos: 37
 Data de registro: 14/08/26
 Cliente de: Apexis
 Parcelas: 2
@@ -1644,15 +1644,15 @@ Parcelas pagas: 0
 Total pago: 0
 Em aberto: 1500
 Valor parcela: 750
-Multa pagamento atual: 1480
-Pagamento esperado: 2980
+Multa pagamento atual: 1520
+Pagamento esperado: 3020
 
 Nome: FRANCINEL ANTÔNIO RODRIGUES
 Frequência: Semanal
 Valor contrato: 496
 Valor a receber: 925
 Vencimento: 04/12/26
-Dias vencidos: -4
+Dias vencidos: -3
 Data de registro: 07/08/26
 Cliente de: Apexis
 Juros: 26%
@@ -1663,764 +1663,28 @@ Valor juros: 129
 Multa pagamento atual: 0
 Pagamento esperado: 129
 
-Nome: CYNTIA DOS SANTOS
-Frequência: Diária
-Valor contrato: 1000
-Valor a receber: 100
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 17/07/26
-Cliente de: Apexis
-Parcelas: 8
-Parcelas pagas: 6
-Total pago: 300
-Em aberto: 100
-Valor parcela: 50
-Multa pagamento atual: 0
-Pagamento esperado: 50
-
-Nome: WANESSA SILVA NOLVAZ
+Nome: JOSÉ EUDSON NOGUEIRA DE SOUZA
 Frequência: Semanal
-Valor contrato: 864
-Valor a receber: 1089
-Vencimento: 05/12/26
-Dias vencidos: -5
-Data de registro: 05/09/26
-Cliente de: Apexis
-Juros: 26%
-Vezes pago: 12
-Total pago: 2700
-Multa quitação: 0
-Valor juros: 225
-Multa pagamento atual: 0
-Pagamento esperado: 225
-
-Nome: LUZINETE MENEZES MORAIS
-Frequência: Diária
-Valor contrato: 3000
-Valor a receber: 3200
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 17/12/25
-Cliente de: Apexis
-Parcelas: 171
-Parcelas pagas: 107
-Total pago: 5350
-Em aberto: 3200
-Valor parcela: 50
-Multa pagamento atual: 0
-Pagamento esperado: 50
-
-Nome: JOÃO GABRIEL LARANJEIRA DE FARIAS
-Frequência: Diária
-Valor contrato: 1000
-Valor a receber: 1250
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 13/11/26
-Cliente de: Apexis
-Parcelas: 20
-Parcelas pagas: 10
-Total pago: 1250
-Em aberto: 1250
-Valor parcela: 125
-Multa pagamento atual: 0
-Pagamento esperado: 125
-
-Nome: JOELMA MANGABEIRA CRUZ
-Frequência: Diária
-Valor contrato: 500
-Valor a receber: 1062
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 26/11/26
-Cliente de: Apexis
-Parcelas: 20
-Parcelas pagas: 2
-Total pago: 118
-Em aberto: 1062
-Valor parcela: 59
-Multa pagamento atual: 0
-Pagamento esperado: 59
-
-Nome: ROSALINE DA SILVA FARIAS
-Frequência: Diária
-Valor contrato: 400
-Valor a receber: 756
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 26/11/26
-Cliente de: Apexis
-Parcelas: 20
-Parcelas pagas: 2
-Total pago: 84
-Em aberto: 756
-Valor parcela: 42
-Multa pagamento atual: 0
-Pagamento esperado: 42
-
-Nome: NILJANIO OLIVEIRA DE MAGALHÃES
-Frequência: Diária
-Valor contrato: 1000
-Valor a receber: 1800
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 26/11/26
-Cliente de: Apexis
-Parcelas: 20
-Parcelas pagas: 2
-Total pago: 200
-Em aberto: 1800
-Valor parcela: 100
-Multa pagamento atual: 0
-Pagamento esperado: 100
-
-Nome: VICTOR CEZAR OLIVEIRA RODRIGUES
-Frequência: Diária
-Valor contrato: 1000
-Valor a receber: 1100
-Vencimento: 25/11/26
-Dias vencidos: 4
-Data de registro: 13/11/26
-Cliente de: Apexis
-Parcelas: 26
-Parcelas pagas: 9
-Total pago: 900
-Em aberto: 1100
-Valor parcela: 100
-Multa pagamento atual: 0
-Pagamento esperado: 500
-
-Nome: JENNIFER SILVA DE MATOS
-Frequência: Semanal
-Valor contrato: 1500
-Valor a receber: 1970
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 21/11/26
-Cliente de: Apexis
-Juros: 28%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 50
-Valor juros: 420
-Multa pagamento atual: 80
-Pagamento esperado: 500
-
-Nome: MARIA LAUDIELI SOUZA DA SILVA
-Frequência: Semanal
-Valor contrato: 1500
-Valor a receber: 1920
-Vencimento: 05/12/26
-Dias vencidos: -5
-Data de registro: 21/11/26
-Cliente de: Apexis
-Juros: 28%
-Vezes pago: 1
-Total pago: 420
-Multa quitação: 0
-Valor juros: 420
-Multa pagamento atual: 0
-Pagamento esperado: 420
-
-Nome: GUILHERME DA SILVA OLIVEIRA
-Frequência: Semanal
-Valor contrato: 1000
-Valor a receber: 1430
-Vencimento: 27/11/26
-Dias vencidos: 3
-Data de registro: 11/11/26
-Cliente de: Apexis
-Juros: 28%
-Vezes pago: 1
-Total pago: 280
-Multa quitação: 150
-Valor juros: 280
-Multa pagamento atual: 200
-Pagamento esperado: 480
-
-Nome: LIDIANE MESQUITA MOURA
-Frequência: Semanal
-Valor contrato: 324
-Valor a receber: 415
-Vencimento: 02/12/26
-Dias vencidos: -2
-Data de registro: 11/11/26
-Cliente de: Apexis
-Juros: 28%
-Vezes pago: 2
-Total pago: 182
-Multa quitação: 0
-Valor juros: 91
-Multa pagamento atual: 0
-Pagamento esperado: 91
-
-Nome: LAISA DA COSTA GARCIA_
-Frequência: Quinzenal
-Valor contrato: 600
-Valor a receber: 878
-Vencimento: 28/11/26
-Dias vencidos: 2
-Data de registro: 11/11/26
-Cliente de: Apexis
-Juros: 38%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 50
-Valor juros: 228
-Multa pagamento atual: 160
-Pagamento esperado: 388
-
-Nome: LUIZ RODRIGO BARBOSA OLIVERIA
-Frequência: Quinzenal
-Valor contrato: 1500
-Valor a receber: 2070
-Vencimento: 10/12/26
-Dias vencidos: -10
-Data de registro: 25/11/26
-Cliente de: Apexis
-Juros: 38%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 0
-Valor juros: 570
-Multa pagamento atual: 0
-Pagamento esperado: 570
-
-Nome: HEYD HEMILLY COSTA MATEUS
-Frequência: Semanal
-Valor contrato: 900
-Valor a receber: 1202
-Vencimento: 29/11/26
-Dias vencidos: 1
-Data de registro: 20/11/26
-Cliente de: Apexis
-Juros: 28%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 50
-Valor juros: 252
-Multa pagamento atual: 120
-Pagamento esperado: 372
-
-Nome: LARISSA BARROS DOS SANTOS
-Frequência: Semanal
-Valor contrato: 1500
-Valor a receber: 1890
-Vencimento: 04/12/26
-Dias vencidos: -4
-Data de registro: 27/11/26
-Cliente de: Apexis
-Juros: 26%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 0
-Valor juros: 390
-Multa pagamento atual: 0
-Pagamento esperado: 390
-
-Nome: ANDREZZA BARROS MEDRADA
-Frequência: Semanal
-Valor contrato: 1500
-Valor a receber: 1920
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 16/11/26
-Cliente de: Apexis
-Juros: 28%
-Vezes pago: 1
-Total pago: 420
-Multa quitação: 0
-Valor juros: 420
-Multa pagamento atual: 0
-Pagamento esperado: 420
-
-Nome: Gilson Fernandes De Oliveira Gomes
-Frequência: Diária
-Valor contrato: 1000
-Valor a receber: 2375
-Vencimento: 29/11/26
-Dias vencidos: 1
-Data de registro: 26/11/26
-Cliente de: Apexis
-Parcelas: 20
-Parcelas pagas: 1
-Total pago: 125
-Em aberto: 2375
-Valor parcela: 125
-Multa pagamento atual: 0
-Pagamento esperado: 250
-
-Nome: ERIC BRUNO FALCAO DE QUEIROZ
-Frequência: Semanal
-Valor contrato: 1000
-Valor a receber: 1880
-Vencimento: 22/11/26
-Dias vencidos: 8
-Data de registro: 13/11/26
-Cliente de: Apexis
-Juros: 23%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 650
-Valor juros: 230
-Multa pagamento atual: 400
-Pagamento esperado: 860
-
-Nome: GERDANIO DA SILVA FERREIRA
-Frequência: Semanal
-Valor contrato: 600
-Valor a receber: 768
-Vencimento: 06/12/26
-Dias vencidos: -6
-Data de registro: 15/11/26
-Cliente de: Apexis
-Juros: 28%
-Vezes pago: 2
-Total pago: 336
-Multa quitação: 0
-Valor juros: 168
-Multa pagamento atual: 0
-Pagamento esperado: 168
-
-Nome: ZILDA DAVID DA SILVA
-Frequência: Semanal
-Valor contrato: 1000
-Valor a receber: 1310
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 15/11/26
-Cliente de: Apexis
-Juros: 26%
-Vezes pago: 1
-Total pago: 260
-Multa quitação: 50
-Valor juros: 260
-Multa pagamento atual: 40
-Pagamento esperado: 300
-
-Nome: REGIANE MACÊDO DA SILVA
-Frequência: Diária
-Valor contrato: 500
-Valor a receber: 612
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 25/11/26
-Cliente de: Apexis
-Parcelas: 15
-Parcelas pagas: 3
-Total pago: 153
-Em aberto: 612
-Valor parcela: 51
-Multa pagamento atual: 0
-Pagamento esperado: 51
-
-Nome: TONYEL LEÃO AMADOR
-Frequência: Diária
-Valor contrato: 500
-Valor a receber: 432
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 13/11/26
-Cliente de: Apexis
-Parcelas: 20
-Parcelas pagas: 12
-Total pago: 648
-Em aberto: 432
-Valor parcela: 54
-Multa pagamento atual: 0
-Pagamento esperado: 54
-
-Nome: ELLEN OLIVEIRA DOS SANTOS_
-Frequência: Diária
-Valor contrato: 400
-Valor a receber: 714
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 25/11/26
-Cliente de: Apexis
-Parcelas: 20
-Parcelas pagas: 3
-Total pago: 126
-Em aberto: 714
-Valor parcela: 42
-Multa pagamento atual: -6
-Pagamento esperado: 36
-
-Nome: RICHARD RODRIGUES
-Frequência: Diária
-Valor contrato: 900
-Valor a receber: 2000
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 13/11/26
-Cliente de: Apexis
-Parcelas: 41
-Parcelas pagas: 1
-Total pago: 50
-Em aberto: 2000
-Valor parcela: 50
-Multa pagamento atual: -10
-Pagamento esperado: 40
-
-Nome: IDEVALDO JOSÉ PINTO JUNIOR
-Frequência: Diária
-Valor contrato: 1000
-Valor a receber: 900
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 25/11/26
-Cliente de: Apexis
-Parcelas: 20
-Parcelas pagas: 2
-Total pago: 100
-Em aberto: 900
-Valor parcela: 50
-Multa pagamento atual: 0
-Pagamento esperado: 50
-
-Nome: LUCAS GABRIEL DE OLIVEIRA
-Frequência: Diária
-Valor contrato: 300
-Valor a receber: 400
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 24/11/26
-Cliente de: Apexis
-Parcelas: 20
-Parcelas pagas: 4
-Total pago: 100
-Em aberto: 400
-Valor parcela: 25
-Multa pagamento atual: 0
-Pagamento esperado: 25
-
-Nome: TIAGO SOUZA CRISOSTOMO
-Frequência: Diária
-Valor contrato: 800
-Valor a receber: 539
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 13/11/26
-Cliente de: Apexis
-Parcelas: 20
-Parcelas pagas: 13
-Total pago: 1001
-Em aberto: 539
-Valor parcela: 77
-Multa pagamento atual: 0
-Pagamento esperado: 77
-
-Nome: RAFAEL NEVES SANTAMARIA
-Frequência: Diária
-Valor contrato: 1000
-Valor a receber: 2000
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 23/11/26
-Cliente de: Apexis
-Parcelas: 20
-Parcelas pagas: 4
-Total pago: 500
-Em aberto: 2000
-Valor parcela: 125
-Multa pagamento atual: 0
-Pagamento esperado: 125
-
-Nome: JOÃO VICTOR DA SILVA MENDES
-Frequência: Semanal
-Valor contrato: 774
-Valor a receber: 991
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 13/11/26
-Cliente de: Apexis
-Juros: 28%
-Vezes pago: 2
-Total pago: 434
-Multa quitação: 0
-Valor juros: 217
-Multa pagamento atual: 0
-Pagamento esperado: 217
-
-Nome: ELISSON DA SILVA REIS_
-Frequência: Diária
-Valor contrato: 900
-Valor a receber: 664
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 12/11/26
-Cliente de: Apexis
-Parcelas: 20
-Parcelas pagas: 12
-Total pago: 996
-Em aberto: 664
-Valor parcela: 83
-Multa pagamento atual: 0
-Pagamento esperado: 83
-
-Nome: MARIA DE FÁTIMA LOPES SANTOS_
-Frequência: Quinzenal
-Valor contrato: 500
-Valor a receber: 680
+Valor contrato: 200
+Valor a receber: 752
 Vencimento: 03/12/26
-Dias vencidos: -3
-Data de registro: 03/11/26
-Cliente de: Apexis
-Juros: 36%
-Vezes pago: 1
-Total pago: 180
-Multa quitação: 0
-Valor juros: 180
-Multa pagamento atual: 0
-Pagamento esperado: 180
-
-Nome: CECILIA CAROLINE SANTOS MAGALHAES
-Frequência: Diária
-Valor contrato: 1000
-Valor a receber: 1250
-Vencimento: 28/11/26
-Dias vencidos: 1
-Data de registro: 05/11/26
-Cliente de: Apexis
-Parcelas: 20
-Parcelas pagas: 10
-Total pago: 1250
-Em aberto: 1250
-Valor parcela: 125
-Multa pagamento atual: 65
-Pagamento esperado: 315
-
-Nome: JOAO CARLOS DO NASCIMENTO LIMA
-Frequência: Diária
-Valor contrato: 800
-Valor a receber: 1125
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 21/11/26
-Cliente de: Apexis
-Parcelas: 20
-Parcelas pagas: 5
-Total pago: 375
-Em aberto: 1125
-Valor parcela: 75
-Multa pagamento atual: 0
-Pagamento esperado: 75
-
-Nome: AIRTON PACHECO ALMEIDA
-Frequência: Semanal
-Valor contrato: 900
-Valor a receber: 1334
-Vencimento: 28/11/26
-Dias vencidos: 2
-Data de registro: 05/11/26
-Cliente de: Apexis
-Juros: 26%
-Vezes pago: 2
-Total pago: 468
-Multa quitação: 200
-Valor juros: 234
-Multa pagamento atual: 294
-Pagamento esperado: 528
-
-Nome: DEBORA SANTOS DE ALMEIDA
-Frequência: Diária
-Valor contrato: 1000
-Valor a receber: 620
-Vencimento: 29/11/26
-Dias vencidos: 1
-Data de registro: 05/11/26
-Cliente de: Apexis
-Parcelas: 20
-Parcelas pagas: 15
-Total pago: 1860
-Em aberto: 620
-Valor parcela: 124
-Multa pagamento atual: 0
-Pagamento esperado: 248
-
-Nome: MARIA LUIZA SOUSA LIMA
-Frequência: Semanal
-Valor contrato: 900
-Valor a receber: 1152
-Vencimento: 05/12/26
-Dias vencidos: -5
-Data de registro: 28/11/26
-Cliente de: Apexis
-Juros: 28%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 0
-Valor juros: 252
-Multa pagamento atual: 0
-Pagamento esperado: 252
-
-Nome: SUELLEN DE SOUZA PEREIRA
-Frequência: Semanal
-Valor contrato: 2500
-Valor a receber: 3200
-Vencimento: 02/12/26
 Dias vencidos: -2
-Data de registro: 04/11/26
+Data de registro: 10/09/26
 Cliente de: Apexis
 Juros: 26%
-Vezes pago: 3
-Total pago: 1950
-Multa quitação: 50
-Valor juros: 650
+Vezes pago: 10
+Total pago: 520
+Multa quitação: 500
+Valor juros: 52
 Multa pagamento atual: 0
-Pagamento esperado: 650
-
-Nome: WILLIAN RODRIGUES MEIRELES
-Frequência: Semanal
-Valor contrato: 500
-Valor a receber: 6000
-Vencimento: 03/12/26
-Dias vencidos: -3
-Data de registro: 19/11/26
-Cliente de: Apexis
-Parcelas: 25
-Parcelas pagas: 1
-Total pago: 250
-Em aberto: 6000
-Valor parcela: 250
-Multa pagamento atual: -40
-Pagamento esperado: 210
-
-Nome: DHIOVANA MAGDA RIBEIRO ARAÚJO
-Frequência: Semanal
-Valor contrato: 1500
-Valor a receber: 2140
-Vencimento: 26/11/26
-Dias vencidos: 4
-Data de registro: 03/11/26
-Cliente de: Apexis
-Juros: 26%
-Vezes pago: 2
-Total pago: 780
-Multa quitação: 250
-Valor juros: 390
-Multa pagamento atual: 240
-Pagamento esperado: 630
-
-Nome: TIAGO MARTINS ANDRADE
-Frequência: Diária
-Valor contrato: 600
-Valor a receber: 315
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 05/11/26
-Cliente de: Apexis
-Parcelas: 21
-Parcelas pagas: 16
-Total pago: 1008
-Em aberto: 315
-Valor parcela: 63
-Multa pagamento atual: 0
-Pagamento esperado: 63
-
-Nome: JHONES DE SOUSA
-Frequência: Semanal
-Valor contrato: 500
-Valor a receber: 640
-Vencimento: 05/12/26
-Dias vencidos: -5
-Data de registro: 28/11/26
-Cliente de: Apexis
-Juros: 28%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 0
-Valor juros: 140
-Multa pagamento atual: 0
-Pagamento esperado: 140
-
-Nome: TENNANT MILLER CARVALHO PANTOJA
-Frequência: Quinzenal
-Valor contrato: 500
-Valor a receber: 675
-Vencimento: 13/12/26
-Dias vencidos: -13
-Data de registro: 28/11/26
-Cliente de: Apexis
-Juros: 35%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 0
-Valor juros: 175
-Multa pagamento atual: 0
-Pagamento esperado: 175
-
-Nome: REGIS AGUIAR DA SILVA
-Frequência: Diária
-Valor contrato: 1000
-Valor a receber: 747
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 02/11/26
-Cliente de: Apexis
-Parcelas: 23
-Parcelas pagas: 14
-Total pago: 1162
-Em aberto: 747
-Valor parcela: 83
-Multa pagamento atual: 28
-Pagamento esperado: 111
-
-Nome: VITOR DE SOUZA E SOUZA
-Frequência: Semanal
-Valor contrato: 900
-Valor a receber: 1202
-Vencimento: 29/11/26
-Dias vencidos: 1
-Data de registro: 20/11/26
-Cliente de: Apexis
-Juros: 28%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 50
-Valor juros: 252
-Multa pagamento atual: 120
-Pagamento esperado: 372
-
-Nome: ITALO MUNIZ GUEDES
-Frequência: Semanal
-Valor contrato: 1000
-Valor a receber: 1260
-Vencimento: 05/12/26
-Dias vencidos: -5
-Data de registro: 28/11/26
-Cliente de: Apexis
-Juros: 26%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 0
-Valor juros: 260
-Multa pagamento atual: 0
-Pagamento esperado: 260
-
-Nome: ANDERSON CLEYTON AZEVEDO DE SOUZA
-Frequência: Semanal
-Valor contrato: 500
-Valor a receber: 785
-Vencimento: 04/12/26
-Dias vencidos: -4
-Data de registro: 08/05/26
-Cliente de: Apexis
-Juros: 27%
-Vezes pago: 29
-Total pago: 3915
-Multa quitação: 150
-Valor juros: 135
-Multa pagamento atual: 0
-Pagamento esperado: 135
+Pagamento esperado: 52
 
 Nome: MARIA APARECIDA SOARES CAVALCANTE  SILVA
 Frequência: Semanal
 Valor contrato: 2185
 Valor a receber: 300
 Vencimento: 01/12/26
-Dias vencidos: -1
+Dias vencidos: 0
 Data de registro: 08/05/26
 Cliente de: Apexis
 Parcelas: 5
@@ -2431,44 +1695,300 @@ Valor parcela: 100
 Multa pagamento atual: 0
 Pagamento esperado: 100
 
-Nome: TALITTA REGINA DE OLIVEIRA FERREIRA
+Nome: ERIC BRUNO FALCAO DE QUEIROZ
 Frequência: Semanal
-Valor contrato: 311
-Valor a receber: 1045
-Vencimento: 03/12/26
-Dias vencidos: -3
-Data de registro: 07/05/26
+Valor contrato: 1000
+Valor a receber: 1980
+Vencimento: 22/11/26
+Dias vencidos: 9
+Data de registro: 13/11/26
 Cliente de: Apexis
-Juros: 27%
-Vezes pago: 28
-Total pago: 2352
-Multa quitação: 650
-Valor juros: 84
-Multa pagamento atual: 0
-Pagamento esperado: 84
+Juros: 23%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 750
+Valor juros: 230
+Multa pagamento atual: 440
+Pagamento esperado: 900
 
-Nome: JORGE LUIS RAMOS PEREIRA
+Nome: NILJANIO OLIVEIRA DE MAGALHÃES
 Frequência: Diária
 Valor contrato: 1000
-Valor a receber: 2375
-Vencimento: 30/11/26
+Valor a receber: 1700
+Vencimento: 01/12/26
 Dias vencidos: 0
-Data de registro: 27/11/26
+Data de registro: 26/11/26
 Cliente de: Apexis
 Parcelas: 20
-Parcelas pagas: 1
+Parcelas pagas: 3
+Total pago: 300
+Em aberto: 1700
+Valor parcela: 100
+Multa pagamento atual: 0
+Pagamento esperado: 100
+
+Nome: IDEVALDO JOSÉ PINTO JUNIOR
+Frequência: Diária
+Valor contrato: 1000
+Valor a receber: 850
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 25/11/26
+Cliente de: Apexis
+Parcelas: 20
+Parcelas pagas: 3
+Total pago: 150
+Em aberto: 850
+Valor parcela: 50
+Multa pagamento atual: 0
+Pagamento esperado: 50
+
+Nome: TIAGO SOUZA CRISOSTOMO
+Frequência: Diária
+Valor contrato: 800
+Valor a receber: 462
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 13/11/26
+Cliente de: Apexis
+Parcelas: 20
+Parcelas pagas: 14
+Total pago: 1078
+Em aberto: 462
+Valor parcela: 77
+Multa pagamento atual: 0
+Pagamento esperado: 77
+
+Nome: ELLEN OLIVEIRA DOS SANTOS_
+Frequência: Diária
+Valor contrato: 400
+Valor a receber: 672
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 25/11/26
+Cliente de: Apexis
+Parcelas: 20
+Parcelas pagas: 4
+Total pago: 168
+Em aberto: 672
+Valor parcela: 42
+Multa pagamento atual: 0
+Pagamento esperado: 42
+
+Nome: REGIANE MACÊDO DA SILVA
+Frequência: Diária
+Valor contrato: 500
+Valor a receber: 510
+Vencimento: 02/12/26
+Dias vencidos: -1
+Data de registro: 25/11/26
+Cliente de: Apexis
+Parcelas: 15
+Parcelas pagas: 5
+Total pago: 255
+Em aberto: 510
+Valor parcela: 51
+Multa pagamento atual: 0
+Pagamento esperado: 51
+
+Nome: LUCAS GABRIEL DE OLIVEIRA
+Frequência: Diária
+Valor contrato: 300
+Valor a receber: 375
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 24/11/26
+Cliente de: Apexis
+Parcelas: 20
+Parcelas pagas: 5
 Total pago: 125
-Em aberto: 2375
+Em aberto: 375
+Valor parcela: 25
+Multa pagamento atual: 0
+Pagamento esperado: 25
+
+Nome: TONYEL LEÃO AMADOR
+Frequência: Diária
+Valor contrato: 500
+Valor a receber: 378
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 13/11/26
+Cliente de: Apexis
+Parcelas: 20
+Parcelas pagas: 13
+Total pago: 702
+Em aberto: 378
+Valor parcela: 54
+Multa pagamento atual: 0
+Pagamento esperado: 54
+
+Nome: VICTOR CEZAR OLIVEIRA RODRIGUES
+Frequência: Diária
+Valor contrato: 1000
+Valor a receber: 1100
+Vencimento: 25/11/26
+Dias vencidos: 5
+Data de registro: 13/11/26
+Cliente de: Apexis
+Parcelas: 28
+Parcelas pagas: 9
+Total pago: 900
+Em aberto: 1100
+Valor parcela: 100
+Multa pagamento atual: 0
+Pagamento esperado: 600
+
+Nome: JOÃO GABRIEL LARANJEIRA DE FARIAS
+Frequência: Diária
+Valor contrato: 1000
+Valor a receber: 1125
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 13/11/26
+Cliente de: Apexis
+Parcelas: 20
+Parcelas pagas: 11
+Total pago: 1375
+Em aberto: 1125
 Valor parcela: 125
 Multa pagamento atual: 0
 Pagamento esperado: 125
+
+Nome: HEYD HEMILLY COSTA MATEUS
+Frequência: Semanal
+Valor contrato: 900
+Valor a receber: 1202
+Vencimento: 29/11/26
+Dias vencidos: 2
+Data de registro: 20/11/26
+Cliente de: Apexis
+Juros: 28%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 50
+Valor juros: 252
+Multa pagamento atual: 160
+Pagamento esperado: 412
+
+Nome: LUIZ RODRIGO BARBOSA OLIVERIA
+Frequência: Quinzenal
+Valor contrato: 1500
+Valor a receber: 2070
+Vencimento: 10/12/26
+Dias vencidos: -9
+Data de registro: 25/11/26
+Cliente de: Apexis
+Juros: 38%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 0
+Valor juros: 570
+Multa pagamento atual: 0
+Pagamento esperado: 570
+
+Nome: LAISA DA COSTA GARCIA_
+Frequência: Quinzenal
+Valor contrato: 600
+Valor a receber: 878
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 11/11/26
+Cliente de: Apexis
+Juros: 38%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 50
+Valor juros: 228
+Multa pagamento atual: 20
+Pagamento esperado: 248
+
+Nome: LIDIANE MESQUITA MOURA
+Frequência: Semanal
+Valor contrato: 324
+Valor a receber: 415
+Vencimento: 02/12/26
+Dias vencidos: -1
+Data de registro: 11/11/26
+Cliente de: Apexis
+Juros: 28%
+Vezes pago: 2
+Total pago: 182
+Multa quitação: 0
+Valor juros: 91
+Multa pagamento atual: 0
+Pagamento esperado: 91
+
+Nome: GUILHERME DA SILVA OLIVEIRA
+Frequência: Semanal
+Valor contrato: 1000
+Valor a receber: 1530
+Vencimento: 27/11/26
+Dias vencidos: 4
+Data de registro: 11/11/26
+Cliente de: Apexis
+Juros: 28%
+Vezes pago: 1
+Total pago: 280
+Multa quitação: 250
+Valor juros: 280
+Multa pagamento atual: 240
+Pagamento esperado: 520
+
+Nome: RICHARD RODRIGUES
+Frequência: Diária
+Valor contrato: 900
+Valor a receber: 1950
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 13/11/26
+Cliente de: Apexis
+Parcelas: 41
+Parcelas pagas: 2
+Total pago: 100
+Em aberto: 1950
+Valor parcela: 50
+Multa pagamento atual: 0
+Pagamento esperado: 50
+
+Nome: JENNIFER SILVA DE MATOS
+Frequência: Semanal
+Valor contrato: 1500
+Valor a receber: 1970
+Vencimento: 30/11/26
+Dias vencidos: 1
+Data de registro: 21/11/26
+Cliente de: Apexis
+Juros: 28%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 50
+Valor juros: 420
+Multa pagamento atual: 120
+Pagamento esperado: 540
+
+Nome: VITOR DE SOUZA E SOUZA
+Frequência: Semanal
+Valor contrato: 900
+Valor a receber: 1202
+Vencimento: 29/11/26
+Dias vencidos: 2
+Data de registro: 20/11/26
+Cliente de: Apexis
+Juros: 28%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 50
+Valor juros: 252
+Multa pagamento atual: 160
+Pagamento esperado: 412
 
 Nome: HEDSON CESAR RODRIGUES CRUZ
 Frequência: Semanal
 Valor contrato: 600
 Valor a receber: 768
 Vencimento: 04/12/26
-Dias vencidos: -4
+Dias vencidos: -3
 Data de registro: 20/11/26
 Cliente de: Apexis
 Juros: 28%
@@ -2479,44 +1999,300 @@ Valor juros: 168
 Multa pagamento atual: 0
 Pagamento esperado: 168
 
-Nome: SUELEN CRISTINA FERREIRA MAGALHÃES
+Nome: RAFAEL SILVA PINHEIRO
+Frequência: Semanal
+Valor contrato: 483
+Valor a receber: 15509
+Vencimento: 12/07/26
+Dias vencidos: 142
+Data de registro: 20/05/26
+Cliente de: Apexis
+Juros: 26.1%
+Vezes pago: 6
+Total pago: 756
+Multa quitação: 14900
+Valor juros: 126
+Multa pagamento atual: 4055
+Pagamento esperado: 6701
+
+Nome: ELIAS ROSA DA SILVA
 Frequência: Diária
-Valor contrato: 1000
-Valor a receber: 1273
-Vencimento: 30/11/26
+Valor contrato: 700
+Valor a receber: 804
+Vencimento: 01/12/26
 Dias vencidos: 0
-Data de registro: 27/11/26
+Data de registro: 20/11/26
 Cliente de: Apexis
 Parcelas: 20
-Parcelas pagas: 1
-Total pago: 67
-Em aberto: 1273
+Parcelas pagas: 8
+Total pago: 536
+Em aberto: 804
 Valor parcela: 67
 Multa pagamento atual: 0
 Pagamento esperado: 67
 
-Nome: LUCIENE SANTOS DA SILVA
-Frequência: Quinzenal
-Valor contrato: 1500
-Valor a receber: 2620
-Vencimento: 23/11/26
-Dias vencidos: 7
-Data de registro: 06/11/26
+Nome: ANDERSON CLEYTON AZEVEDO DE SOUZA
+Frequência: Semanal
+Valor contrato: 500
+Valor a receber: 785
+Vencimento: 04/12/26
+Dias vencidos: -3
+Data de registro: 08/05/26
 Cliente de: Apexis
-Juros: 38%
+Juros: 27%
+Vezes pago: 29
+Total pago: 3915
+Multa quitação: 150
+Valor juros: 135
+Multa pagamento atual: 0
+Pagamento esperado: 135
+
+Nome: JOÃO VICTOR DA SILVA MENDES
+Frequência: Semanal
+Valor contrato: 774
+Valor a receber: 991
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 13/11/26
+Cliente de: Apexis
+Juros: 28%
+Vezes pago: 2
+Total pago: 434
+Multa quitação: 0
+Valor juros: 217
+Multa pagamento atual: 40
+Pagamento esperado: 257
+
+Nome: JOAO CARLOS DO NASCIMENTO LIMA
+Frequência: Diária
+Valor contrato: 800
+Valor a receber: 1125
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 21/11/26
+Cliente de: Apexis
+Parcelas: 20
+Parcelas pagas: 5
+Total pago: 375
+Em aberto: 1125
+Valor parcela: 75
+Multa pagamento atual: 40
+Pagamento esperado: 115
+
+Nome: ELISSON DA SILVA REIS_
+Frequência: Diária
+Valor contrato: 900
+Valor a receber: 664
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 12/11/26
+Cliente de: Apexis
+Parcelas: 20
+Parcelas pagas: 12
+Total pago: 996
+Em aberto: 664
+Valor parcela: 83
+Multa pagamento atual: 40
+Pagamento esperado: 123
+
+Nome: WILLIAN RODRIGUES MEIRELES
+Frequência: Semanal
+Valor contrato: 500
+Valor a receber: 6000
+Vencimento: 03/12/26
+Dias vencidos: -2
+Data de registro: 19/11/26
+Cliente de: Apexis
+Parcelas: 25
+Parcelas pagas: 1
+Total pago: 250
+Em aberto: 6000
+Valor parcela: 250
+Multa pagamento atual: -40
+Pagamento esperado: 210
+
+Nome: MARIA LAUDIELI SOUZA DA SILVA
+Frequência: Semanal
+Valor contrato: 1500
+Valor a receber: 1920
+Vencimento: 05/12/26
+Dias vencidos: -4
+Data de registro: 21/11/26
+Cliente de: Apexis
+Juros: 28%
+Vezes pago: 1
+Total pago: 420
+Multa quitação: 0
+Valor juros: 420
+Multa pagamento atual: 0
+Pagamento esperado: 420
+
+Nome: ANDREZZA BARROS MEDRADA
+Frequência: Semanal
+Valor contrato: 1500
+Valor a receber: 1920
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 16/11/26
+Cliente de: Apexis
+Juros: 28%
+Vezes pago: 1
+Total pago: 420
+Multa quitação: 0
+Valor juros: 420
+Multa pagamento atual: 40
+Pagamento esperado: 460
+
+Nome: GERDANIO DA SILVA FERREIRA
+Frequência: Semanal
+Valor contrato: 600
+Valor a receber: 768
+Vencimento: 06/12/26
+Dias vencidos: -5
+Data de registro: 15/11/26
+Cliente de: Apexis
+Juros: 28%
+Vezes pago: 2
+Total pago: 336
+Multa quitação: 0
+Valor juros: 168
+Multa pagamento atual: 0
+Pagamento esperado: 168
+
+Nome: RAFAEL NEVES SANTAMARIA
+Frequência: Diária
+Valor contrato: 1000
+Valor a receber: 1875
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 23/11/26
+Cliente de: Apexis
+Parcelas: 20
+Parcelas pagas: 5
+Total pago: 625
+Em aberto: 1875
+Valor parcela: 125
+Multa pagamento atual: 0
+Pagamento esperado: 125
+
+Nome: ZILDA DAVID DA SILVA
+Frequência: Semanal
+Valor contrato: 1000
+Valor a receber: 1360
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 15/11/26
+Cliente de: Apexis
+Juros: 26%
+Vezes pago: 1
+Total pago: 260
+Multa quitação: 100
+Valor juros: 260
+Multa pagamento atual: 80
+Pagamento esperado: 340
+
+Nome: RAYRA DE SOUZA RIBEIRO
+Frequência: Diária
+Valor contrato: 31
+Valor a receber: 248
+Vencimento: 02/12/26
+Dias vencidos: -1
+Data de registro: 21/11/26
+Cliente de: Apexis
+Parcelas: 15
+Parcelas pagas: 7
+Total pago: 217
+Em aberto: 248
+Valor parcela: 31
+Multa pagamento atual: 0
+Pagamento esperado: 31
+
+Nome: LARISSA BARROS DOS SANTOS
+Frequência: Semanal
+Valor contrato: 1500
+Valor a receber: 1890
+Vencimento: 04/12/26
+Dias vencidos: -3
+Data de registro: 27/11/26
+Cliente de: Apexis
+Juros: 26%
 Vezes pago: 0
 Total pago: 0
-Multa quitação: 550
-Valor juros: 570
-Multa pagamento atual: 360
-Pagamento esperado: 930
+Multa quitação: 0
+Valor juros: 390
+Multa pagamento atual: 0
+Pagamento esperado: 390
+
+Nome: CECILIA CAROLINE SANTOS MAGALHAES
+Frequência: Diária
+Valor contrato: 1000
+Valor a receber: 1250
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 05/11/26
+Cliente de: Apexis
+Parcelas: 20
+Parcelas pagas: 10
+Total pago: 1250
+Em aberto: 1250
+Valor parcela: 125
+Multa pagamento atual: 5
+Pagamento esperado: 130
+
+Nome: TIAGO MARTINS ANDRADE
+Frequência: Diária
+Valor contrato: 600
+Valor a receber: 252
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 05/11/26
+Cliente de: Apexis
+Parcelas: 21
+Parcelas pagas: 17
+Total pago: 1071
+Em aberto: 252
+Valor parcela: 63
+Multa pagamento atual: 0
+Pagamento esperado: 63
+
+Nome: AIRTON PACHECO ALMEIDA
+Frequência: Semanal
+Valor contrato: 900
+Valor a receber: 1334
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 05/11/26
+Cliente de: Apexis
+Juros: 26%
+Vezes pago: 2
+Total pago: 468
+Multa quitação: 200
+Valor juros: 234
+Multa pagamento atual: 4
+Pagamento esperado: 238
+
+Nome: Gilson Fernandes De Oliveira Gomes
+Frequência: Diária
+Valor contrato: 1000
+Valor a receber: 2250
+Vencimento: 30/11/26
+Dias vencidos: 1
+Data de registro: 26/11/26
+Cliente de: Apexis
+Parcelas: 20
+Parcelas pagas: 2
+Total pago: 250
+Em aberto: 2250
+Valor parcela: 125
+Multa pagamento atual: 0
+Pagamento esperado: 250
 
 Nome: JORGE MAIKON QUEIROZ DA SILVA
 Frequência: Semanal
 Valor contrato: 500
 Valor a receber: 640
 Vencimento: 04/12/26
-Dias vencidos: -4
+Dias vencidos: -3
 Data de registro: 27/11/26
 Cliente de: Apexis
 Juros: 28%
@@ -2527,12 +2303,28 @@ Valor juros: 140
 Multa pagamento atual: 0
 Pagamento esperado: 140
 
+Nome: LUCIENE SANTOS DA SILVA
+Frequência: Quinzenal
+Valor contrato: 1500
+Valor a receber: 2720
+Vencimento: 23/11/26
+Dias vencidos: 8
+Data de registro: 06/11/26
+Cliente de: Apexis
+Juros: 38%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 650
+Valor juros: 570
+Multa pagamento atual: 400
+Pagamento esperado: 970
+
 Nome: TIAGO PROCHNOW
 Frequência: Diária
 Valor contrato: 700
 Valor a receber: 737
 Vencimento: 30/11/26
-Dias vencidos: 0
+Dias vencidos: 1
 Data de registro: 06/11/26
 Cliente de: Apexis
 Parcelas: 23
@@ -2541,158 +2333,286 @@ Total pago: 804
 Em aberto: 737
 Valor parcela: 67
 Multa pagamento atual: 40
-Pagamento esperado: 107
+Pagamento esperado: 174
 
-Nome: RAYRA DE SOUZA RIBEIRO
-Frequência: Diária
-Valor contrato: 31
-Valor a receber: 279
-Vencimento: 01/12/26
-Dias vencidos: -1
-Data de registro: 21/11/26
-Cliente de: Apexis
-Parcelas: 15
-Parcelas pagas: 6
-Total pago: 186
-Em aberto: 279
-Valor parcela: 31
-Multa pagamento atual: 0
-Pagamento esperado: 31
-
-Nome: CRISTIANO DE SALES CARNEIRO_
+Nome: DEBORA SANTOS DE ALMEIDA
 Frequência: Diária
 Valor contrato: 1000
-Valor a receber: 1008
+Valor a receber: 496
 Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 10/11/26
-Cliente de: Apexis
-Parcelas: 18
-Parcelas pagas: 9
-Total pago: 1008
-Em aberto: 1008
-Valor parcela: 112
-Multa pagamento atual: 0
-Pagamento esperado: 112
-
-Nome: ELIAS ROSA DA SILVA
-Frequência: Diária
-Valor contrato: 700
-Valor a receber: 871
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 20/11/26
+Dias vencidos: 1
+Data de registro: 05/11/26
 Cliente de: Apexis
 Parcelas: 20
-Parcelas pagas: 7
-Total pago: 469
-Em aberto: 871
+Parcelas pagas: 16
+Total pago: 1984
+Em aberto: 496
+Valor parcela: 124
+Multa pagamento atual: -40
+Pagamento esperado: 208
+
+Nome: JORGE LUIS RAMOS PEREIRA
+Frequência: Diária
+Valor contrato: 1000
+Valor a receber: 2250
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 27/11/26
+Cliente de: Apexis
+Parcelas: 20
+Parcelas pagas: 2
+Total pago: 250
+Em aberto: 2250
+Valor parcela: 125
+Multa pagamento atual: 0
+Pagamento esperado: 125
+
+Nome: SUELEN CRISTINA FERREIRA MAGALHÃES
+Frequência: Diária
+Valor contrato: 1000
+Valor a receber: 1206
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 27/11/26
+Cliente de: Apexis
+Parcelas: 20
+Parcelas pagas: 2
+Total pago: 134
+Em aberto: 1206
 Valor parcela: 67
 Multa pagamento atual: 0
 Pagamento esperado: 67
 
-Nome: LEANDRO CARDOSO DE CARVALHO
-Frequência: Personalizado
+Nome: CRISTIANO DE SALES CARNEIRO_
+Frequência: Diária
 Valor contrato: 1000
-Valor a receber: 1500
+Valor a receber: 896
 Vencimento: 01/12/26
-Dias vencidos: -1
-Data de registro: 02/07/26
-Cliente de: Beiço
-Juros: 25.8%
-Vezes pago: 1
-Total pago: 1500
-Multa quitação: 0
-Valor juros: 1500
-Multa pagamento atual: 0
-Pagamento esperado: 1500
-
-Nome: AWANCER JUNIOR DIAS LIMA
-Frequência: Semanal
-Valor contrato: 800
-Valor a receber: 1008
-Vencimento: 05/12/26
-Dias vencidos: -5
-Data de registro: 18/07/26
-Cliente de: Beiço
-Juros: 26%
-Vezes pago: 19
-Total pago: 3952
-Multa quitação: 0
-Valor juros: 208
-Multa pagamento atual: 0
-Pagamento esperado: 208
-
-Nome: JUAN SANTANA DE SOUSA
-Frequência: Semanal
-Valor contrato: 800
-Valor a receber: 1008
-Vencimento: 03/08/26
-Dias vencidos: 119
-Data de registro: 18/07/26
-Cliente de: Beiço
-Juros: 26%
-Vezes pago: 1
-Total pago: 208
-Multa quitação: 0
-Valor juros: 208
-Multa pagamento atual: 1870
-Pagamento esperado: 5614
-
-Nome: KLEYTON WILLIAM BORGES DA COSTA
-Frequência: Semanal
-Valor contrato: 500
-Valor a receber: 900
-Vencimento: 03/12/26
-Dias vencidos: -3
-Data de registro: 26/09/26
-Cliente de: Beiço
-Parcelas: 6
-Parcelas pagas: 4
-Total pago: 1800
-Em aberto: 900
-Valor parcela: 450
-Multa pagamento atual: 0
-Pagamento esperado: 450
-
-Nome: VALDEIR SOUSA BEZERRA_
-Frequência: Semanal
-Valor contrato: 700
-Valor a receber: 880
-Vencimento: 30/11/26
 Dias vencidos: 0
-Data de registro: 10/08/26
-Cliente de: Beiço
-Juros: 25.71429%
-Vezes pago: 15
-Total pago: 2700
+Data de registro: 10/11/26
+Cliente de: Apexis
+Parcelas: 18
+Parcelas pagas: 10
+Total pago: 1120
+Em aberto: 896
+Valor parcela: 112
+Multa pagamento atual: 0
+Pagamento esperado: 112
+
+Nome: SUELLEN DE SOUZA PEREIRA
+Frequência: Semanal
+Valor contrato: 2500
+Valor a receber: 3200
+Vencimento: 02/12/26
+Dias vencidos: -1
+Data de registro: 04/11/26
+Cliente de: Apexis
+Juros: 26%
+Vezes pago: 3
+Total pago: 1950
+Multa quitação: 50
+Valor juros: 650
+Multa pagamento atual: 0
+Pagamento esperado: 650
+
+Nome: TALITTA REGINA DE OLIVEIRA FERREIRA
+Frequência: Semanal
+Valor contrato: 311
+Valor a receber: 1045
+Vencimento: 03/12/26
+Dias vencidos: -2
+Data de registro: 07/05/26
+Cliente de: Apexis
+Juros: 27%
+Vezes pago: 28
+Total pago: 2352
+Multa quitação: 650
+Valor juros: 84
+Multa pagamento atual: 0
+Pagamento esperado: 84
+
+Nome: MARIA LUIZA SOUSA LIMA
+Frequência: Semanal
+Valor contrato: 900
+Valor a receber: 1152
+Vencimento: 05/12/26
+Dias vencidos: -4
+Data de registro: 28/11/26
+Cliente de: Apexis
+Juros: 28%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 0
+Valor juros: 252
+Multa pagamento atual: 0
+Pagamento esperado: 252
+
+Nome: ROSALINE DA SILVA FARIAS
+Frequência: Diária
+Valor contrato: 400
+Valor a receber: 714
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 26/11/26
+Cliente de: Apexis
+Parcelas: 20
+Parcelas pagas: 3
+Total pago: 126
+Em aberto: 714
+Valor parcela: 42
+Multa pagamento atual: 0
+Pagamento esperado: 42
+
+Nome: ITALO MUNIZ GUEDES
+Frequência: Semanal
+Valor contrato: 1000
+Valor a receber: 1260
+Vencimento: 05/12/26
+Dias vencidos: -4
+Data de registro: 28/11/26
+Cliente de: Apexis
+Juros: 26%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 0
+Valor juros: 260
+Multa pagamento atual: 0
+Pagamento esperado: 260
+
+Nome: DHIOVANA MAGDA RIBEIRO ARAÚJO
+Frequência: Semanal
+Valor contrato: 1500
+Valor a receber: 2240
+Vencimento: 26/11/26
+Dias vencidos: 5
+Data de registro: 03/11/26
+Cliente de: Apexis
+Juros: 26%
+Vezes pago: 2
+Total pago: 780
+Multa quitação: 350
+Valor juros: 390
+Multa pagamento atual: 280
+Pagamento esperado: 670
+
+Nome: REGIS AGUIAR DA SILVA
+Frequência: Diária
+Valor contrato: 1000
+Valor a receber: 664
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 02/11/26
+Cliente de: Apexis
+Parcelas: 23
+Parcelas pagas: 15
+Total pago: 1245
+Em aberto: 664
+Valor parcela: 83
+Multa pagamento atual: 0
+Pagamento esperado: 83
+
+Nome: TENNANT MILLER CARVALHO PANTOJA
+Frequência: Quinzenal
+Valor contrato: 500
+Valor a receber: 675
+Vencimento: 13/12/26
+Dias vencidos: -12
+Data de registro: 28/11/26
+Cliente de: Apexis
+Juros: 35%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 0
+Valor juros: 175
+Multa pagamento atual: 0
+Pagamento esperado: 175
+
+Nome: MARIA DE FÁTIMA LOPES SANTOS_
+Frequência: Quinzenal
+Valor contrato: 500
+Valor a receber: 680
+Vencimento: 03/12/26
+Dias vencidos: -2
+Data de registro: 03/11/26
+Cliente de: Apexis
+Juros: 36%
+Vezes pago: 1
+Total pago: 180
 Multa quitação: 0
 Valor juros: 180
 Multa pagamento atual: 0
 Pagamento esperado: 180
 
-Nome: ANTÔNIO LIMA DE ALMEIDA
+Nome: JHONES DE SOUSA
 Frequência: Semanal
-Valor contrato: 700
-Valor a receber: 883
-Vencimento: 22/08/26
-Dias vencidos: 100
-Data de registro: 16/06/26
-Cliente de: Beiço
-Juros: 26.12857%
-Vezes pago: 7
-Total pago: 1281
+Valor contrato: 500
+Valor a receber: 640
+Vencimento: 05/12/26
+Dias vencidos: -4
+Data de registro: 28/11/26
+Cliente de: Apexis
+Juros: 28%
+Vezes pago: 0
+Total pago: 0
 Multa quitação: 0
-Valor juros: 183
-Multa pagamento atual: 1670
-Pagamento esperado: 4415
+Valor juros: 140
+Multa pagamento atual: 0
+Pagamento esperado: 140
+
+Nome: JOELMA MANGABEIRA CRUZ
+Frequência: Diária
+Valor contrato: 500
+Valor a receber: 1003
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 26/11/26
+Cliente de: Apexis
+Parcelas: 20
+Parcelas pagas: 3
+Total pago: 177
+Em aberto: 1003
+Valor parcela: 59
+Multa pagamento atual: 0
+Pagamento esperado: 59
+
+Nome: ELENIZE MESQUITA DA SILVA
+Frequência: Semanal
+Valor contrato: 1146
+Valor a receber: 1440
+Vencimento: 11/07/26
+Dias vencidos: 143
+Data de registro: 31/03/26
+Cliente de: Beiço
+Juros: 25.66%
+Vezes pago: 13
+Total pago: 3822
+Multa quitação: 0
+Valor juros: 294
+Multa pagamento atual: 1224
+Pagamento esperado: 7398
+
+Nome: JANDERSON DA COSTA MONTEIRO
+Frequência: Diária
+Valor contrato: 900
+Valor a receber: 2540
+Vencimento: 20/08/26
+Dias vencidos: 88
+Data de registro: 17/08/26
+Cliente de: Beiço
+Parcelas: 20
+Parcelas pagas: 0
+Total pago: 0
+Em aberto: 2540
+Valor parcela: 127
+Multa pagamento atual: 10
+Pagamento esperado: 11313
 
 Nome: ANGELICA GOMES DAMASCENO_
 Frequência: Diária
 Valor contrato: 900
 Valor a receber: 1440
 Vencimento: 06/10/26
-Dias vencidos: 47
+Dias vencidos: 48
 Data de registro: 06/07/26
 Cliente de: Beiço
 Parcelas: 35
@@ -2701,14 +2621,30 @@ Total pago: 1360
 Em aberto: 1440
 Valor parcela: 80
 Multa pagamento atual: 0
-Pagamento esperado: 3840
+Pagamento esperado: 3920
+
+Nome: MAYARA FERREIRA DE SOUZA
+Frequência: Semanal
+Valor contrato: 1000
+Valor a receber: 6300
+Vencimento: 16/08/26
+Dias vencidos: 107
+Data de registro: 22/03/26
+Cliente de: Beiço
+Parcelas: 25
+Parcelas pagas: 4
+Total pago: 1200
+Em aberto: 6300
+Valor parcela: 300
+Multa pagamento atual: 1750
+Pagamento esperado: 6550
 
 Nome: NEDSON DA SILVA OLIVEIRA
 Frequência: Semanal
 Valor contrato: 500
 Valor a receber: 635
 Vencimento: 01/12/26
-Dias vencidos: -1
+Dias vencidos: 0
 Data de registro: 04/08/26
 Cliente de: Beiço
 Juros: 27%
@@ -2719,12 +2655,60 @@ Valor juros: 135
 Multa pagamento atual: 0
 Pagamento esperado: 135
 
+Nome: HOSMAN SILVA DE SOUZA
+Frequência: Personalizado
+Valor contrato: 800
+Valor a receber: 2000
+Vencimento: 15/12/26
+Dias vencidos: -14
+Data de registro: 14/08/26
+Cliente de: Beiço
+Juros: 25%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 0
+Valor juros: 2000
+Multa pagamento atual: 0
+Pagamento esperado: 2000
+
+Nome: VALDEIR SOUSA BEZERRA_
+Frequência: Semanal
+Valor contrato: 700
+Valor a receber: 880
+Vencimento: 07/12/26
+Dias vencidos: -6
+Data de registro: 10/08/26
+Cliente de: Beiço
+Juros: 25.71429%
+Vezes pago: 16
+Total pago: 2880
+Multa quitação: 0
+Valor juros: 180
+Multa pagamento atual: 0
+Pagamento esperado: 180
+
+Nome: RONALDO DA SILVA DIAS
+Frequência: Semanal
+Valor contrato: 500
+Valor a receber: 200
+Vencimento: 10/11/26
+Dias vencidos: 21
+Data de registro: 30/07/26
+Cliente de: Beiço
+Parcelas: 4
+Parcelas pagas: 3
+Total pago: 600
+Em aberto: 200
+Valor parcela: 200
+Multa pagamento atual: 555
+Pagamento esperado: 1355
+
 Nome: WILSON GRUDTNER NETO
 Frequência: Diária
 Valor contrato: 1000
 Valor a receber: 270
 Vencimento: 26/11/26
-Dias vencidos: 3
+Dias vencidos: 4
 Data de registro: 22/11/26
 Cliente de: Beiço
 Parcelas: 5
@@ -2733,30 +2717,78 @@ Total pago: 180
 Em aberto: 270
 Valor parcela: 90
 Multa pagamento atual: 0
-Pagamento esperado: 360
+Pagamento esperado: 450
 
-Nome: JANDERSON DA COSTA MONTEIRO
+Nome: JOÃO PEDRO DA SILVA OLIVEIRA
 Frequência: Diária
-Valor contrato: 900
-Valor a receber: 2540
-Vencimento: 20/08/26
-Dias vencidos: 87
-Data de registro: 17/08/26
+Valor contrato: 500
+Valor a receber: 450
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 21/11/26
 Cliente de: Beiço
-Parcelas: 20
-Parcelas pagas: 0
+Parcelas: 16
+Parcelas pagas: 7
+Total pago: 350
+Em aberto: 450
+Valor parcela: 50
+Multa pagamento atual: 0
+Pagamento esperado: 50
+
+Nome: JUAN SANTANA DE SOUSA
+Frequência: Semanal
+Valor contrato: 800
+Valor a receber: 1008
+Vencimento: 03/08/26
+Dias vencidos: 120
+Data de registro: 18/07/26
+Cliente de: Beiço
+Juros: 26%
+Vezes pago: 1
+Total pago: 208
+Multa quitação: 0
+Valor juros: 208
+Multa pagamento atual: 1900
+Pagamento esperado: 5644
+
+Nome: JOSEAN MATOS DE LIMA
+Frequência: Semanal
+Valor contrato: 1000
+Valor a receber: 1280
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 24/11/26
+Cliente de: Beiço
+Juros: 28%
+Vezes pago: 0
 Total pago: 0
-Em aberto: 2540
-Valor parcela: 127
-Multa pagamento atual: 10
-Pagamento esperado: 11186
+Multa quitação: 0
+Valor juros: 280
+Multa pagamento atual: 0
+Pagamento esperado: 280
+
+Nome: KLEYTON WILLIAM BORGES DA COSTA
+Frequência: Semanal
+Valor contrato: 500
+Valor a receber: 900
+Vencimento: 03/12/26
+Dias vencidos: -2
+Data de registro: 26/09/26
+Cliente de: Beiço
+Parcelas: 6
+Parcelas pagas: 4
+Total pago: 1800
+Em aberto: 900
+Valor parcela: 450
+Multa pagamento atual: 0
+Pagamento esperado: 450
 
 Nome: JULI EMILLY SANTOS RIBEIRO
 Frequência: Mensal
 Valor contrato: 3000
 Valor a receber: 3750
 Vencimento: 10/12/26
-Dias vencidos: -10
+Dias vencidos: -9
 Data de registro: 15/08/26
 Cliente de: Beiço
 Juros: 25%
@@ -2767,204 +2799,12 @@ Valor juros: 750
 Multa pagamento atual: 0
 Pagamento esperado: 750
 
-Nome: JOÃO PEDRO DA SILVA OLIVEIRA
-Frequência: Diária
-Valor contrato: 500
-Valor a receber: 550
-Vencimento: 28/11/26
-Dias vencidos: 1
-Data de registro: 21/11/26
-Cliente de: Beiço
-Parcelas: 16
-Parcelas pagas: 5
-Total pago: 250
-Em aberto: 550
-Valor parcela: 50
-Multa pagamento atual: 0
-Pagamento esperado: 100
-
-Nome: MAYARA FERREIRA DE SOUZA
-Frequência: Semanal
-Valor contrato: 1000
-Valor a receber: 6300
-Vencimento: 16/08/26
-Dias vencidos: 106
-Data de registro: 22/03/26
-Cliente de: Beiço
-Parcelas: 25
-Parcelas pagas: 4
-Total pago: 1200
-Em aberto: 6300
-Valor parcela: 300
-Multa pagamento atual: 1720
-Pagamento esperado: 6520
-
-Nome: RONALDO DA SILVA DIAS
-Frequência: Semanal
-Valor contrato: 500
-Valor a receber: 200
-Vencimento: 10/11/26
-Dias vencidos: 20
-Data de registro: 30/07/26
-Cliente de: Beiço
-Parcelas: 4
-Parcelas pagas: 3
-Total pago: 600
-Em aberto: 200
-Valor parcela: 200
-Multa pagamento atual: 525
-Pagamento esperado: 1125
-
-Nome: HOSMAN SILVA DE SOUZA
-Frequência: Semanal
-Valor contrato: 800
-Valor a receber: 1000
-Vencimento: 09/09/26
-Dias vencidos: 82
-Data de registro: 14/08/26
-Cliente de: Beiço
-Juros: 25%
-Vezes pago: 3
-Total pago: 600
-Multa quitação: 0
-Valor juros: 200
-Multa pagamento atual: 1570
-Pagamento esperado: 3970
-
-Nome: ERICKSSON ENMMANUEL MOTA MADRID
-Frequência: Semanal
-Valor contrato: 750
-Valor a receber: 945
-Vencimento: 19/08/26
-Dias vencidos: 103
-Data de registro: 15/06/26
-Cliente de: Beiço
-Juros: 26%
-Vezes pago: 5
-Total pago: 975
-Multa quitação: 0
-Valor juros: 195
-Multa pagamento atual: 1870
-Pagamento esperado: 4795
-
-Nome: ELENIZE MESQUITA DA SILVA
-Frequência: Semanal
-Valor contrato: 1146
-Valor a receber: 1440
-Vencimento: 11/07/26
-Dias vencidos: 142
-Data de registro: 31/03/26
-Cliente de: Beiço
-Juros: 25.66%
-Vezes pago: 13
-Total pago: 3822
-Multa quitação: 0
-Valor juros: 294
-Multa pagamento atual: 1194
-Pagamento esperado: 7368
-
-Nome: RILANY RAMOS DE PAULA
-Frequência: Mensal
-Valor contrato: 2000
-Valor a receber: 2000
-Vencimento: 05/09/26
-Dias vencidos: 86
-Data de registro: 27/03/26
-Cliente de: Beiço
-Parcelas: 3
-Parcelas pagas: 1
-Total pago: 1000
-Em aberto: 2000
-Valor parcela: 1000
-Multa pagamento atual: 1870
-Pagamento esperado: 4870
-
-Nome: NAYANE APARECIDA ALMEIDA DE SOUSA
-Frequência: Semanal
-Valor contrato: 800
-Valor a receber: 4000
-Vencimento: 20/12/26
-Dias vencidos: -20
-Data de registro: 27/03/26
-Cliente de: Beiço
-Parcelas: 20
-Parcelas pagas: 0
-Total pago: 0
-Em aberto: 4000
-Valor parcela: 200
-Multa pagamento atual: 0
-Pagamento esperado: 200
-
-Nome: CRISTIANE BEZERRA DA SILVA
-Frequência: Semanal
-Valor contrato: 800
-Valor a receber: 1024
-Vencimento: 04/12/26
-Dias vencidos: -4
-Data de registro: 27/11/26
-Cliente de: Beiço
-Juros: 28%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 0
-Valor juros: 224
-Multa pagamento atual: 0
-Pagamento esperado: 224
-
-Nome: BRENDA DE SOUZA SALAZAR
-Frequência: Quinzenal
-Valor contrato: 1000
-Valor a receber: 1360
-Vencimento: 26/11/26
-Dias vencidos: 4
-Data de registro: 29/05/26
-Cliente de: Beiço
-Juros: 36%
-Vezes pago: 11
-Total pago: 3960
-Multa quitação: 0
-Valor juros: 360
-Multa pagamento atual: 62
-Pagamento esperado: 422
-
-Nome: EDUARDO CUNHA REIS
-Frequência: Quinzenal
-Valor contrato: 1000
-Valor a receber: 1350
-Vencimento: 25/11/26
-Dias vencidos: 5
-Data de registro: 29/05/26
-Cliente de: Beiço
-Juros: 35%
-Vezes pago: 11
-Total pago: 3850
-Multa quitação: 0
-Valor juros: 350
-Multa pagamento atual: 160
-Pagamento esperado: 510
-
-Nome: GERSON RODRIGUES DA SILVA_
-Frequência: Semanal
-Valor contrato: 900
-Valor a receber: 1152
-Vencimento: 04/12/26
-Dias vencidos: -4
-Data de registro: 27/11/26
-Cliente de: Beiço
-Juros: 28%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 0
-Valor juros: 252
-Multa pagamento atual: 0
-Pagamento esperado: 252
-
 Nome: LEANDRO FERREIRA BEZERRA
 Frequência: Semanal
 Valor contrato: 500
 Valor a receber: 640
 Vencimento: 04/12/26
-Dias vencidos: -4
+Dias vencidos: -3
 Data de registro: 27/11/26
 Cliente de: Beiço
 Juros: 28%
@@ -2975,28 +2815,12 @@ Valor juros: 140
 Multa pagamento atual: 0
 Pagamento esperado: 140
 
-Nome: JANDERSON ALVES PINHEIRO
-Frequência: Semanal
-Valor contrato: 292
-Valor a receber: 400
-Vencimento: 23/05/26
-Dias vencidos: 191
-Data de registro: 27/03/26
-Cliente de: Beiço
-Juros: 37%
-Vezes pago: 7
-Total pago: 756
-Multa quitação: 0
-Valor juros: 108
-Multa pagamento atual: 1870
-Pagamento esperado: 4894
-
 Nome: DÉBORA MOREIRA VENTURA
 Frequência: Semanal
 Valor contrato: 1000
 Valor a receber: 1280
 Vencimento: 03/12/26
-Dias vencidos: -3
+Dias vencidos: -2
 Data de registro: 26/11/26
 Cliente de: Beiço
 Juros: 28%
@@ -3010,41 +2834,41 @@ Pagamento esperado: 280
 Nome: ENILSON CHAGAS BARBOSA
 Frequência: Diária
 Valor contrato: 1000
-Valor a receber: 1455
-Vencimento: 28/11/26
-Dias vencidos: 1
+Valor a receber: 1358
+Vencimento: 01/12/26
+Dias vencidos: 0
 Data de registro: 26/11/26
 Cliente de: Beiço
 Parcelas: 16
-Parcelas pagas: 1
-Total pago: 97
-Em aberto: 1455
+Parcelas pagas: 2
+Total pago: 194
+Em aberto: 1358
 Valor parcela: 97
 Multa pagamento atual: 0
-Pagamento esperado: 194
+Pagamento esperado: 97
 
-Nome: BRUNO HENRIQUE DOS SANTOS ANDRADE
+Nome: JANDERSON ALVES PINHEIRO
 Frequência: Semanal
-Valor contrato: 400
-Valor a receber: 1400
-Vencimento: 24/08/26
-Dias vencidos: 98
-Data de registro: 23/06/26
+Valor contrato: 292
+Valor a receber: 400
+Vencimento: 23/05/26
+Dias vencidos: 192
+Data de registro: 27/03/26
 Cliente de: Beiço
-Parcelas: 7
-Parcelas pagas: 0
-Total pago: 0
-Em aberto: 1400
-Valor parcela: 200
-Multa pagamento atual: 1870
-Pagamento esperado: 4870
+Juros: 37%
+Vezes pago: 7
+Total pago: 756
+Multa quitação: 0
+Valor juros: 108
+Multa pagamento atual: 1900
+Pagamento esperado: 4924
 
 Nome: TAFAREL EUCLIOLIS OLIVEIRA MARQUES
 Frequência: Diária
 Valor contrato: 1000
 Valor a receber: 900
 Vencimento: 13/07/26
-Dias vencidos: 120
+Dias vencidos: 121
 Data de registro: 15/06/26
 Cliente de: Beiço
 Parcelas: 30
@@ -3053,30 +2877,46 @@ Total pago: 900
 Em aberto: 900
 Valor parcela: 60
 Multa pagamento atual: 10
-Pagamento esperado: 7270
+Pagamento esperado: 7330
 
-Nome: EDGAR LIMA DA SILVA
-Frequência: Diária
-Valor contrato: 500
-Valor a receber: 360
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 24/11/26
+Nome: ERICKSSON ENMMANUEL MOTA MADRID
+Frequência: Semanal
+Valor contrato: 750
+Valor a receber: 945
+Vencimento: 19/08/26
+Dias vencidos: 104
+Data de registro: 15/06/26
 Cliente de: Beiço
-Parcelas: 16
-Parcelas pagas: 4
-Total pago: 120
-Em aberto: 360
-Valor parcela: 30
+Juros: 26%
+Vezes pago: 5
+Total pago: 975
+Multa quitação: 0
+Valor juros: 195
+Multa pagamento atual: 1900
+Pagamento esperado: 4825
+
+Nome: NAYANE APARECIDA ALMEIDA DE SOUSA
+Frequência: Semanal
+Valor contrato: 800
+Valor a receber: 4000
+Vencimento: 20/12/26
+Dias vencidos: -19
+Data de registro: 27/03/26
+Cliente de: Beiço
+Parcelas: 20
+Parcelas pagas: 0
+Total pago: 0
+Em aberto: 4000
+Valor parcela: 200
 Multa pagamento atual: 0
-Pagamento esperado: 30
+Pagamento esperado: 200
 
 Nome: YARA KAROLINY DE SOUZA LIMA
 Frequência: Mensal
 Valor contrato: 1200
 Valor a receber: 1800
 Vencimento: 12/08/26
-Dias vencidos: 110
+Dias vencidos: 111
 Data de registro: 15/06/26
 Cliente de: Beiço
 Parcelas: 12
@@ -3084,15 +2924,31 @@ Parcelas pagas: 0
 Total pago: 0
 Em aberto: 1800
 Valor parcela: 150
-Multa pagamento atual: 1870
-Pagamento esperado: 2470
+Multa pagamento atual: 1900
+Pagamento esperado: 2500
+
+Nome: RUBENS LIMA DA SILVA
+Frequência: Diária
+Valor contrato: 1000
+Valor a receber: 1843
+Vencimento: 30/11/26
+Dias vencidos: 1
+Data de registro: 25/11/26
+Cliente de: Beiço
+Parcelas: 20
+Parcelas pagas: 1
+Total pago: 97
+Em aberto: 1843
+Valor parcela: 97
+Multa pagamento atual: 0
+Pagamento esperado: 194
 
 Nome: PEDRO VICENTE DE SOUZA FILHO
 Frequência: Diária
 Valor contrato: 700
 Valor a receber: 780
 Vencimento: 13/08/26
-Dias vencidos: 93
+Dias vencidos: 94
 Data de registro: 16/06/26
 Cliente de: Beiço
 Parcelas: 20
@@ -3101,30 +2957,30 @@ Total pago: 420
 Em aberto: 780
 Valor parcela: 60
 Multa pagamento atual: 10
-Pagamento esperado: 5650
+Pagamento esperado: 5710
 
-Nome: CELESTINO AMORIM DE MATOS
-Frequência: Diária
-Valor contrato: 500
-Valor a receber: 500
-Vencimento: 26/11/26
-Dias vencidos: 3
-Data de registro: 19/11/26
+Nome: ANTÔNIO LIMA DE ALMEIDA
+Frequência: Semanal
+Valor contrato: 700
+Valor a receber: 883
+Vencimento: 22/08/26
+Dias vencidos: 101
+Data de registro: 16/06/26
 Cliente de: Beiço
-Parcelas: 16
-Parcelas pagas: 6
-Total pago: 300
-Em aberto: 500
-Valor parcela: 50
-Multa pagamento atual: 0
-Pagamento esperado: 200
+Juros: 26.12857%
+Vezes pago: 7
+Total pago: 1281
+Multa quitação: 0
+Valor juros: 183
+Multa pagamento atual: 1700
+Pagamento esperado: 4445
 
 Nome: TAFAREL EUCLIOLIS OLIVEIRA MARQUES
 Frequência: Semanal
 Valor contrato: 1000
 Valor a receber: 1258
 Vencimento: 27/07/26
-Dias vencidos: 126
+Dias vencidos: 127
 Data de registro: 13/06/26
 Cliente de: Beiço
 Juros: 25.8%
@@ -3132,31 +2988,143 @@ Vezes pago: 5
 Total pago: 1290
 Multa quitação: 0
 Valor juros: 258
-Multa pagamento atual: 1530
-Pagamento esperado: 6432
+Multa pagamento atual: 1560
+Pagamento esperado: 6462
 
-Nome: ANDREZA SOUZA BARBOSA
+Nome: ESTEPHANY ALENCAR GONDIM
 Frequência: Diária
 Valor contrato: 1000
-Valor a receber: 1120
-Vencimento: 11/09/26
-Dias vencidos: 68
-Data de registro: 24/06/26
+Valor a receber: 1392
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 24/11/26
 Cliente de: Beiço
-Parcelas: 25
-Parcelas pagas: 11
-Total pago: 880
-Em aberto: 1120
-Valor parcela: 80
-Multa pagamento atual: -90
-Pagamento esperado: 5430
+Parcelas: 16
+Parcelas pagas: 4
+Total pago: 464
+Em aberto: 1392
+Valor parcela: 116
+Multa pagamento atual: 0
+Pagamento esperado: 116
+
+Nome: DARLLYSSON DE HOLANDA NASCIMENTO
+Frequência: Semanal
+Valor contrato: 750
+Valor a receber: 906
+Vencimento: 06/05/26
+Dias vencidos: 209
+Data de registro: 10/03/26
+Cliente de: Beiço
+Juros: 20.75%
+Vezes pago: 7
+Total pago: 1092
+Multa quitação: 0
+Valor juros: 156
+Multa pagamento atual: 1900
+Pagamento esperado: 6580
+
+Nome: AWANCER JUNIOR DIAS LIMA
+Frequência: Semanal
+Valor contrato: 800
+Valor a receber: 1008
+Vencimento: 05/12/26
+Dias vencidos: -4
+Data de registro: 18/07/26
+Cliente de: Beiço
+Juros: 26%
+Vezes pago: 19
+Total pago: 3952
+Multa quitação: 0
+Valor juros: 208
+Multa pagamento atual: 0
+Pagamento esperado: 208
+
+Nome: AMANDA NOGUEIRA BARBOSA
+Frequência: Mensal
+Valor contrato: 800
+Valor a receber: 1200
+Vencimento: 07/10/26
+Dias vencidos: 55
+Data de registro: 26/06/26
+Cliente de: Beiço
+Juros: 50%
+Vezes pago: 2
+Total pago: 800
+Multa quitação: 0
+Valor juros: 400
+Multa pagamento atual: 1710
+Pagamento esperado: 2510
+
+Nome: GERSON RODRIGUES DA SILVA_
+Frequência: Semanal
+Valor contrato: 900
+Valor a receber: 1152
+Vencimento: 04/12/26
+Dias vencidos: -3
+Data de registro: 27/11/26
+Cliente de: Beiço
+Juros: 28%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 0
+Valor juros: 252
+Multa pagamento atual: 0
+Pagamento esperado: 252
+
+Nome: EDUARDO CUNHA REIS
+Frequência: Quinzenal
+Valor contrato: 1000
+Valor a receber: 1350
+Vencimento: 25/11/26
+Dias vencidos: 6
+Data de registro: 29/05/26
+Cliente de: Beiço
+Juros: 35%
+Vezes pago: 11
+Total pago: 3850
+Multa quitação: 0
+Valor juros: 350
+Multa pagamento atual: 190
+Pagamento esperado: 540
+
+Nome: BRENDA DE SOUZA SALAZAR
+Frequência: Quinzenal
+Valor contrato: 1000
+Valor a receber: 1360
+Vencimento: 26/11/26
+Dias vencidos: 5
+Data de registro: 29/05/26
+Cliente de: Beiço
+Juros: 36%
+Vezes pago: 11
+Total pago: 3960
+Multa quitação: 0
+Valor juros: 360
+Multa pagamento atual: 92
+Pagamento esperado: 452
+
+Nome: PAULINO PEREIRA ANTHONY HUMPHREY
+Frequência: Mensal
+Valor contrato: 550
+Valor a receber: 990
+Vencimento: 20/07/26
+Dias vencidos: 134
+Data de registro: 27/06/26
+Cliente de: Beiço
+Juros: 79.95%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 0
+Valor juros: 440
+Multa pagamento atual: 1900
+Pagamento esperado: 4100
 
 Nome: LAIZA KAROLINE DA SILVA PEREIRA
 Frequência: Mensal
 Valor contrato: 750
 Valor a receber: 1102
 Vencimento: 26/12/26
-Dias vencidos: -26
+Dias vencidos: -25
 Data de registro: 25/11/26
 Cliente de: Beiço
 Juros: 47%
@@ -3167,60 +3135,44 @@ Valor juros: 352
 Multa pagamento atual: 0
 Pagamento esperado: 352
 
-Nome: AMANDA NOGUEIRA BARBOSA
-Frequência: Mensal
-Valor contrato: 800
-Valor a receber: 1200
-Vencimento: 07/10/26
-Dias vencidos: 54
-Data de registro: 26/06/26
-Cliente de: Beiço
-Juros: 50%
-Vezes pago: 2
-Total pago: 800
-Multa quitação: 0
-Valor juros: 400
-Multa pagamento atual: 1680
-Pagamento esperado: 2480
-
-Nome: PAULINO PEREIRA ANTHONY HUMPHREY
-Frequência: Mensal
-Valor contrato: 550
-Valor a receber: 990
-Vencimento: 20/07/26
-Dias vencidos: 133
-Data de registro: 27/06/26
-Cliente de: Beiço
-Juros: 79.95%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 0
-Valor juros: 440
-Multa pagamento atual: 1870
-Pagamento esperado: 4070
-
-Nome: JOSEAN MATOS DE LIMA
+Nome: CRISTIANE BEZERRA DA SILVA
 Frequência: Semanal
-Valor contrato: 1000
-Valor a receber: 1280
-Vencimento: 01/12/26
-Dias vencidos: -1
-Data de registro: 24/11/26
+Valor contrato: 800
+Valor a receber: 1024
+Vencimento: 04/12/26
+Dias vencidos: -3
+Data de registro: 27/11/26
 Cliente de: Beiço
 Juros: 28%
 Vezes pago: 0
 Total pago: 0
 Multa quitação: 0
-Valor juros: 280
+Valor juros: 224
 Multa pagamento atual: 0
-Pagamento esperado: 280
+Pagamento esperado: 224
+
+Nome: RILANY RAMOS DE PAULA
+Frequência: Mensal
+Valor contrato: 2000
+Valor a receber: 2000
+Vencimento: 05/09/26
+Dias vencidos: 87
+Data de registro: 27/03/26
+Cliente de: Beiço
+Parcelas: 3
+Parcelas pagas: 1
+Total pago: 1000
+Em aberto: 2000
+Valor parcela: 1000
+Multa pagamento atual: 1900
+Pagamento esperado: 4900
 
 Nome: JAICILENE MANGABEIRA CRUZ SILVA
 Frequência: Diária
 Valor contrato: 900
 Valor a receber: 1280
 Vencimento: 28/11/26
-Dias vencidos: 1
+Dias vencidos: 2
 Data de registro: 24/11/26
 Cliente de: Beiço
 Parcelas: 20
@@ -3229,78 +3181,110 @@ Total pago: 320
 Em aberto: 1280
 Valor parcela: 80
 Multa pagamento atual: 0
-Pagamento esperado: 160
+Pagamento esperado: 240
 
-Nome: ESTEPHANY ALENCAR GONDIM
+Nome: ANDREZA SOUZA BARBOSA
 Frequência: Diária
 Valor contrato: 1000
-Valor a receber: 1508
-Vencimento: 30/11/26
+Valor a receber: 1120
+Vencimento: 11/09/26
+Dias vencidos: 69
+Data de registro: 24/06/26
+Cliente de: Beiço
+Parcelas: 25
+Parcelas pagas: 11
+Total pago: 880
+Em aberto: 1120
+Valor parcela: 80
+Multa pagamento atual: -90
+Pagamento esperado: 5510
+
+Nome: EDGAR LIMA DA SILVA
+Frequência: Diária
+Valor contrato: 500
+Valor a receber: 330
+Vencimento: 01/12/26
 Dias vencidos: 0
 Data de registro: 24/11/26
 Cliente de: Beiço
 Parcelas: 16
-Parcelas pagas: 3
-Total pago: 348
-Em aberto: 1508
-Valor parcela: 116
+Parcelas pagas: 5
+Total pago: 150
+Em aberto: 330
+Valor parcela: 30
 Multa pagamento atual: 0
-Pagamento esperado: 116
+Pagamento esperado: 30
 
-Nome: RUBENS LIMA DA SILVA
-Frequência: Diária
+Nome: LEANDRO CARDOSO DE CARVALHO
+Frequência: Personalizado
 Valor contrato: 1000
-Valor a receber: 1843
-Vencimento: 30/11/26
+Valor a receber: 1500
+Vencimento: 01/12/26
 Dias vencidos: 0
-Data de registro: 25/11/26
-Cliente de: Beiço
-Parcelas: 20
-Parcelas pagas: 1
-Total pago: 97
-Em aberto: 1843
-Valor parcela: 97
-Multa pagamento atual: 0
-Pagamento esperado: 97
-
-Nome: João Macelo Do Vale Martins
-Frequência: Semanal
-Valor contrato: 600
-Valor a receber: 758
-Vencimento: 20/11/26
-Dias vencidos: 10
-Data de registro: 05/10/26
-Cliente de: Beiço
-Juros: 26.3%
-Vezes pago: 5
-Total pago: 790
-Multa quitação: 0
-Valor juros: 158
-Multa pagamento atual: 250
-Pagamento esperado: 566
-
-Nome: WILSON GRUDTNER NETO
-Frequência: Semanal
-Valor contrato: 743
-Valor a receber: 935
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 10/09/26
+Data de registro: 02/07/26
 Cliente de: Beiço
 Juros: 25.8%
-Vezes pago: 9
-Total pago: 1728
+Vezes pago: 1
+Total pago: 1500
 Multa quitação: 0
-Valor juros: 192
-Multa pagamento atual: 130
-Pagamento esperado: 322
+Valor juros: 1500
+Multa pagamento atual: 0
+Pagamento esperado: 1500
+
+Nome: BRUNO HENRIQUE DOS SANTOS ANDRADE
+Frequência: Semanal
+Valor contrato: 400
+Valor a receber: 1400
+Vencimento: 24/08/26
+Dias vencidos: 99
+Data de registro: 23/06/26
+Cliente de: Beiço
+Parcelas: 7
+Parcelas pagas: 0
+Total pago: 0
+Em aberto: 1400
+Valor parcela: 200
+Multa pagamento atual: 1900
+Pagamento esperado: 4900
+
+Nome: ELISSON DA SILVA REIS
+Frequência: Semanal
+Valor contrato: 1000
+Valor a receber: 1258
+Vencimento: 08/12/26
+Dias vencidos: -7
+Data de registro: 06/10/26
+Cliente de: Beiço
+Juros: 25.8%
+Vezes pago: 8
+Total pago: 2064
+Multa quitação: 0
+Valor juros: 258
+Multa pagamento atual: 0
+Pagamento esperado: 258
+
+Nome: LUAN EDUARDO MACEDO DA COSTA
+Frequência: Diária
+Valor contrato: 800
+Valor a receber: 320
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 09/11/26
+Cliente de: Beiço
+Parcelas: 20
+Parcelas pagas: 16
+Total pago: 1280
+Em aberto: 320
+Valor parcela: 80
+Multa pagamento atual: 0
+Pagamento esperado: 80
 
 Nome: RUAN FELIPH VENTURA DA SILVA
 Frequência: Mensal
 Valor contrato: 600
 Valor a receber: 882
 Vencimento: 13/12/26
-Dias vencidos: -13
+Dias vencidos: -12
 Data de registro: 13/11/26
 Cliente de: Beiço
 Juros: 47%
@@ -3311,76 +3295,44 @@ Valor juros: 282
 Multa pagamento atual: 0
 Pagamento esperado: 282
 
-Nome: FRANCISCO FERNANDO DA SILVA SANTOS_
-Frequência: Semanal
-Valor contrato: 800
-Valor a receber: 1008
-Vencimento: 17/09/26
-Dias vencidos: 74
-Data de registro: 10/09/26
+Nome: VALDINEIA SOARES SOUSA
+Frequência: Mensal
+Valor contrato: 600
+Valor a receber: 870
+Vencimento: 12/12/26
+Dias vencidos: -11
+Data de registro: 12/09/26
 Cliente de: Beiço
-Juros: 26%
-Vezes pago: 0
-Total pago: 0
+Juros: 45%
+Vezes pago: 2
+Total pago: 540
 Multa quitação: 0
-Valor juros: 208
-Multa pagamento atual: 1870
-Pagamento esperado: 4158
-
-Nome: LUAN EDUARDO MACEDO DA COSTA
-Frequência: Diária
-Valor contrato: 800
-Valor a receber: 400
-Vencimento: 28/11/26
-Dias vencidos: 1
-Data de registro: 09/11/26
-Cliente de: Beiço
-Parcelas: 20
-Parcelas pagas: 15
-Total pago: 1200
-Em aberto: 400
-Valor parcela: 80
+Valor juros: 270
 Multa pagamento atual: 0
-Pagamento esperado: 160
+Pagamento esperado: 270
 
 Nome: JHON LUAN DA SILVA MACIEL
 Frequência: Diária
 Valor contrato: 700
-Valor a receber: 980
-Vencimento: 28/11/26
-Dias vencidos: 1
+Valor a receber: 910
+Vencimento: 01/12/26
+Dias vencidos: 0
 Data de registro: 20/11/26
 Cliente de: Beiço
 Parcelas: 20
-Parcelas pagas: 6
-Total pago: 420
-Em aberto: 980
+Parcelas pagas: 7
+Total pago: 490
+Em aberto: 910
 Valor parcela: 70
 Multa pagamento atual: 0
-Pagamento esperado: 140
-
-Nome: SIMONE BRITO ANGELO
-Frequência: Mensal
-Valor contrato: 500
-Valor a receber: 725
-Vencimento: 14/12/26
-Dias vencidos: -14
-Data de registro: 14/09/26
-Cliente de: Beiço
-Juros: 45%
-Vezes pago: 2
-Total pago: 450
-Multa quitação: 0
-Valor juros: 225
-Multa pagamento atual: 0
-Pagamento esperado: 225
+Pagamento esperado: 70
 
 Nome: GISELEMA DA SILVA PRADO
 Frequência: Diária
 Valor contrato: 500
 Valor a receber: 636
 Vencimento: 21/09/26
-Dias vencidos: 60
+Dias vencidos: 61
 Data de registro: 14/09/26
 Cliente de: Beiço
 Parcelas: 15
@@ -3389,14 +3341,30 @@ Total pago: 159
 Em aberto: 636
 Valor parcela: 53
 Multa pagamento atual: 10
-Pagamento esperado: 3243
+Pagamento esperado: 3296
+
+Nome: WELISSON DA SILVA FEITOSA
+Frequência: Semanal
+Valor contrato: 700
+Valor a receber: 1000
+Vencimento: 25/11/26
+Dias vencidos: 6
+Data de registro: 26/09/26
+Cliente de: Beiço
+Parcelas: 10
+Parcelas pagas: 5
+Total pago: 1000
+Em aberto: 1000
+Valor parcela: 200
+Multa pagamento atual: 60
+Pagamento esperado: 260
 
 Nome: Francisca Iraneide da Silva Costa
 Frequência: Diária
 Valor contrato: 600
 Valor a receber: 420
 Vencimento: 24/11/26
-Dias vencidos: 5
+Dias vencidos: 6
 Data de registro: 12/11/26
 Cliente de: Beiço
 Parcelas: 16
@@ -3405,30 +3373,30 @@ Total pago: 540
 Em aberto: 420
 Valor parcela: 60
 Multa pagamento atual: 0
-Pagamento esperado: 360
+Pagamento esperado: 420
 
-Nome: WELISSON DA SILVA FEITOSA
-Frequência: Semanal
-Valor contrato: 700
-Valor a receber: 1000
-Vencimento: 25/11/26
-Dias vencidos: 5
-Data de registro: 26/09/26
+Nome: WANDERSON DA SILVA AMORIM
+Frequência: Quinzenal
+Valor contrato: 1100
+Valor a receber: 1496
+Vencimento: 28/02/26
+Dias vencidos: 276
+Data de registro: 12/02/26
 Cliente de: Beiço
-Parcelas: 10
-Parcelas pagas: 5
-Total pago: 1000
-Em aberto: 1000
-Valor parcela: 200
-Multa pagamento atual: 100
-Pagamento esperado: 300
+Juros: 35.99%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 0
+Valor juros: 396
+Multa pagamento atual: 1900
+Pagamento esperado: 9424
 
 Nome: ELLEN OLIVEIRA DOS SANTOS
 Frequência: Diária
 Valor contrato: 400
 Valor a receber: 90
 Vencimento: 02/12/26
-Dias vencidos: -2
+Dias vencidos: -1
 Data de registro: 10/11/26
 Cliente de: Beiço
 Parcelas: 20
@@ -3444,7 +3412,7 @@ Frequência: Diária
 Valor contrato: 600
 Valor a receber: 540
 Vencimento: 28/11/26
-Dias vencidos: 1
+Dias vencidos: 2
 Data de registro: 11/11/26
 Cliente de: Beiço
 Parcelas: 20
@@ -3453,30 +3421,14 @@ Total pago: 660
 Em aberto: 540
 Valor parcela: 60
 Multa pagamento atual: 0
-Pagamento esperado: 120
-
-Nome: WANDERSON DA SILVA AMORIM
-Frequência: Quinzenal
-Valor contrato: 1100
-Valor a receber: 1496
-Vencimento: 28/02/26
-Dias vencidos: 275
-Data de registro: 12/02/26
-Cliente de: Beiço
-Juros: 35.99%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 0
-Valor juros: 396
-Multa pagamento atual: 1870
-Pagamento esperado: 9394
+Pagamento esperado: 180
 
 Nome: ELISSON DA SILVA REIS
 Frequência: Diária
 Valor contrato: 1000
 Valor a receber: 696
 Vencimento: 28/11/26
-Dias vencidos: 1
+Dias vencidos: 2
 Data de registro: 10/11/26
 Cliente de: Beiço
 Parcelas: 16
@@ -3485,46 +3437,94 @@ Total pago: 1160
 Em aberto: 696
 Valor parcela: 116
 Multa pagamento atual: 0
-Pagamento esperado: 232
+Pagamento esperado: 348
 
-Nome: ALLEN WESLLEN DA COSTA TEIXEIRA
-Frequência: Diária
-Valor contrato: 350
-Valor a receber: 175
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 13/11/26
-Cliente de: Beiço
-Parcelas: 16
-Parcelas pagas: 11
-Total pago: 385
-Em aberto: 175
-Valor parcela: 35
-Multa pagamento atual: 0
-Pagamento esperado: 35
-
-Nome: TATIANA DA CONCEIÇÃO OLIVEIRA
+Nome: RAMILTON BARROS DA SILVA
 Frequência: Mensal
-Valor contrato: 1500
-Valor a receber: 2250
-Vencimento: 23/12/26
-Dias vencidos: -23
-Data de registro: 10/01/26
+Valor contrato: 704
+Valor a receber: 2200
+Vencimento: 06/07/26
+Dias vencidos: 148
+Data de registro: 21/01/26
 Cliente de: Beiço
-Juros: 50%
-Vezes pago: 10
-Total pago: 7500
-Multa quitação: 0
-Valor juros: 750
+Parcelas: 4
+Parcelas pagas: 0
+Total pago: 0
+Em aberto: 2200
+Valor parcela: 550
+Multa pagamento atual: 1750
+Pagamento esperado: 4500
+
+Nome: CLEUDIMAR DA SILVA BARBOSA
+Frequência: Diária
+Valor contrato: 800
+Valor a receber: 847
+Vencimento: 27/11/26
+Dias vencidos: 3
+Data de registro: 11/11/26
+Cliente de: Beiço
+Parcelas: 20
+Parcelas pagas: 9
+Total pago: 693
+Em aberto: 847
+Valor parcela: 77
 Multa pagamento atual: 0
-Pagamento esperado: 750
+Pagamento esperado: 308
+
+Nome: FRANCISCO FERNANDO DA SILVA SANTOS_
+Frequência: Semanal
+Valor contrato: 800
+Valor a receber: 1008
+Vencimento: 17/09/26
+Dias vencidos: 75
+Data de registro: 10/09/26
+Cliente de: Beiço
+Juros: 26%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 0
+Valor juros: 208
+Multa pagamento atual: 1900
+Pagamento esperado: 4188
+
+Nome: JORDANIA DAMASCENO
+Frequência: Diária
+Valor contrato: 1500
+Valor a receber: 1980
+Vencimento: 21/04/26
+Dias vencidos: 160
+Data de registro: 06/11/25
+Cliente de: Beiço
+Parcelas: 70
+Parcelas pagas: 15
+Total pago: 540
+Em aberto: 1980
+Valor parcela: 36
+Multa pagamento atual: 10
+Pagamento esperado: 5806
+
+Nome: DANIEL ALVES SILVA
+Frequência: Semanal
+Valor contrato: 700
+Valor a receber: 883
+Vencimento: 25/11/26
+Dias vencidos: 6
+Data de registro: 12/05/26
+Cliente de: Beiço
+Juros: 26.1%
+Vezes pago: 27
+Total pago: 4941
+Multa quitação: 0
+Valor juros: 183
+Multa pagamento atual: 200
+Pagamento esperado: 383
 
 Nome: FRANCYS FREDSON SAMPAIO DA SILVA
 Frequência: Semanal
 Valor contrato: 772
 Valor a receber: 1042
 Vencimento: 05/12/26
-Dias vencidos: -5
+Dias vencidos: -4
 Data de registro: 01/11/26
 Cliente de: Beiço
 Juros: 35%
@@ -3540,7 +3540,7 @@ Frequência: Diária
 Valor contrato: 350
 Valor a receber: 480
 Vencimento: 12/11/26
-Dias vencidos: 15
+Dias vencidos: 16
 Data de registro: 27/10/26
 Cliente de: Beiço
 Parcelas: 20
@@ -3549,14 +3549,14 @@ Total pago: 320
 Em aberto: 480
 Valor parcela: 40
 Multa pagamento atual: 0
-Pagamento esperado: 640
+Pagamento esperado: 680
 
 Nome: PAULO RONIERE COSTA VIEIRA_
 Frequência: Semanal
 Valor contrato: 142
 Valor a receber: 179
 Vencimento: 02/12/26
-Dias vencidos: -2
+Dias vencidos: -1
 Data de registro: 23/10/26
 Cliente de: Beiço
 Juros: 25.8%
@@ -3572,7 +3572,7 @@ Frequência: Semanal
 Valor contrato: 900
 Valor a receber: 1134
 Vencimento: 11/11/26
-Dias vencidos: 19
+Dias vencidos: 20
 Data de registro: 04/11/26
 Cliente de: Beiço
 Juros: 26%
@@ -3580,47 +3580,63 @@ Vezes pago: 0
 Total pago: 0
 Multa quitação: 0
 Valor juros: 234
-Multa pagamento atual: 580
-Pagamento esperado: 1282
+Multa pagamento atual: 610
+Pagamento esperado: 1312
 
-Nome: JAILSON PEREIRA DE AGUAIR
-Frequência: Diária
-Valor contrato: 500
-Valor a receber: 350
-Vencimento: 24/11/26
-Dias vencidos: 5
-Data de registro: 05/11/26
+Nome: João Macelo Do Vale Martins
+Frequência: Semanal
+Valor contrato: 600
+Valor a receber: 758
+Vencimento: 20/11/26
+Dias vencidos: 11
+Data de registro: 05/10/26
 Cliente de: Beiço
-Parcelas: 20
-Parcelas pagas: 13
-Total pago: 650
-Em aberto: 350
-Valor parcela: 50
-Multa pagamento atual: 0
-Pagamento esperado: 300
+Juros: 26.3%
+Vezes pago: 5
+Total pago: 790
+Multa quitação: 0
+Valor juros: 158
+Multa pagamento atual: 280
+Pagamento esperado: 596
 
-Nome: CLEUDIMAR DA SILVA BARBOSA
-Frequência: Diária
-Valor contrato: 800
-Valor a receber: 924
-Vencimento: 26/11/26
-Dias vencidos: 3
-Data de registro: 11/11/26
+Nome: HELEN FERREIRA DE MATOS_
+Frequência: Mensal
+Valor contrato: 900
+Valor a receber: 1300
+Vencimento: 29/08/26
+Dias vencidos: 94
+Data de registro: 10/12/25
 Cliente de: Beiço
-Parcelas: 20
-Parcelas pagas: 8
-Total pago: 616
-Em aberto: 924
-Valor parcela: 77
-Multa pagamento atual: 0
-Pagamento esperado: 308
+Juros: 44.44%
+Vezes pago: 7
+Total pago: 2800
+Multa quitação: 0
+Valor juros: 400
+Multa pagamento atual: 1700
+Pagamento esperado: 3300
+
+Nome: DEIVISON DUARTE FELIX
+Frequência: Semanal
+Valor contrato: 700
+Valor a receber: 882
+Vencimento: 09/11/26
+Dias vencidos: 22
+Data de registro: 05/10/26
+Cliente de: Beiço
+Juros: 26%
+Vezes pago: 4
+Total pago: 728
+Multa quitação: 0
+Valor juros: 182
+Multa pagamento atual: 670
+Pagamento esperado: 1398
 
 Nome: CARLIANA DA SILVA SOUZA
 Frequência: Mensal
 Valor contrato: 1000
 Valor a receber: 1450
 Vencimento: 11/12/26
-Dias vencidos: -11
+Dias vencidos: -10
 Data de registro: 18/12/25
 Cliente de: Beiço
 Juros: 45%
@@ -3631,44 +3647,28 @@ Valor juros: 450
 Multa pagamento atual: 0
 Pagamento esperado: 450
 
-Nome: SCHNAYDER YARLON PAULINO FIGUEIREDO
-Frequência: Semanal
-Valor contrato: 800
-Valor a receber: 1024
-Vencimento: 02/12/26
-Dias vencidos: -2
-Data de registro: 11/11/26
-Cliente de: Beiço
-Juros: 28%
-Vezes pago: 2
-Total pago: 448
-Multa quitação: 0
-Valor juros: 224
-Multa pagamento atual: 0
-Pagamento esperado: 224
-
-Nome: JORDANIA DAMASCENO
-Frequência: Diária
+Nome: TATIANA DA CONCEIÇÃO OLIVEIRA
+Frequência: Mensal
 Valor contrato: 1500
-Valor a receber: 1980
-Vencimento: 21/04/26
-Dias vencidos: 159
-Data de registro: 06/11/25
+Valor a receber: 2250
+Vencimento: 23/12/26
+Dias vencidos: -22
+Data de registro: 10/01/26
 Cliente de: Beiço
-Parcelas: 70
-Parcelas pagas: 15
-Total pago: 540
-Em aberto: 1980
-Valor parcela: 36
-Multa pagamento atual: 10
-Pagamento esperado: 5770
+Juros: 50%
+Vezes pago: 10
+Total pago: 7500
+Multa quitação: 0
+Valor juros: 750
+Multa pagamento atual: 0
+Pagamento esperado: 750
 
 Nome: LIDIAME DE SEMA MELO
 Frequência: Mensal
 Valor contrato: 1290
 Valor a receber: 1935
 Vencimento: 29/11/26
-Dias vencidos: 1
+Dias vencidos: 2
 Data de registro: 16/10/25
 Cliente de: Beiço
 Juros: 50%
@@ -3676,15 +3676,15 @@ Vezes pago: 13
 Total pago: 8385
 Multa quitação: 0
 Valor juros: 645
-Multa pagamento atual: 40
-Pagamento esperado: 685
+Multa pagamento atual: 70
+Pagamento esperado: 715
 
 Nome: ANA PAULA CANTANHEDE DE SOUZA_
 Frequência: Semanal
 Valor contrato: 1000
 Valor a receber: 1280
 Vencimento: 01/12/26
-Dias vencidos: -1
+Dias vencidos: 0
 Data de registro: 10/11/26
 Cliente de: Beiço
 Juros: 28%
@@ -3695,236 +3695,92 @@ Valor juros: 280
 Multa pagamento atual: 0
 Pagamento esperado: 280
 
-Nome: ELISSON DA SILVA REIS
+Nome: SCHNAYDER YARLON PAULINO FIGUEIREDO
 Frequência: Semanal
-Valor contrato: 1000
-Valor a receber: 1258
-Vencimento: 08/12/26
-Dias vencidos: -8
-Data de registro: 06/10/26
+Valor contrato: 800
+Valor a receber: 1024
+Vencimento: 02/12/26
+Dias vencidos: -1
+Data de registro: 11/11/26
 Cliente de: Beiço
-Juros: 25.8%
-Vezes pago: 8
-Total pago: 2064
+Juros: 28%
+Vezes pago: 2
+Total pago: 448
 Multa quitação: 0
-Valor juros: 258
+Valor juros: 224
 Multa pagamento atual: 0
-Pagamento esperado: 258
+Pagamento esperado: 224
 
-Nome: DEIVISON DUARTE FELIX
-Frequência: Semanal
-Valor contrato: 700
-Valor a receber: 882
-Vencimento: 09/11/26
-Dias vencidos: 21
-Data de registro: 05/10/26
-Cliente de: Beiço
-Juros: 26%
-Vezes pago: 4
-Total pago: 728
-Multa quitação: 0
-Valor juros: 182
-Multa pagamento atual: 640
-Pagamento esperado: 1368
-
-Nome: VALDINEIA SOARES SOUSA
+Nome: SIMONE BRITO ANGELO
 Frequência: Mensal
-Valor contrato: 600
-Valor a receber: 870
-Vencimento: 12/12/26
-Dias vencidos: -12
-Data de registro: 12/09/26
+Valor contrato: 500
+Valor a receber: 725
+Vencimento: 14/12/26
+Dias vencidos: -13
+Data de registro: 14/09/26
 Cliente de: Beiço
 Juros: 45%
 Vezes pago: 2
-Total pago: 540
+Total pago: 450
 Multa quitação: 0
-Valor juros: 270
+Valor juros: 225
 Multa pagamento atual: 0
-Pagamento esperado: 270
+Pagamento esperado: 225
 
-Nome: HELEN FERREIRA DE MATOS_
-Frequência: Mensal
-Valor contrato: 900
-Valor a receber: 1300
-Vencimento: 29/08/26
-Dias vencidos: 93
-Data de registro: 10/12/25
-Cliente de: Beiço
-Juros: 44.44%
-Vezes pago: 7
-Total pago: 2800
-Multa quitação: 0
-Valor juros: 400
-Multa pagamento atual: 1670
-Pagamento esperado: 3270
-
-Nome: MARIA VITÓRIA FERREIRA DE SOUZA
-Frequência: Mensal
-Valor contrato: 500
-Valor a receber: 900
-Vencimento: 10/09/26
-Dias vencidos: 81
-Data de registro: 18/03/26
-Cliente de: Beiço
-Parcelas: 4
-Parcelas pagas: 2
-Total pago: 900
-Em aberto: 900
-Valor parcela: 450
-Multa pagamento atual: 1870
-Pagamento esperado: 3220
-
-Nome: VITÓRIA FERNANDA LEITE DOS REIS
+Nome: JAILSON PEREIRA DE AGUAIR
 Frequência: Diária
-Valor contrato: 1000
-Valor a receber: 580
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 13/11/26
+Valor contrato: 500
+Valor a receber: 300
+Vencimento: 25/11/26
+Dias vencidos: 5
+Data de registro: 05/11/26
 Cliente de: Beiço
-Parcelas: 16
-Parcelas pagas: 11
-Total pago: 1276
-Em aberto: 580
-Valor parcela: 116
+Parcelas: 20
+Parcelas pagas: 14
+Total pago: 700
+Em aberto: 300
+Valor parcela: 50
 Multa pagamento atual: 0
-Pagamento esperado: 116
+Pagamento esperado: 300
 
 Nome: JOEL CONCEICAO MACIEL
 Frequência: Diária
 Valor contrato: 1000
-Valor a receber: 1856
-Vencimento: 30/11/26
+Valor a receber: 1740
+Vencimento: 01/12/26
 Dias vencidos: 0
 Data de registro: 28/11/26
 Cliente de: Beiço
 Parcelas: 16
-Parcelas pagas: 0
-Total pago: 0
-Em aberto: 1856
+Parcelas pagas: 1
+Total pago: 116
+Em aberto: 1740
 Valor parcela: 116
 Multa pagamento atual: 0
 Pagamento esperado: 116
 
-Nome: IRANILSON DA SILVA VERAS
+Nome: ALLEN WESLLEN DA COSTA TEIXEIRA
 Frequência: Diária
-Valor contrato: 400
-Valor a receber: 400
-Vencimento: 07/09/26
-Dias vencidos: 72
-Data de registro: 31/08/26
-Cliente de: Beiço
-Parcelas: 20
-Parcelas pagas: 4
-Total pago: 100
-Em aberto: 400
-Valor parcela: 25
-Multa pagamento atual: 10
-Pagamento esperado: 1835
-
-Nome: ENILSON CHAGAS BARBOSA
-Frequência: Semanal
-Valor contrato: 1000
-Valor a receber: 1600
-Vencimento: 26/11/26
-Dias vencidos: 4
-Data de registro: 17/11/26
-Cliente de: Beiço
-Parcelas: 8
-Parcelas pagas: 0
-Total pago: 0
-Em aberto: 1600
-Valor parcela: 200
-Multa pagamento atual: 70
-Pagamento esperado: 270
-
-Nome: DANIEL ALVES SILVA
-Frequência: Semanal
-Valor contrato: 700
-Valor a receber: 883
-Vencimento: 25/11/26
-Dias vencidos: 5
-Data de registro: 12/05/26
-Cliente de: Beiço
-Juros: 26.1%
-Vezes pago: 27
-Total pago: 4941
-Multa quitação: 0
-Valor juros: 183
-Multa pagamento atual: 170
-Pagamento esperado: 353
-
-Nome: BRENDA DE SOUZA SALAZAR
-Frequência: Semanal
-Valor contrato: 336
-Valor a receber: 427
-Vencimento: 02/12/26
-Dias vencidos: -2
-Data de registro: 04/03/26
-Cliente de: Beiço
-Juros: 27%
-Vezes pago: 38
-Total pago: 3458
-Multa quitação: 0
-Valor juros: 91
-Multa pagamento atual: 0
-Pagamento esperado: 91
-
-Nome: JOSE RENATO ARAUJO SANTOS_
-Frequência: Semanal
-Valor contrato: 2500
-Valor a receber: 3150
-Vencimento: 29/11/26
-Dias vencidos: 1
-Data de registro: 29/08/26
-Cliente de: Beiço
-Juros: 26%
-Vezes pago: 12
-Total pago: 7800
-Multa quitação: 0
-Valor juros: 650
-Multa pagamento atual: 40
-Pagamento esperado: 690
-
-Nome: RAMILTON BARROS DA SILVA
-Frequência: Mensal
-Valor contrato: 704
-Valor a receber: 2200
-Vencimento: 06/07/26
-Dias vencidos: 147
-Data de registro: 21/01/26
-Cliente de: Beiço
-Parcelas: 4
-Parcelas pagas: 0
-Total pago: 0
-Em aberto: 2200
-Valor parcela: 550
-Multa pagamento atual: 1720
-Pagamento esperado: 4470
-
-Nome: MARIA FRANCILEIDE LIMA DE SOUZA
-Frequência: Diária
-Valor contrato: 1000
-Valor a receber: 1160
-Vencimento: 30/11/26
+Valor contrato: 350
+Valor a receber: 140
+Vencimento: 01/12/26
 Dias vencidos: 0
-Data de registro: 19/11/26
+Data de registro: 13/11/26
 Cliente de: Beiço
 Parcelas: 16
-Parcelas pagas: 8
-Total pago: 1160
-Em aberto: 1160
-Valor parcela: 145
+Parcelas pagas: 12
+Total pago: 420
+Em aberto: 140
+Valor parcela: 35
 Multa pagamento atual: 0
-Pagamento esperado: 145
+Pagamento esperado: 35
 
 Nome: FRANCISCO RAFAEL SILVA DA SILVA
 Frequência: Semanal
 Valor contrato: 1000
 Valor a receber: 400
 Vencimento: 08/12/26
-Dias vencidos: -8
+Dias vencidos: -7
 Data de registro: 03/09/26
 Cliente de: Beiço
 Parcelas: 6
@@ -3940,7 +3796,7 @@ Frequência: Semanal
 Valor contrato: 900
 Valor a receber: 1134
 Vencimento: 26/11/26
-Dias vencidos: 4
+Dias vencidos: 5
 Data de registro: 03/09/26
 Cliente de: Beiço
 Juros: 26%
@@ -3948,15 +3804,63 @@ Vezes pago: 11
 Total pago: 2574
 Multa quitação: 0
 Valor juros: 234
-Multa pagamento atual: 130
-Pagamento esperado: 364
+Multa pagamento atual: 160
+Pagamento esperado: 394
+
+Nome: ENILSON CHAGAS BARBOSA
+Frequência: Semanal
+Valor contrato: 1000
+Valor a receber: 1600
+Vencimento: 26/11/26
+Dias vencidos: 5
+Data de registro: 17/11/26
+Cliente de: Beiço
+Parcelas: 8
+Parcelas pagas: 0
+Total pago: 0
+Em aberto: 1600
+Valor parcela: 200
+Multa pagamento atual: 100
+Pagamento esperado: 300
+
+Nome: IRANILSON DA SILVA VERAS
+Frequência: Diária
+Valor contrato: 400
+Valor a receber: 400
+Vencimento: 07/09/26
+Dias vencidos: 73
+Data de registro: 31/08/26
+Cliente de: Beiço
+Parcelas: 20
+Parcelas pagas: 4
+Total pago: 100
+Em aberto: 400
+Valor parcela: 25
+Multa pagamento atual: 10
+Pagamento esperado: 1860
+
+Nome: JOSE RENATO ARAUJO SANTOS_
+Frequência: Semanal
+Valor contrato: 2500
+Valor a receber: 3150
+Vencimento: 05/12/26
+Dias vencidos: -4
+Data de registro: 29/08/26
+Cliente de: Beiço
+Juros: 26%
+Vezes pago: 13
+Total pago: 8450
+Multa quitação: 0
+Valor juros: 650
+Multa pagamento atual: 0
+Pagamento esperado: 650
 
 Nome: DERIK NOBLESSE COSTA REIS
 Frequência: Quinzenal
 Valor contrato: 900
 Valor a receber: 1350
 Vencimento: 14/11/26
-Dias vencidos: 16
+Dias vencidos: 17
 Data de registro: 04/09/26
 Cliente de: Beiço
 Juros: 50%
@@ -3964,95 +3868,143 @@ Vezes pago: 0
 Total pago: 0
 Multa quitação: 0
 Valor juros: 450
-Multa pagamento atual: 490
-Pagamento esperado: 1390
+Multa pagamento atual: 520
+Pagamento esperado: 1420
 
-Nome: DARLLYSSON DE HOLANDA NASCIMENTO
+Nome: BRENDA DE SOUZA SALAZAR
 Frequência: Semanal
-Valor contrato: 750
-Valor a receber: 906
-Vencimento: 06/05/26
-Dias vencidos: 208
-Data de registro: 10/03/26
+Valor contrato: 336
+Valor a receber: 427
+Vencimento: 02/12/26
+Dias vencidos: -1
+Data de registro: 04/03/26
 Cliente de: Beiço
-Juros: 20.75%
-Vezes pago: 7
-Total pago: 1092
+Juros: 27%
+Vezes pago: 38
+Total pago: 3458
 Multa quitação: 0
-Valor juros: 156
-Multa pagamento atual: 1870
-Pagamento esperado: 6550
+Valor juros: 91
+Multa pagamento atual: 0
+Pagamento esperado: 91
 
-Nome: LUCILEIDE MARTINS PEREIRA
+Nome: MARIA FRANCILEIDE LIMA DE SOUZA
 Frequência: Diária
-Valor contrato: 900
-Valor a receber: 2352
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 25/11/26
-Cliente de: Cifra
-Parcelas: 30
-Parcelas pagas: 2
-Total pago: 168
-Em aberto: 2352
-Valor parcela: 84
-Multa pagamento atual: 0
-Pagamento esperado: 84
-
-Nome: IRONILDO DOS SANTOS PENA JUNIOR
-Frequência: Semanal
 Valor contrato: 1000
-Valor a receber: 1610
-Vencimento: 30/11/26
+Valor a receber: 1015
+Vencimento: 01/12/26
 Dias vencidos: 0
-Data de registro: 12/10/26
-Cliente de: Cifra
-Juros: 21%
-Vezes pago: 6
-Total pago: 1260
-Multa quitação: 400
-Valor juros: 210
+Data de registro: 19/11/26
+Cliente de: Beiço
+Parcelas: 16
+Parcelas pagas: 9
+Total pago: 1305
+Em aberto: 1015
+Valor parcela: 145
 Multa pagamento atual: 0
-Pagamento esperado: 210
+Pagamento esperado: 145
+
+Nome: MARIA VITÓRIA FERREIRA DE SOUZA
+Frequência: Mensal
+Valor contrato: 500
+Valor a receber: 900
+Vencimento: 10/09/26
+Dias vencidos: 82
+Data de registro: 18/03/26
+Cliente de: Beiço
+Parcelas: 4
+Parcelas pagas: 2
+Total pago: 900
+Em aberto: 900
+Valor parcela: 450
+Multa pagamento atual: 1900
+Pagamento esperado: 3250
+
+Nome: WILSON GRUDTNER NETO
+Frequência: Semanal
+Valor contrato: 743
+Valor a receber: 935
+Vencimento: 30/11/26
+Dias vencidos: 1
+Data de registro: 10/09/26
+Cliente de: Beiço
+Juros: 25.8%
+Vezes pago: 9
+Total pago: 1728
+Multa quitação: 0
+Valor juros: 192
+Multa pagamento atual: 170
+Pagamento esperado: 362
+
+Nome: VITÓRIA FERNANDA LEITE DOS REIS
+Frequência: Diária
+Valor contrato: 1000
+Valor a receber: 580
+Vencimento: 30/11/26
+Dias vencidos: 1
+Data de registro: 13/11/26
+Cliente de: Beiço
+Parcelas: 16
+Parcelas pagas: 11
+Total pago: 1276
+Em aberto: 580
+Valor parcela: 116
+Multa pagamento atual: 0
+Pagamento esperado: 232
+
+Nome: CELESTINO AMORIM DE MATOS
+Frequência: Diária
+Valor contrato: 500
+Valor a receber: 500
+Vencimento: 26/11/26
+Dias vencidos: 4
+Data de registro: 19/11/26
+Cliente de: Beiço
+Parcelas: 16
+Parcelas pagas: 6
+Total pago: 300
+Em aberto: 500
+Valor parcela: 50
+Multa pagamento atual: 0
+Pagamento esperado: 250
+
+Nome: RAICLEIDE SANTOS DE SOUSA
+Frequência: Semanal
+Valor contrato: 698
+Valor a receber: 1238
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 01/09/26
+Cliente de: Cifra
+Juros: 20%
+Vezes pago: 12
+Total pago: 1680
+Multa quitação: 400
+Valor juros: 140
+Multa pagamento atual: 0
+Pagamento esperado: 140
 
 Nome: JENIFER STEFANY LIMA DE SOUZA CAVALCANTE
 Frequência: Semanal
 Valor contrato: 1000
 Valor a receber: 1280
-Vencimento: 30/11/26
-Dias vencidos: 0
+Vencimento: 05/12/26
+Dias vencidos: -4
 Data de registro: 21/11/26
 Cliente de: Cifra
 Juros: 28%
-Vezes pago: 0
-Total pago: 0
+Vezes pago: 1
+Total pago: 280
 Multa quitação: 0
 Valor juros: 280
 Multa pagamento atual: 0
 Pagamento esperado: 280
-
-Nome: JACQUELINE VIANNA DE PAULA
-Frequência: Semanal
-Valor contrato: 720
-Valor a receber: 2017
-Vencimento: 02/12/26
-Dias vencidos: -2
-Data de registro: 04/03/26
-Cliente de: Cifra
-Juros: 20.45%
-Vezes pago: 38
-Total pago: 5586
-Multa quitação: 1150
-Valor juros: 147
-Multa pagamento atual: 0
-Pagamento esperado: 147
 
 Nome: MARIA DE FÁTIMA LOPES SANTOS
 Frequência: Semanal
 Valor contrato: 1000
 Valor a receber: 1260
 Vencimento: 05/12/26
-Dias vencidos: -5
+Dias vencidos: -4
 Data de registro: 10/10/26
 Cliente de: Cifra
 Juros: 26%
@@ -4063,28 +4015,60 @@ Valor juros: 260
 Multa pagamento atual: 0
 Pagamento esperado: 260
 
+Nome: IRONILDO DOS SANTOS PENA JUNIOR
+Frequência: Semanal
+Valor contrato: 1000
+Valor a receber: 1610
+Vencimento: 07/12/26
+Dias vencidos: -6
+Data de registro: 12/10/26
+Cliente de: Cifra
+Juros: 21%
+Vezes pago: 7
+Total pago: 1470
+Multa quitação: 400
+Valor juros: 210
+Multa pagamento atual: 0
+Pagamento esperado: 210
+
 Nome: MISAEL DOS SANTOS ARAÚJO
 Frequência: Semanal
 Valor contrato: 500
-Valor a receber: 1105
+Valor a receber: 1205
 Vencimento: 26/11/26
-Dias vencidos: 4
+Dias vencidos: 5
 Data de registro: 13/10/26
 Cliente de: Cifra
 Juros: 21%
 Vezes pago: 4
 Total pago: 420
-Multa quitação: 500
+Multa quitação: 600
 Valor juros: 105
-Multa pagamento atual: 240
-Pagamento esperado: 345
+Multa pagamento atual: 280
+Pagamento esperado: 385
+
+Nome: IVA DOS SANTOS FERREIRA
+Frequência: Semanal
+Valor contrato: 990
+Valor a receber: 1498
+Vencimento: 02/12/26
+Dias vencidos: -1
+Data de registro: 14/10/26
+Cliente de: Cifra
+Juros: 21%
+Vezes pago: 4
+Total pago: 832
+Multa quitação: 300
+Valor juros: 208
+Multa pagamento atual: 0
+Pagamento esperado: 208
 
 Nome: PRISCILA DE OLIVEIRA SOUZA
 Frequência: Semanal
 Valor contrato: 1300
 Valor a receber: 1664
 Vencimento: 01/12/26
-Dias vencidos: -1
+Dias vencidos: 0
 Data de registro: 10/11/26
 Cliente de: Cifra
 Juros: 28%
@@ -4100,7 +4084,7 @@ Frequência: Semanal
 Valor contrato: 800
 Valor a receber: 1068
 Vencimento: 02/12/26
-Dias vencidos: -2
+Dias vencidos: -1
 Data de registro: 14/10/26
 Cliente de: Cifra
 Juros: 21%
@@ -4111,28 +4095,76 @@ Valor juros: 168
 Multa pagamento atual: 0
 Pagamento esperado: 168
 
-Nome: EDIR DA SILVA FIGUEIRA
+Nome: CHRISTIAN ALEX SANTOS NASCIMENTO
 Frequência: Semanal
-Valor contrato: 900
-Valor a receber: 1152
+Valor contrato: 450
+Valor a receber: 1772
 Vencimento: 01/12/26
-Dias vencidos: -1
-Data de registro: 17/11/26
+Dias vencidos: 0
+Data de registro: 12/06/26
 Cliente de: Cifra
-Juros: 28%
-Vezes pago: 1
-Total pago: 252
-Multa quitação: 0
-Valor juros: 252
+Juros: 27%
+Vezes pago: 21
+Total pago: 2562
+Multa quitação: 1200
+Valor juros: 122
+Multa pagamento atual: 62
+Pagamento esperado: 184
+
+Nome: SANDERLEY DA SILVA GOMES
+Frequência: Semanal
+Valor contrato: 745
+Valor a receber: 1149
+Vencimento: 05/12/26
+Dias vencidos: -4
+Data de registro: 21/03/26
+Cliente de: Cifra
+Juros: 20.7%
+Vezes pago: 36
+Total pago: 5544
+Multa quitação: 250
+Valor juros: 154
 Multa pagamento atual: 0
-Pagamento esperado: 252
+Pagamento esperado: 154
+
+Nome: SERGIO ALMEIDA
+Frequência: Semanal
+Valor contrato: 600
+Valor a receber: 974
+Vencimento: 07/12/26
+Dias vencidos: -6
+Data de registro: 23/03/26
+Cliente de: Cifra
+Juros: 20.59%
+Vezes pago: 35
+Total pago: 4340
+Multa quitação: 250
+Valor juros: 124
+Multa pagamento atual: 0
+Pagamento esperado: 124
+
+Nome: JACQUELINE VIANNA DE PAULA
+Frequência: Semanal
+Valor contrato: 720
+Valor a receber: 2017
+Vencimento: 02/12/26
+Dias vencidos: -1
+Data de registro: 04/03/26
+Cliente de: Cifra
+Juros: 20.45%
+Vezes pago: 38
+Total pago: 5586
+Multa quitação: 1150
+Valor juros: 147
+Multa pagamento atual: 0
+Pagamento esperado: 147
 
 Nome: ANTEDEGUEMON TARULIS
 Frequência: Quinzenal
 Valor contrato: 0
 Valor a receber: 0
 Vencimento: 28/05/56
-Dias vencidos: -10772
+Dias vencidos: -10771
 Data de registro: 18/02/26
 Cliente de: Cifra
 Juros: 100%
@@ -4148,7 +4180,7 @@ Frequência: Semanal
 Valor contrato: 162
 Valor a receber: 446
 Vencimento: 04/12/26
-Dias vencidos: -4
+Dias vencidos: -3
 Data de registro: 20/04/26
 Cliente de: Cifra
 Juros: 21.2%
@@ -4162,40 +4194,24 @@ Pagamento esperado: 34
 Nome: FELLIPPE MARCOS VIEIRA DA SILVA
 Frequência: Semanal
 Valor contrato: 2000
-Valor a receber: 3400
-Vencimento: 30/11/26
-Dias vencidos: 0
+Valor a receber: 3200
+Vencimento: 06/12/26
+Dias vencidos: -5
 Data de registro: 09/03/26
 Cliente de: Cifra
 Parcelas: 20
-Parcelas pagas: 3
-Total pago: 600
-Em aberto: 3400
+Parcelas pagas: 4
+Total pago: 800
+Em aberto: 3200
 Valor parcela: 200
 Multa pagamento atual: 0
 Pagamento esperado: 200
-
-Nome: SANDERLEY DA SILVA GOMES
-Frequência: Semanal
-Valor contrato: 745
-Valor a receber: 1149
-Vencimento: 05/12/26
-Dias vencidos: -5
-Data de registro: 21/03/26
-Cliente de: Cifra
-Juros: 20.7%
-Vezes pago: 36
-Total pago: 5544
-Multa quitação: 250
-Valor juros: 154
-Multa pagamento atual: 0
-Pagamento esperado: 154
 
 Nome: LETICIA VITORIA FERREIRA GOMES
 Frequência: Diária
 Valor contrato: 1000
 Valor a receber: 904
-Vencimento: 30/11/26
+Vencimento: 01/12/26
 Dias vencidos: 0
 Data de registro: 02/11/26
 Cliente de: Cifra
@@ -4204,46 +4220,62 @@ Parcelas pagas: 16
 Total pago: 1808
 Em aberto: 904
 Valor parcela: 113
-Multa pagamento atual: 0
-Pagamento esperado: 113
+Multa pagamento atual: 40
+Pagamento esperado: 153
 
-Nome: IVA DOS SANTOS FERREIRA
+Nome: AIRTON RICKELMIM SOUZA REIS
 Frequência: Semanal
-Valor contrato: 990
-Valor a receber: 1498
-Vencimento: 02/12/26
+Valor contrato: 600
+Valor a receber: 1070
+Vencimento: 03/12/26
 Dias vencidos: -2
-Data de registro: 14/10/26
+Data de registro: 24/09/26
 Cliente de: Cifra
-Juros: 21%
-Vezes pago: 4
-Total pago: 832
-Multa quitação: 300
-Valor juros: 208
+Juros: 20%
+Vezes pago: 9
+Total pago: 1080
+Multa quitação: 350
+Valor juros: 120
 Multa pagamento atual: 0
-Pagamento esperado: 208
+Pagamento esperado: 120
 
-Nome: BRUNO HENRIQUE DOS SANTOS ANDRADE_
-Frequência: Diária
-Valor contrato: 400
-Valor a receber: 684
-Vencimento: 09/09/26
-Dias vencidos: 70
-Data de registro: 25/06/26
+Nome: LETÍCIA DOS SANTOS
+Frequência: Mensal
+Valor contrato: 3000
+Valor a receber: 4944
+Vencimento: 13/12/26
+Dias vencidos: -12
+Data de registro: 18/07/26
 Cliente de: Cifra
-Parcelas: 209
-Parcelas pagas: 28
-Total pago: 1008
-Em aberto: 684
-Valor parcela: 36
-Multa pagamento atual: 120
-Pagamento esperado: 2676
+Parcelas: 12
+Parcelas pagas: 0
+Total pago: 0
+Em aberto: 4944
+Valor parcela: 412
+Multa pagamento atual: 0
+Pagamento esperado: 412
+
+Nome: VALERIA CARVALHO FALCAO
+Frequência: Semanal
+Valor contrato: 1000
+Valor a receber: 1500
+Vencimento: 10/07/26
+Dias vencidos: 144
+Data de registro: 19/02/26
+Cliente de: Cifra
+Parcelas: 301
+Parcelas pagas: 0
+Total pago: 0
+Em aberto: 1500
+Valor parcela: 100
+Multa pagamento atual: 4120
+Pagamento esperado: 6220
 
 Nome: LUIS ANTÔNIO ALVES SANTOS
 Frequência: Diária
 Valor contrato: 800
 Valor a receber: 1139
-Vencimento: 30/11/26
+Vencimento: 01/12/26
 Dias vencidos: 0
 Data de registro: 24/11/26
 Cliente de: Cifra
@@ -4260,7 +4292,7 @@ Frequência: Semanal
 Valor contrato: 1000
 Valor a receber: 1280
 Vencimento: 01/12/26
-Dias vencidos: -1
+Dias vencidos: 0
 Data de registro: 24/11/26
 Cliente de: Cifra
 Juros: 28%
@@ -4276,7 +4308,7 @@ Frequência: Semanal
 Valor contrato: 600
 Valor a receber: 768
 Vencimento: 01/12/26
-Dias vencidos: -1
+Dias vencidos: 0
 Data de registro: 24/11/26
 Cliente de: Cifra
 Juros: 28%
@@ -4287,92 +4319,44 @@ Valor juros: 168
 Multa pagamento atual: 0
 Pagamento esperado: 168
 
-Nome: FABRICIA SOARES DA SILVA
-Frequência: Semanal
-Valor contrato: 350
-Valor a receber: 922
-Vencimento: 02/12/26
-Dias vencidos: -2
-Data de registro: 25/03/26
-Cliente de: Cifra
-Juros: 20.55%
-Vezes pago: 35
-Total pago: 2520
-Multa quitação: 500
-Valor juros: 72
-Multa pagamento atual: 0
-Pagamento esperado: 72
-
 Nome: THIERRY EDUARDO LIMA ALVES
 Frequência: Diária
 Valor contrato: 700
-Valor a receber: 1340
-Vencimento: 30/11/26
+Valor a receber: 1407
+Vencimento: 01/12/26
 Dias vencidos: 0
 Data de registro: 24/11/26
 Cliente de: Cifra
-Parcelas: 21
+Parcelas: 22
 Parcelas pagas: 1
 Total pago: 67
-Em aberto: 1340
+Em aberto: 1407
 Valor parcela: 67
-Multa pagamento atual: 79
-Pagamento esperado: 146
+Multa pagamento atual: 119
+Pagamento esperado: 186
 
-Nome: VALERIA CARVALHO FALCAO
-Frequência: Semanal
-Valor contrato: 1000
-Valor a receber: 1500
-Vencimento: 10/07/26
-Dias vencidos: 143
-Data de registro: 19/02/26
-Cliente de: Cifra
-Parcelas: 299
-Parcelas pagas: 0
-Total pago: 0
-Em aberto: 1500
-Valor parcela: 100
-Multa pagamento atual: 4080
-Pagamento esperado: 6180
-
-Nome: LUIZ GUILBER MATOS GONÇALVES
-Frequência: Semanal
-Valor contrato: 96
-Valor a receber: 266
-Vencimento: 03/12/26
-Dias vencidos: -3
-Data de registro: 12/03/26
-Cliente de: Cifra
-Juros: 20.75%
-Vezes pago: 37
-Total pago: 740
-Multa quitação: 150
-Valor juros: 20
-Multa pagamento atual: 0
-Pagamento esperado: 20
-
-Nome: CHRISTIAN ALEX SANTOS NASCIMENTO
-Frequência: Semanal
-Valor contrato: 450
-Valor a receber: 1772
-Vencimento: 30/11/26
+Nome: LUCILEIDE MARTINS PEREIRA
+Frequência: Diária
+Valor contrato: 900
+Valor a receber: 2268
+Vencimento: 01/12/26
 Dias vencidos: 0
-Data de registro: 12/06/26
+Data de registro: 25/11/26
 Cliente de: Cifra
-Juros: 27%
-Vezes pago: 21
-Total pago: 2562
-Multa quitação: 1200
-Valor juros: 122
-Multa pagamento atual: 72
-Pagamento esperado: 194
+Parcelas: 30
+Parcelas pagas: 3
+Total pago: 252
+Em aberto: 2268
+Valor parcela: 84
+Multa pagamento atual: 0
+Pagamento esperado: 84
 
 Nome: ANA RAFISA LISBOA ALVARENGA
 Frequência: Semanal
 Valor contrato: 1000
 Valor a receber: 1250
 Vencimento: 01/12/26
-Dias vencidos: -1
+Dias vencidos: 0
 Data de registro: 15/09/26
 Cliente de: Cifra
 Juros: 20%
@@ -4383,28 +4367,92 @@ Valor juros: 200
 Multa pagamento atual: 0
 Pagamento esperado: 200
 
-Nome: LETÍCIA DOS SANTOS
-Frequência: Mensal
-Valor contrato: 3000
-Valor a receber: 4944
-Vencimento: 13/12/26
-Dias vencidos: -13
-Data de registro: 18/07/26
+Nome: BRUNO HENRIQUE DOS SANTOS ANDRADE_
+Frequência: Diária
+Valor contrato: 400
+Valor a receber: 684
+Vencimento: 09/09/26
+Dias vencidos: 71
+Data de registro: 25/06/26
 Cliente de: Cifra
-Parcelas: 12
-Parcelas pagas: 0
-Total pago: 0
-Em aberto: 4944
-Valor parcela: 412
+Parcelas: 211
+Parcelas pagas: 28
+Total pago: 1008
+Em aberto: 684
+Valor parcela: 36
+Multa pagamento atual: 120
+Pagamento esperado: 2712
+
+Nome: FABRICIA SOARES DA SILVA
+Frequência: Semanal
+Valor contrato: 350
+Valor a receber: 922
+Vencimento: 02/12/26
+Dias vencidos: -1
+Data de registro: 25/03/26
+Cliente de: Cifra
+Juros: 20.55%
+Vezes pago: 35
+Total pago: 2520
+Multa quitação: 500
+Valor juros: 72
 Multa pagamento atual: 0
-Pagamento esperado: 412
+Pagamento esperado: 72
+
+Nome: EDIR DA SILVA FIGUEIRA
+Frequência: Semanal
+Valor contrato: 900
+Valor a receber: 1152
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 17/11/26
+Cliente de: Cifra
+Juros: 28%
+Vezes pago: 1
+Total pago: 252
+Multa quitação: 0
+Valor juros: 252
+Multa pagamento atual: 0
+Pagamento esperado: 252
+
+Nome: VICTOR YURI DOS SANTOS
+Frequência: Semanal
+Valor contrato: 1500
+Valor a receber: 16832
+Vencimento: 04/07/26
+Dias vencidos: 150
+Data de registro: 24/06/26
+Cliente de: Cifra
+Juros: 25.45%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 14950
+Valor juros: 382
+Multa pagamento atual: 4210
+Pagamento esperado: 12614
+
+Nome: LUIZ GUILBER MATOS GONÇALVES
+Frequência: Semanal
+Valor contrato: 96
+Valor a receber: 266
+Vencimento: 03/12/26
+Dias vencidos: -2
+Data de registro: 12/03/26
+Cliente de: Cifra
+Juros: 20.75%
+Vezes pago: 37
+Total pago: 740
+Multa quitação: 150
+Valor juros: 20
+Multa pagamento atual: 0
+Pagamento esperado: 20
 
 Nome: NALDISON DE LIMA BARBOSA
 Frequência: Mensal
 Valor contrato: 1000
 Valor a receber: 1200
 Vencimento: 01/12/26
-Dias vencidos: -1
+Dias vencidos: 0
 Data de registro: 11/06/26
 Cliente de: Cifra
 Parcelas: 6
@@ -4415,108 +4463,12 @@ Valor parcela: 300
 Multa pagamento atual: 300
 Pagamento esperado: 600
 
-Nome: RAICLEIDE SANTOS DE SOUSA
-Frequência: Semanal
-Valor contrato: 698
-Valor a receber: 1238
-Vencimento: 01/12/26
-Dias vencidos: -1
-Data de registro: 01/09/26
-Cliente de: Cifra
-Juros: 20%
-Vezes pago: 12
-Total pago: 1680
-Multa quitação: 400
-Valor juros: 140
-Multa pagamento atual: 0
-Pagamento esperado: 140
-
-Nome: AIRTON RICKELMIM SOUZA REIS
-Frequência: Semanal
-Valor contrato: 600
-Valor a receber: 1070
-Vencimento: 28/11/26
-Dias vencidos: 2
-Data de registro: 24/09/26
-Cliente de: Cifra
-Juros: 20%
-Vezes pago: 8
-Total pago: 960
-Multa quitação: 350
-Valor juros: 120
-Multa pagamento atual: 160
-Pagamento esperado: 280
-
-Nome: SERGIO ALMEIDA
-Frequência: Semanal
-Valor contrato: 600
-Valor a receber: 974
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 23/03/26
-Cliente de: Cifra
-Juros: 20.59%
-Vezes pago: 34
-Total pago: 4216
-Multa quitação: 250
-Valor juros: 124
-Multa pagamento atual: 0
-Pagamento esperado: 124
-
-Nome: VICTOR YURI DOS SANTOS
-Frequência: Semanal
-Valor contrato: 1500
-Valor a receber: 16732
-Vencimento: 04/07/26
-Dias vencidos: 149
-Data de registro: 24/06/26
-Cliente de: Cifra
-Juros: 25.45%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 14850
-Valor juros: 382
-Multa pagamento atual: 4170
-Pagamento esperado: 12574
-
-Nome: LUIS GUILHERME MOTA CAVALCANTE
-Frequência: Diária
-Valor contrato: 500
-Valor a receber: 532
-Vencimento: 05/08/25
-Dias vencidos: 413
-Data de registro: 28/07/25
-Cliente de: Dentista
-Parcelas: 52
-Parcelas pagas: 6
-Total pago: 228
-Em aberto: 532
-Valor parcela: 38
-Multa pagamento atual: 10
-Pagamento esperado: 15742
-
-Nome: THAYLAN PEREIRA DE MELO
-Frequência: Diária
-Valor contrato: 1000
-Valor a receber: 1680
-Vencimento: 30/08/25
-Dias vencidos: 391
-Data de registro: 22/08/25
-Cliente de: Dentista
-Parcelas: 58
-Parcelas pagas: 5
-Total pago: 400
-Em aberto: 1680
-Valor parcela: 80
-Multa pagamento atual: 10
-Pagamento esperado: 31370
-
 Nome: GIOVANE RODRIGUES FALCONE_
 Frequência: Mensal
 Valor contrato: 1500
 Valor a receber: 6900
 Vencimento: 28/09/25
-Dias vencidos: 428
+Dias vencidos: 429
 Data de registro: 18/08/25
 Cliente de: Dentista
 Juros: 100%
@@ -4527,12 +4479,44 @@ Valor juros: 700
 Multa pagamento atual: 20
 Pagamento esperado: 10520
 
+Nome: IVANEIDE DA SILVA OLIVEIRA
+Frequência: Mensal
+Valor contrato: 1000
+Valor a receber: 1700
+Vencimento: 06/05/26
+Dias vencidos: 209
+Data de registro: 18/08/25
+Cliente de: Dentista
+Juros: 60%
+Vezes pago: 8
+Total pago: 4800
+Multa quitação: 100
+Valor juros: 600
+Multa pagamento atual: 15
+Pagamento esperado: 4215
+
+Nome: LUIS GUILHERME MOTA CAVALCANTE
+Frequência: Diária
+Valor contrato: 500
+Valor a receber: 532
+Vencimento: 05/08/25
+Dias vencidos: 414
+Data de registro: 28/07/25
+Cliente de: Dentista
+Parcelas: 52
+Parcelas pagas: 6
+Total pago: 228
+Em aberto: 532
+Valor parcela: 38
+Multa pagamento atual: 10
+Pagamento esperado: 15780
+
 Nome: ALANDEIVEN DA SILVA PANTOJA JUNIOR_
 Frequência: Semanal
 Valor contrato: 500
 Valor a receber: 5400
 Vencimento: 20/07/25
-Dias vencidos: 498
+Dias vencidos: 499
 Data de registro: 12/07/25
 Cliente de: Dentista
 Juros: 40%
@@ -4548,7 +4532,7 @@ Frequência: Semanal
 Valor contrato: 1000
 Valor a receber: 2000
 Vencimento: 21/08/25
-Dias vencidos: 466
+Dias vencidos: 467
 Data de registro: 29/07/25
 Cliente de: Dentista
 Parcelas: 11
@@ -4559,12 +4543,28 @@ Valor parcela: 500
 Multa pagamento atual: 25
 Pagamento esperado: 33525
 
+Nome: THAYLAN PEREIRA DE MELO
+Frequência: Diária
+Valor contrato: 1000
+Valor a receber: 1680
+Vencimento: 30/08/25
+Dias vencidos: 392
+Data de registro: 22/08/25
+Cliente de: Dentista
+Parcelas: 58
+Parcelas pagas: 5
+Total pago: 400
+Em aberto: 1680
+Valor parcela: 80
+Multa pagamento atual: 10
+Pagamento esperado: 31450
+
 Nome: FLAIDIMIR RIBEIRO BENTO
 Frequência: Semanal
 Valor contrato: 1000
 Valor a receber: 5950
 Vencimento: 10/10/25
-Dias vencidos: 416
+Dias vencidos: 417
 Data de registro: 15/08/25
 Cliente de: Dentista
 Juros: 25%
@@ -4575,92 +4575,12 @@ Valor juros: 250
 Multa pagamento atual: 25
 Pagamento esperado: 15025
 
-Nome: IVANEIDE DA SILVA OLIVEIRA
-Frequência: Mensal
-Valor contrato: 1000
-Valor a receber: 1700
-Vencimento: 06/05/26
-Dias vencidos: 208
-Data de registro: 18/08/25
-Cliente de: Dentista
-Juros: 60%
-Vezes pago: 8
-Total pago: 4800
-Multa quitação: 100
-Valor juros: 600
-Multa pagamento atual: 15
-Pagamento esperado: 4215
-
-Nome: ANALEIDE SEVERINO DA SILVA
-Frequência: Mensal
-Valor contrato: 2000
-Valor a receber: 2600
-Vencimento: 03/12/26
-Dias vencidos: -3
-Data de registro: 04/08/25
-Cliente de: Father
-Juros: 30%
-Vezes pago: 15
-Total pago: 9000
-Multa quitação: 0
-Valor juros: 600
-Multa pagamento atual: 0
-Pagamento esperado: 600
-
-Nome: ANA CRISTINA DUARTE E SILVA
-Frequência: Mensal
-Valor contrato: 5000
-Valor a receber: 6050
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 15/02/26
-Cliente de: Father
-Juros: 19.99%
-Vezes pago: 8
-Total pago: 8000
-Multa quitação: 50
-Valor juros: 1000
-Multa pagamento atual: 160
-Pagamento esperado: 1160
-
-Nome: JEFDSON KARAN ROLANDO RIBEIRO
-Frequência: Mensal
-Valor contrato: 1500
-Valor a receber: 2000
-Vencimento: 02/12/26
-Dias vencidos: -2
-Data de registro: 04/08/25
-Cliente de: Father
-Juros: 33.35%
-Vezes pago: 15
-Total pago: 7500
-Multa quitação: 0
-Valor juros: 500
-Multa pagamento atual: 0
-Pagamento esperado: 500
-
-Nome: ABRÃO LIMA RIBEIRO
-Frequência: Mensal
-Valor contrato: 1000
-Valor a receber: 1861
-Vencimento: 20/11/26
-Dias vencidos: 10
-Data de registro: 18/07/26
-Cliente de: Father
-Juros: 45%
-Vezes pago: 3
-Total pago: 1350
-Multa quitação: 411
-Valor juros: 450
-Multa pagamento atual: 80
-Pagamento esperado: 530
-
 Nome: CAUÊ RODRIGUES DOS SANTOS
 Frequência: Mensal
 Valor contrato: 1200
 Valor a receber: 6380
 Vencimento: 01/10/25
-Dias vencidos: 424
+Dias vencidos: 425
 Data de registro: 01/08/25
 Cliente de: Father
 Juros: 45%
@@ -4671,28 +4591,108 @@ Valor juros: 540
 Multa pagamento atual: 20
 Pagamento esperado: 8120
 
+Nome: ANALEIDE SEVERINO DA SILVA
+Frequência: Mensal
+Valor contrato: 2000
+Valor a receber: 2600
+Vencimento: 03/12/26
+Dias vencidos: -2
+Data de registro: 04/08/25
+Cliente de: Father
+Juros: 30%
+Vezes pago: 15
+Total pago: 9000
+Multa quitação: 0
+Valor juros: 600
+Multa pagamento atual: 0
+Pagamento esperado: 600
+
+Nome: JEFDSON KARAN ROLANDO RIBEIRO
+Frequência: Mensal
+Valor contrato: 1500
+Valor a receber: 2000
+Vencimento: 02/12/26
+Dias vencidos: -1
+Data de registro: 04/08/25
+Cliente de: Father
+Juros: 33.35%
+Vezes pago: 15
+Total pago: 7500
+Multa quitação: 0
+Valor juros: 500
+Multa pagamento atual: 0
+Pagamento esperado: 500
+
+Nome: ANA CRISTINA DUARTE E SILVA
+Frequência: Mensal
+Valor contrato: 5000
+Valor a receber: 6050
+Vencimento: 15/12/26
+Dias vencidos: -14
+Data de registro: 15/02/26
+Cliente de: Father
+Juros: 19.99%
+Vezes pago: 9
+Total pago: 9000
+Multa quitação: 50
+Valor juros: 1000
+Multa pagamento atual: 0
+Pagamento esperado: 1000
+
 Nome: EDIMARA BRAGA DE MATOS
 Frequência: Mensal
 Valor contrato: 5000
 Valor a receber: 6000
-Vencimento: 30/11/26
-Dias vencidos: 0
+Vencimento: 15/12/26
+Dias vencidos: -14
 Data de registro: 15/02/26
 Cliente de: Father
 Juros: 19.99%
-Vezes pago: 8
-Total pago: 8000
+Vezes pago: 9
+Total pago: 9000
 Multa quitação: 0
 Valor juros: 1000
+Multa pagamento atual: 0
+Pagamento esperado: 1000
+
+Nome: LEUDECEA ARAÚJO DOS SANTOS
+Frequência: Mensal
+Valor contrato: 1000
+Valor a receber: 1450
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 30/07/26
+Cliente de: Father
+Juros: 40%
+Vezes pago: 3
+Total pago: 1200
+Multa quitação: 50
+Valor juros: 400
+Multa pagamento atual: 40
+Pagamento esperado: 440
+
+Nome: ABRÃO LIMA RIBEIRO
+Frequência: Mensal
+Valor contrato: 1000
+Valor a receber: 1861
+Vencimento: 20/11/26
+Dias vencidos: 11
+Data de registro: 18/07/26
+Cliente de: Father
+Juros: 45%
+Vezes pago: 3
+Total pago: 1350
+Multa quitação: 411
+Valor juros: 450
 Multa pagamento atual: 80
-Pagamento esperado: 1080
+Pagamento esperado: 530
 
 Nome: EDMILSON DA SILVA LOPES
 Frequência: Mensal
 Valor contrato: 1000
 Valor a receber: 1400
 Vencimento: 04/12/26
-Dias vencidos: -4
+Dias vencidos: -3
 Data de registro: 04/08/26
 Cliente de: Father
 Juros: 40%
@@ -4703,28 +4703,12 @@ Valor juros: 400
 Multa pagamento atual: 0
 Pagamento esperado: 400
 
-Nome: JANAINA LIMA VASCONCELOS
-Frequência: Mensal
-Valor contrato: 1000
-Valor a receber: 1600
-Vencimento: 11/12/26
-Dias vencidos: -11
-Data de registro: 11/07/26
-Cliente de: Father
-Juros: 45%
-Vezes pago: 4
-Total pago: 1800
-Multa quitação: 150
-Valor juros: 450
-Multa pagamento atual: 0
-Pagamento esperado: 450
-
 Nome: FABIANA ALMEIDA DAS CHAGAS
 Frequência: Mensal
 Valor contrato: 1000
 Valor a receber: 1450
 Vencimento: 30/04/26
-Dias vencidos: 214
+Dias vencidos: 215
 Data de registro: 30/03/26
 Cliente de: Father
 Juros: 45%
@@ -4740,7 +4724,7 @@ Frequência: Mensal
 Valor contrato: 1000
 Valor a receber: 1000
 Vencimento: 20/11/26
-Dias vencidos: 10
+Dias vencidos: 11
 Data de registro: 22/06/26
 Cliente de: Father
 Parcelas: 5
@@ -4754,25 +4738,25 @@ Pagamento esperado: 380
 Nome: MAYLA ALVES AGUIAR BRITO
 Frequência: Mensal
 Valor contrato: 880
-Valor a receber: 1332
-Vencimento: 30/11/26
+Valor a receber: 1382
+Vencimento: 01/12/26
 Dias vencidos: 0
 Data de registro: 29/07/26
 Cliente de: Father
 Juros: 40%
 Vezes pago: 3
 Total pago: 1056
-Multa quitação: 100
+Multa quitação: 150
 Valor juros: 352
-Multa pagamento atual: 40
-Pagamento esperado: 392
+Multa pagamento atual: 80
+Pagamento esperado: 432
 
 Nome: TALITA LEANDRO SANTOS
 Frequência: Mensal
 Valor contrato: 1000
 Valor a receber: 1650
 Vencimento: 17/11/26
-Dias vencidos: 13
+Dias vencidos: 14
 Data de registro: 15/08/26
 Cliente de: Father
 Juros: 40%
@@ -4787,40 +4771,40 @@ Nome: SOLANGE MACEDO SOARES
 Frequência: Mensal
 Valor contrato: 1000
 Valor a receber: 2100
-Vencimento: 30/11/26
-Dias vencidos: 0
+Vencimento: 28/12/26
+Dias vencidos: -27
 Data de registro: 28/07/26
 Cliente de: Father
 Juros: 100%
-Vezes pago: 3
-Total pago: 1200
+Vezes pago: 4
+Total pago: 1600
 Multa quitação: 100
-Valor juros: 400
-Multa pagamento atual: 80
-Pagamento esperado: 480
-
-Nome: LEUDECEA ARAÚJO DOS SANTOS
-Frequência: Mensal
-Valor contrato: 1000
-Valor a receber: 1450
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 30/07/26
-Cliente de: Father
-Juros: 40%
-Vezes pago: 3
-Total pago: 1200
-Multa quitação: 50
 Valor juros: 400
 Multa pagamento atual: 0
 Pagamento esperado: 400
+
+Nome: JANAINA LIMA VASCONCELOS
+Frequência: Mensal
+Valor contrato: 1000
+Valor a receber: 1600
+Vencimento: 11/12/26
+Dias vencidos: -10
+Data de registro: 11/07/26
+Cliente de: Father
+Juros: 45%
+Vezes pago: 4
+Total pago: 1800
+Multa quitação: 150
+Valor juros: 450
+Multa pagamento atual: 0
+Pagamento esperado: 450
 
 Nome: JEFDSON KARAN ROLANDO RIBEIRO
 Frequência: Mensal
 Valor contrato: 1000
 Valor a receber: 1450
 Vencimento: 26/12/26
-Dias vencidos: -26
+Dias vencidos: -25
 Data de registro: 25/08/26
 Cliente de: Father
 Juros: 45%
@@ -4836,7 +4820,7 @@ Frequência: Mensal
 Valor contrato: 1200
 Valor a receber: 1050
 Vencimento: 17/05/26
-Dias vencidos: 197
+Dias vencidos: 198
 Data de registro: 01/01/28
 Cliente de: Father
 Parcelas: 11
@@ -4850,15 +4834,15 @@ Pagamento esperado: 2850
 Nome: RADSON ALEXANDRE RODRIGUES
 Frequência: Diária
 Valor contrato: 500
-Valor a receber: 510
-Vencimento: 30/11/26
+Valor a receber: 459
+Vencimento: 01/12/26
 Dias vencidos: 0
 Data de registro: 23/11/26
 Cliente de: Jin Woo
 Parcelas: 15
-Parcelas pagas: 5
-Total pago: 255
-Em aberto: 510
+Parcelas pagas: 6
+Total pago: 306
+Em aberto: 459
 Valor parcela: 51
 Multa pagamento atual: 0
 Pagamento esperado: 51
@@ -4868,7 +4852,7 @@ Frequência: Quinzenal
 Valor contrato: 1000
 Valor a receber: 1350
 Vencimento: 12/12/26
-Dias vencidos: -12
+Dias vencidos: -11
 Data de registro: 13/10/26
 Cliente de: Jin Woo
 Juros: 30%
@@ -4884,7 +4868,7 @@ Frequência: Semanal
 Valor contrato: 1000
 Valor a receber: 1210
 Vencimento: 03/12/26
-Dias vencidos: -3
+Dias vencidos: -2
 Data de registro: 15/10/26
 Cliente de: Jin Woo
 Juros: 21%
@@ -4898,47 +4882,47 @@ Pagamento esperado: 210
 Nome: BRENDA DOS SANTOS
 Frequência: Semanal
 Valor contrato: 970
-Valor a receber: 1324
+Valor a receber: 1424
 Vencimento: 28/11/26
-Dias vencidos: 2
+Dias vencidos: 3
 Data de registro: 15/10/26
 Cliente de: Jin Woo
 Juros: 21%
 Vezes pago: 5
 Total pago: 1020
-Multa quitação: 150
+Multa quitação: 250
 Valor juros: 204
-Multa pagamento atual: 160
-Pagamento esperado: 364
+Multa pagamento atual: 200
+Pagamento esperado: 404
 
 Nome: MAILTON CARDOSO PEIXOTO NETO
 Frequência: Semanal
 Valor contrato: 1000
-Valor a receber: 6250
-Vencimento: 29/11/26
-Dias vencidos: 1
+Valor a receber: 6000
+Vencimento: 05/12/26
+Dias vencidos: -4
 Data de registro: 16/10/26
 Cliente de: Jin Woo
 Parcelas: 25
-Parcelas pagas: 0
-Total pago: 0
-Em aberto: 6250
+Parcelas pagas: 1
+Total pago: 250
+Em aberto: 6000
 Valor parcela: 250
-Multa pagamento atual: 80
-Pagamento esperado: 330
+Multa pagamento atual: 0
+Pagamento esperado: 250
 
 Nome: FÁBIO DE SOUZA PROFINO
 Frequência: Diária
 Valor contrato: 900
-Valor a receber: 415
-Vencimento: 30/11/26
+Valor a receber: 332
+Vencimento: 01/12/26
 Dias vencidos: 0
 Data de registro: 29/10/26
 Cliente de: Jin Woo
 Parcelas: 24
-Parcelas pagas: 19
-Total pago: 1577
-Em aberto: 415
+Parcelas pagas: 20
+Total pago: 1660
+Em aberto: 332
 Valor parcela: 83
 Multa pagamento atual: 0
 Pagamento esperado: 83
@@ -4948,167 +4932,39 @@ Frequência: Diária
 Valor contrato: 400
 Valor a receber: 902
 Vencimento: 24/11/26
-Dias vencidos: 5
+Dias vencidos: 6
 Data de registro: 30/10/26
 Cliente de: Jin Woo
-Parcelas: 35
+Parcelas: 37
 Parcelas pagas: 5
 Total pago: 205
 Em aberto: 902
 Valor parcela: 41
 Multa pagamento atual: 160
-Pagamento esperado: 406
-
-Nome: SAMUEL DA COSTA MATOS
-Frequência: Semanal
-Valor contrato: 1000
-Valor a receber: 1860
-Vencimento: 23/11/26
-Dias vencidos: 7
-Data de registro: 31/10/26
-Cliente de: Jin Woo
-Juros: 26%
-Vezes pago: 2
-Total pago: 520
-Multa quitação: 600
-Valor juros: 260
-Multa pagamento atual: 360
-Pagamento esperado: 880
+Pagamento esperado: 447
 
 Nome: FRANCISCO PINHEIRO ARAÚJO
 Frequência: Diária
 Valor contrato: 500
-Valor a receber: 750
-Vencimento: 30/11/26
+Valor a receber: 700
+Vencimento: 01/12/26
 Dias vencidos: 0
 Data de registro: 23/11/26
 Cliente de: Jin Woo
 Parcelas: 20
-Parcelas pagas: 5
-Total pago: 250
-Em aberto: 750
+Parcelas pagas: 6
+Total pago: 300
+Em aberto: 700
 Valor parcela: 50
 Multa pagamento atual: 0
 Pagamento esperado: 50
-
-Nome: ALEX ALDRIN MARINHO ALVES
-Frequência: Semanal
-Valor contrato: 400
-Valor a receber: 604
-Vencimento: 05/12/26
-Dias vencidos: -5
-Data de registro: 04/11/26
-Cliente de: Jin Woo
-Juros: 26%
-Vezes pago: 3
-Total pago: 312
-Multa quitação: 100
-Valor juros: 104
-Multa pagamento atual: 0
-Pagamento esperado: 104
-
-Nome: THAILANY RAFAELA CORDEIRO RODRIGUES_
-Frequência: Semanal
-Valor contrato: 800
-Valor a receber: 1024
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 23/11/26
-Cliente de: Jin Woo
-Juros: 28%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 0
-Valor juros: 224
-Multa pagamento atual: 0
-Pagamento esperado: 224
-
-Nome: JOSE RENATO ARAUJO SANTOS
-Frequência: Semanal
-Valor contrato: 1500
-Valor a receber: 1920
-Vencimento: 01/12/26
-Dias vencidos: -1
-Data de registro: 10/11/26
-Cliente de: Jin Woo
-Juros: 28%
-Vezes pago: 2
-Total pago: 840
-Multa quitação: 0
-Valor juros: 420
-Multa pagamento atual: 0
-Pagamento esperado: 420
-
-Nome: MARIA DE JESUS SOUSA SILVA_
-Frequência: Diária
-Valor contrato: 600
-Valor a receber: 928
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 23/11/26
-Cliente de: Jin Woo
-Parcelas: 20
-Parcelas pagas: 4
-Total pago: 232
-Em aberto: 928
-Valor parcela: 58
-Multa pagamento atual: 0
-Pagamento esperado: 58
-
-Nome: RENILDO MATEUS
-Frequência: Diária
-Valor contrato: 900
-Valor a receber: 1494
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 17/11/26
-Cliente de: Jin Woo
-Parcelas: 22
-Parcelas pagas: 4
-Total pago: 332
-Em aberto: 1494
-Valor parcela: 83
-Multa pagamento atual: 40
-Pagamento esperado: 123
-
-Nome: ALEXSANDER BARBOSA FERREIRA
-Frequência: Semanal
-Valor contrato: 700
-Valor a receber: 897
-Vencimento: 01/12/26
-Dias vencidos: -1
-Data de registro: 13/10/26
-Cliente de: Jin Woo
-Juros: 21%
-Vezes pago: 6
-Total pago: 882
-Multa quitação: 50
-Valor juros: 147
-Multa pagamento atual: 0
-Pagamento esperado: 147
-
-Nome: DAYRON DIEGO LIRA SILVA
-Frequência: Diária
-Valor contrato: 1000
-Valor a receber: 644
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 17/11/26
-Cliente de: Jin Woo
-Parcelas: 15
-Parcelas pagas: 8
-Total pago: 736
-Em aberto: 644
-Valor parcela: 92
-Multa pagamento atual: 0
-Pagamento esperado: 92
 
 Nome: GUILHERME EVANGELISTA DOS SANTOS
 Frequência: Semanal
 Valor contrato: 900
 Valor a receber: 1134
 Vencimento: 05/12/26
-Dias vencidos: -5
+Dias vencidos: -4
 Data de registro: 31/10/26
 Cliente de: Jin Woo
 Juros: 26%
@@ -5119,66 +4975,178 @@ Valor juros: 234
 Multa pagamento atual: 0
 Pagamento esperado: 234
 
-Nome: ANDREI DA SILVA FERREIRA
-Frequência: Diária
-Valor contrato: 600
-Valor a receber: 295
-Vencimento: 30/11/26
+Nome: THAILANY RAFAELA CORDEIRO RODRIGUES_
+Frequência: Semanal
+Valor contrato: 800
+Valor a receber: 1024
+Vencimento: 01/12/26
 Dias vencidos: 0
-Data de registro: 11/11/26
+Data de registro: 23/11/26
 Cliente de: Jin Woo
-Parcelas: 20
-Parcelas pagas: 15
-Total pago: 885
-Em aberto: 295
-Valor parcela: 59
-Multa pagamento atual: 0
-Pagamento esperado: 59
-
-Nome: JORGE MAIKON QUEIROZ DA SILVA_
-Frequência: Diária
-Valor contrato: 500
-Valor a receber: 408
-Vencimento: 30/11/26
-Dias vencidos: 0
-Data de registro: 11/11/26
-Cliente de: Jin Woo
-Parcelas: 17
-Parcelas pagas: 9
-Total pago: 459
-Em aberto: 408
-Valor parcela: 51
+Juros: 28%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 0
+Valor juros: 224
 Multa pagamento atual: 40
-Pagamento esperado: 91
+Pagamento esperado: 264
 
 Nome: PAULO RONIERE COSTA VIEIRA
 Frequência: Diária
 Valor contrato: 1000
-Valor a receber: 936
-Vencimento: 30/11/26
+Valor a receber: 819
+Vencimento: 01/12/26
 Dias vencidos: 0
 Data de registro: 06/11/26
 Cliente de: Jin Woo
 Parcelas: 23
-Parcelas pagas: 15
-Total pago: 1755
-Em aberto: 936
+Parcelas pagas: 16
+Total pago: 1872
+Em aberto: 819
 Valor parcela: 117
 Multa pagamento atual: 0
 Pagamento esperado: 117
 
+Nome: MARIA DE JESUS SOUSA SILVA_
+Frequência: Diária
+Valor contrato: 600
+Valor a receber: 870
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 23/11/26
+Cliente de: Jin Woo
+Parcelas: 20
+Parcelas pagas: 5
+Total pago: 290
+Em aberto: 870
+Valor parcela: 58
+Multa pagamento atual: 0
+Pagamento esperado: 58
+
+Nome: RENILDO MATEUS
+Frequência: Diária
+Valor contrato: 900
+Valor a receber: 1411
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 17/11/26
+Cliente de: Jin Woo
+Parcelas: 22
+Parcelas pagas: 5
+Total pago: 415
+Em aberto: 1411
+Valor parcela: 83
+Multa pagamento atual: 0
+Pagamento esperado: 83
+
+Nome: DAYRON DIEGO LIRA SILVA
+Frequência: Diária
+Valor contrato: 1000
+Valor a receber: 644
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 17/11/26
+Cliente de: Jin Woo
+Parcelas: 15
+Parcelas pagas: 8
+Total pago: 736
+Em aberto: 644
+Valor parcela: 92
+Multa pagamento atual: 40
+Pagamento esperado: 132
+
+Nome: ALEXSANDER BARBOSA FERREIRA
+Frequência: Semanal
+Valor contrato: 700
+Valor a receber: 897
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 13/10/26
+Cliente de: Jin Woo
+Juros: 21%
+Vezes pago: 6
+Total pago: 882
+Multa quitação: 50
+Valor juros: 147
+Multa pagamento atual: 0
+Pagamento esperado: 147
+
+Nome: ANDREI DA SILVA FERREIRA
+Frequência: Diária
+Valor contrato: 600
+Valor a receber: 236
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 11/11/26
+Cliente de: Jin Woo
+Parcelas: 20
+Parcelas pagas: 16
+Total pago: 944
+Em aberto: 236
+Valor parcela: 59
+Multa pagamento atual: 0
+Pagamento esperado: 59
+
+Nome: SAMUEL DA COSTA MATOS
+Frequência: Semanal
+Valor contrato: 1000
+Valor a receber: 1960
+Vencimento: 23/11/26
+Dias vencidos: 8
+Data de registro: 31/10/26
+Cliente de: Jin Woo
+Juros: 26%
+Vezes pago: 2
+Total pago: 520
+Multa quitação: 700
+Valor juros: 260
+Multa pagamento atual: 400
+Pagamento esperado: 920
+
+Nome: JORGE MAIKON QUEIROZ DA SILVA_
+Frequência: Diária
+Valor contrato: 500
+Valor a receber: 459
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 11/11/26
+Cliente de: Jin Woo
+Parcelas: 18
+Parcelas pagas: 9
+Total pago: 459
+Em aberto: 459
+Valor parcela: 51
+Multa pagamento atual: 80
+Pagamento esperado: 131
+
+Nome: JOSE RENATO ARAUJO SANTOS
+Frequência: Semanal
+Valor contrato: 1500
+Valor a receber: 1920
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 10/11/26
+Cliente de: Jin Woo
+Juros: 28%
+Vezes pago: 2
+Total pago: 840
+Multa quitação: 0
+Valor juros: 420
+Multa pagamento atual: 0
+Pagamento esperado: 420
+
 Nome: EDENILSON ROSA
 Frequência: Diária
 Valor contrato: 350
-Valor a receber: 310
-Vencimento: 30/11/26
+Valor a receber: 279
+Vencimento: 01/12/26
 Dias vencidos: 0
 Data de registro: 23/11/26
 Cliente de: Jin Woo
 Parcelas: 15
-Parcelas pagas: 5
-Total pago: 155
-Em aberto: 310
+Parcelas pagas: 6
+Total pago: 186
+Em aberto: 279
 Valor parcela: 31
 Multa pagamento atual: 0
 Pagamento esperado: 31
@@ -5187,7 +5155,7 @@ Nome: JANECY ALVES DE PAULA
 Frequência: Semanal
 Valor contrato: 799
 Valor a receber: 1023
-Vencimento: 30/11/26
+Vencimento: 01/12/26
 Dias vencidos: 0
 Data de registro: 09/11/26
 Cliente de: Jin Woo
@@ -5196,15 +5164,47 @@ Vezes pago: 2
 Total pago: 448
 Multa quitação: 0
 Valor juros: 224
+Multa pagamento atual: 40
+Pagamento esperado: 264
+
+Nome: RODRIGO
+Frequência: Semanal
+Valor contrato: 600
+Valor a receber: 2100
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 18/08/26
+Cliente de: Jin Woo
+Parcelas: 17
+Parcelas pagas: 10
+Total pago: 3000
+Em aberto: 2100
+Valor parcela: 300
 Multa pagamento atual: 0
-Pagamento esperado: 224
+Pagamento esperado: 300
+
+Nome: FRANCISCO FERNANDO DA SILVA SANTOS
+Frequência: Personalizado
+Valor contrato: 996
+Valor a receber: 1253
+Vencimento: 30/09/26
+Dias vencidos: 62
+Data de registro: 07/04/26
+Cliente de: Jin Woo
+Juros: 25.8%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 0
+Valor juros: 2500
+Multa pagamento atual: 0
+Pagamento esperado: 2500
 
 Nome: OSMAR DA CONCEIÇÃO MESQUITA
 Frequência: Mensal
 Valor contrato: 1000
 Valor a receber: 1000
 Vencimento: 16/09/26
-Dias vencidos: 75
+Dias vencidos: 76
 Data de registro: 14/04/26
 Cliente de: Jin Woo
 Parcelas: 5
@@ -5212,47 +5212,31 @@ Parcelas pagas: 3
 Total pago: 1500
 Em aberto: 1000
 Valor parcela: 500
-Multa pagamento atual: 2800
-Pagamento esperado: 4300
+Multa pagamento atual: 2840
+Pagamento esperado: 4340
 
-Nome: PHELIPE PORTTINARY TRINDADE DA SILVA
+Nome: ALEX ALDRIN MARINHO ALVES
 Frequência: Semanal
-Valor contrato: 1500
-Valor a receber: 5100
-Vencimento: 18/09/26
-Dias vencidos: 73
-Data de registro: 15/07/26
+Valor contrato: 400
+Valor a receber: 604
+Vencimento: 05/12/26
+Dias vencidos: -4
+Data de registro: 04/11/26
 Cliente de: Jin Woo
-Parcelas: 34
-Parcelas pagas: 0
-Total pago: 0
-Em aberto: 5100
-Valor parcela: 150
-Multa pagamento atual: 2640
-Pagamento esperado: 4290
-
-Nome: SAMUEL
-Frequência: Diária
-Valor contrato: 350
-Valor a receber: 1950
-Vencimento: 01/09/26
-Dias vencidos: 77
-Data de registro: 18/08/26
-Cliente de: Jin Woo
-Parcelas: 209
-Parcelas pagas: 6
-Total pago: 468
-Em aberto: 1950
-Valor parcela: 78
-Multa pagamento atual: 60
-Pagamento esperado: 6144
+Juros: 26%
+Vezes pago: 3
+Total pago: 312
+Multa quitação: 100
+Valor juros: 104
+Multa pagamento atual: 0
+Pagamento esperado: 104
 
 Nome: KAIQUE DE SOUSA FERREIRA_
 Frequência: Personalizado
 Valor contrato: 700
 Valor a receber: 3500
 Vencimento: 28/11/26
-Dias vencidos: 2
+Dias vencidos: 3
 Data de registro: 05/07/26
 Cliente de: Jin Woo
 Juros: 100%
@@ -5268,7 +5252,7 @@ Frequência: Semanal
 Valor contrato: 998
 Valor a receber: 1355
 Vencimento: 02/12/26
-Dias vencidos: -2
+Dias vencidos: -1
 Data de registro: 15/07/26
 Cliente de: Jin Woo
 Juros: 25.8%
@@ -5282,41 +5266,41 @@ Pagamento esperado: 257
 Nome: MATEUS FERNANDES DA SILVA
 Frequência: Diária
 Valor contrato: 1000
-Valor a receber: 816
-Vencimento: 30/11/26
+Valor a receber: 714
+Vencimento: 01/12/26
 Dias vencidos: 0
 Data de registro: 09/11/26
 Cliente de: Jin Woo
 Parcelas: 18
-Parcelas pagas: 10
-Total pago: 1020
-Em aberto: 816
+Parcelas pagas: 11
+Total pago: 1122
+Em aberto: 714
 Valor parcela: 102
 Multa pagamento atual: 0
 Pagamento esperado: 102
 
-Nome: RODRIGO
-Frequência: Semanal
-Valor contrato: 600
-Valor a receber: 2100
-Vencimento: 01/12/26
-Dias vencidos: -1
+Nome: SAMUEL
+Frequência: Diária
+Valor contrato: 350
+Valor a receber: 1950
+Vencimento: 01/09/26
+Dias vencidos: 78
 Data de registro: 18/08/26
 Cliente de: Jin Woo
-Parcelas: 17
-Parcelas pagas: 10
-Total pago: 3000
-Em aberto: 2100
-Valor parcela: 300
-Multa pagamento atual: 0
-Pagamento esperado: 300
+Parcelas: 211
+Parcelas pagas: 6
+Total pago: 468
+Em aberto: 1950
+Valor parcela: 78
+Multa pagamento atual: 60
+Pagamento esperado: 6222
 
 Nome: FRANCISCO MOTA DOS SANTOS
 Frequência: Diária
 Valor contrato: 500
 Valor a receber: 3000
 Vencimento: 29/11/26
-Dias vencidos: 1
+Dias vencidos: 2
 Data de registro: 14/09/26
 Cliente de: Jin Woo
 Parcelas: 15
@@ -5325,13 +5309,13 @@ Total pago: 0
 Em aberto: 3000
 Valor parcela: 200
 Multa pagamento atual: 0
-Pagamento esperado: 400
+Pagamento esperado: 600
 
 Nome: TIAGO DO NASCIMENTO GONÇALVES_
 Frequência: Diária
 Valor contrato: 900
 Valor a receber: 1176
-Vencimento: 30/11/26
+Vencimento: 01/12/26
 Dias vencidos: 0
 Data de registro: 11/11/26
 Cliente de: Jin Woo
@@ -5340,31 +5324,31 @@ Parcelas pagas: 9
 Total pago: 756
 Em aberto: 1176
 Valor parcela: 84
-Multa pagamento atual: 0
-Pagamento esperado: 84
+Multa pagamento atual: 40
+Pagamento esperado: 124
 
-Nome: FRANCISCO FERNANDO DA SILVA SANTOS
-Frequência: Personalizado
-Valor contrato: 996
-Valor a receber: 1253
-Vencimento: 30/09/26
-Dias vencidos: 61
-Data de registro: 07/04/26
+Nome: PHELIPE PORTTINARY TRINDADE DA SILVA
+Frequência: Semanal
+Valor contrato: 1500
+Valor a receber: 5100
+Vencimento: 18/09/26
+Dias vencidos: 74
+Data de registro: 15/07/26
 Cliente de: Jin Woo
-Juros: 25.8%
-Vezes pago: 0
+Parcelas: 34
+Parcelas pagas: 0
 Total pago: 0
-Multa quitação: 0
-Valor juros: 2500
-Multa pagamento atual: 0
-Pagamento esperado: 2500
+Em aberto: 5100
+Valor parcela: 150
+Multa pagamento atual: 2680
+Pagamento esperado: 4330
 
 Nome: RICARDO DA SILVA COSTA
 Frequência: Personalizado
 Valor contrato: 350
 Valor a receber: 700
 Vencimento: 20/11/26
-Dias vencidos: 10
+Dias vencidos: 11
 Data de registro: 09/11/26
 Cliente de: Jin Woo
 Juros: 100%
@@ -5380,7 +5364,7 @@ Frequência: Semanal
 Valor contrato: 1500
 Valor a receber: 2020
 Vencimento: 26/09/26
-Dias vencidos: 65
+Dias vencidos: 66
 Data de registro: 15/08/26
 Cliente de: Mother
 Juros: 34.65%
@@ -5396,7 +5380,7 @@ Frequência: Semanal
 Valor contrato: 2185
 Valor a receber: 2250
 Vencimento: 26/09/26
-Dias vencidos: 65
+Dias vencidos: 66
 Data de registro: 08/05/26
 Cliente de: Mother
 Parcelas: 18
@@ -5408,11 +5392,59 @@ Multa pagamento atual: 60
 Pagamento esperado: 2560
 
 Nome: ADYS MECKSON SILVA
+Frequência: Diária
+Valor contrato: 600
+Valor a receber: 854
+Vencimento: 28/09/26
+Dias vencidos: 55
+Data de registro: 21/09/26
+Cliente de: Mother
+Parcelas: 16
+Parcelas pagas: 2
+Total pago: 122
+Em aberto: 854
+Valor parcela: 61
+Multa pagamento atual: 30
+Pagamento esperado: 3446
+
+Nome: ADYS MECKSON SILVA
+Frequência: Diária
+Valor contrato: 1000
+Valor a receber: 913
+Vencimento: 01/10/26
+Dias vencidos: 52
+Data de registro: 12/09/26
+Cliente de: Mother
+Parcelas: 21
+Parcelas pagas: 10
+Total pago: 830
+Em aberto: 913
+Valor parcela: 83
+Multa pagamento atual: 120
+Pagamento esperado: 4519
+
+Nome: ADYS MECKSON SILVA
+Frequência: Semanal
+Valor contrato: 960
+Valor a receber: 8750
+Vencimento: 30/09/26
+Dias vencidos: 62
+Data de registro: 13/02/26
+Cliente de: Mother
+Parcelas: 40
+Parcelas pagas: 5
+Total pago: 1250
+Em aberto: 8750
+Valor parcela: 250
+Multa pagamento atual: 330
+Pagamento esperado: 2580
+
+Nome: ADYS MECKSON SILVA
 Frequência: Semanal
 Valor contrato: 312
 Valor a receber: 846
 Vencimento: 03/10/26
-Dias vencidos: 58
+Dias vencidos: 59
 Data de registro: 07/05/26
 Cliente de: Mother
 Juros: 27%
@@ -5425,42 +5457,26 @@ Pagamento esperado: 966
 
 Nome: ADYS MECKSON SILVA
 Frequência: Diária
-Valor contrato: 600
-Valor a receber: 854
-Vencimento: 28/09/26
-Dias vencidos: 54
-Data de registro: 21/09/26
-Cliente de: Mother
-Parcelas: 16
-Parcelas pagas: 2
-Total pago: 122
-Em aberto: 854
-Valor parcela: 61
-Multa pagamento atual: 30
-Pagamento esperado: 3385
-
-Nome: ADYS MECKSON SILVA
-Frequência: Diária
 Valor contrato: 1000
-Valor a receber: 913
-Vencimento: 01/10/26
-Dias vencidos: 51
-Data de registro: 12/09/26
+Valor a receber: 992
+Vencimento: 26/09/26
+Dias vencidos: 56
+Data de registro: 05/09/26
 Cliente de: Mother
-Parcelas: 21
-Parcelas pagas: 10
-Total pago: 830
-Em aberto: 913
-Valor parcela: 83
-Multa pagamento atual: 120
-Pagamento esperado: 4436
+Parcelas: 20
+Parcelas pagas: 12
+Total pago: 1488
+Em aberto: 992
+Valor parcela: 124
+Multa pagamento atual: 4
+Pagamento esperado: 7072
 
 Nome: ADYS MECKSON SILVA
 Frequência: Semanal
 Valor contrato: 600
 Valor a receber: 958
 Vencimento: 27/09/26
-Dias vencidos: 64
+Dias vencidos: 65
 Data de registro: 04/06/26
 Cliente de: Mother
 Juros: 26.32%
@@ -5471,44 +5487,12 @@ Valor juros: 158
 Multa pagamento atual: -30
 Pagamento esperado: 1550
 
-Nome: ADYS MECKSON SILVA
-Frequência: Semanal
-Valor contrato: 960
-Valor a receber: 8750
-Vencimento: 30/09/26
-Dias vencidos: 61
-Data de registro: 13/02/26
-Cliente de: Mother
-Parcelas: 40
-Parcelas pagas: 5
-Total pago: 1250
-Em aberto: 8750
-Valor parcela: 250
-Multa pagamento atual: 330
-Pagamento esperado: 2580
-
-Nome: ADYS MECKSON SILVA
-Frequência: Diária
-Valor contrato: 1000
-Valor a receber: 992
-Vencimento: 26/09/26
-Dias vencidos: 55
-Data de registro: 05/09/26
-Cliente de: Mother
-Parcelas: 20
-Parcelas pagas: 12
-Total pago: 1488
-Em aberto: 992
-Valor parcela: 124
-Multa pagamento atual: 4
-Pagamento esperado: 6948
-
 Nome: ALTENIZA MESQUITA DE ALMEIDA
 Frequência: Personalizado
 Valor contrato: 2000
 Valor a receber: 6000
 Vencimento: 27/09/25
-Dias vencidos: 429
+Dias vencidos: 430
 Data de registro: 13/08/25
 Cliente de: Quitações Beiço
 Juros: 100%
@@ -5524,7 +5508,7 @@ Frequência: Personalizado
 Valor contrato: 1000
 Valor a receber: 2000
 Vencimento: 22/10/25
-Dias vencidos: 404
+Dias vencidos: 405
 Data de registro: 19/08/25
 Cliente de: Quitações Beiço
 Juros: 100%
@@ -5540,7 +5524,7 @@ Frequência: Personalizado
 Valor contrato: 1000
 Valor a receber: 6000
 Vencimento: 02/09/25
-Dias vencidos: 454
+Dias vencidos: 455
 Data de registro: 16/08/25
 Cliente de: Quitações Beiço
 Juros: 36%
@@ -5556,7 +5540,7 @@ Frequência: Personalizado
 Valor contrato: 600
 Valor a receber: 1500
 Vencimento: 08/11/25
-Dias vencidos: 387
+Dias vencidos: 388
 Data de registro: 16/09/25
 Cliente de: Quitações Beiço
 Juros: 100%
@@ -5572,7 +5556,7 @@ Frequência: Diária
 Valor contrato: 700
 Valor a receber: 990
 Vencimento: 21/01/26
-Dias vencidos: 268
+Dias vencidos: 269
 Data de registro: 03/12/25
 Cliente de: Quitações Beiço
 Parcelas: 17
@@ -5581,14 +5565,14 @@ Total pago: 540
 Em aberto: 990
 Valor parcela: 90
 Multa pagamento atual: 10
-Pagamento esperado: 24220
+Pagamento esperado: 24310
 
 Nome: DAILTON SILVA SALGADO
 Frequência: Personalizado
 Valor contrato: 500
 Valor a receber: 1000
 Vencimento: 25/07/25
-Dias vencidos: 493
+Dias vencidos: 494
 Data de registro: 24/07/25
 Cliente de: Quitações Beiço
 Juros: 100%
@@ -5604,7 +5588,7 @@ Frequência: Personalizado
 Valor contrato: 1000
 Valor a receber: 3500
 Vencimento: 01/11/25
-Dias vencidos: 394
+Dias vencidos: 395
 Data de registro: 21/07/25
 Cliente de: Quitações Beiço
 Juros: 100%
@@ -5620,7 +5604,7 @@ Frequência: Personalizado
 Valor contrato: 1000
 Valor a receber: 12000
 Vencimento: 14/07/25
-Dias vencidos: 504
+Dias vencidos: 505
 Data de registro: 14/07/25
 Cliente de: Quitações Beiço
 Juros: 100%
@@ -5631,60 +5615,12 @@ Valor juros: 12000
 Multa pagamento atual: 10
 Pagamento esperado: 12010
 
-Nome: GABRIELA DUARTE DE AQUINO
-Frequência: Personalizado
-Valor contrato: 1000
-Valor a receber: 4900
-Vencimento: 30/10/25
-Dias vencidos: 396
-Data de registro: 23/07/25
-Cliente de: Quitações Santos
-Juros: 100%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 3900
-Valor juros: 1000
-Multa pagamento atual: 160
-Pagamento esperado: 1160
-
-Nome: WESLEY SILVA PEREIRA
-Frequência: Personalizado
-Valor contrato: 1400
-Valor a receber: 4450
-Vencimento: 26/11/25
-Dias vencidos: 369
-Data de registro: 05/08/25
-Cliente de: Quitações Santos
-Juros: 100%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 1650
-Valor juros: 5000
-Multa pagamento atual: 10
-Pagamento esperado: 5010
-
-Nome: EVERTON COSTA DE SOUZA
-Frequência: Personalizado
-Valor contrato: 1000
-Valor a receber: 5000
-Vencimento: 09/05/26
-Dias vencidos: 205
-Data de registro: 02/05/26
-Cliente de: Quitações Santos
-Parcelas: 8
-Parcelas pagas: 0
-Total pago: 0
-Em aberto: 5000
-Valor parcela: 5000
-Multa pagamento atual: 0
-Pagamento esperado: 5000
-
 Nome: SKARLEN MARIA DA SILVA
 Frequência: Personalizado
 Valor contrato: 500
 Valor a receber: 2275
 Vencimento: 21/08/25
-Dias vencidos: 466
+Dias vencidos: 467
 Data de registro: 14/08/25
 Cliente de: Quitações Santos
 Juros: 25%
@@ -5700,7 +5636,7 @@ Frequência: Personalizado
 Valor contrato: 1000
 Valor a receber: 2900
 Vencimento: 22/08/25
-Dias vencidos: 465
+Dias vencidos: 466
 Data de registro: 15/08/25
 Cliente de: Quitações Santos
 Juros: 25%
@@ -5711,28 +5647,60 @@ Valor juros: 7000
 Multa pagamento atual: 10
 Pagamento esperado: 7010
 
-Nome: DIADORIM RIBEIRO DA SILVA
+Nome: WESLEY SILVA PEREIRA
 Frequência: Personalizado
-Valor contrato: 500
-Valor a receber: 5320
-Vencimento: 13/09/25
-Dias vencidos: 443
-Data de registro: 06/09/25
+Valor contrato: 1400
+Valor a receber: 4450
+Vencimento: 26/11/25
+Dias vencidos: 370
+Data de registro: 05/08/25
 Cliente de: Quitações Santos
-Juros: 34%
+Juros: 100%
 Vezes pago: 0
 Total pago: 0
-Multa quitação: 4650
-Valor juros: 3000
+Multa quitação: 1650
+Valor juros: 5000
 Multa pagamento atual: 10
-Pagamento esperado: 3010
+Pagamento esperado: 5010
+
+Nome: GABRIELA DUARTE DE AQUINO
+Frequência: Personalizado
+Valor contrato: 1000
+Valor a receber: 4900
+Vencimento: 30/10/25
+Dias vencidos: 397
+Data de registro: 23/07/25
+Cliente de: Quitações Santos
+Juros: 100%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 3900
+Valor juros: 1000
+Multa pagamento atual: 160
+Pagamento esperado: 1160
+
+Nome: FELIPE JOSE DO NASCIMENTO FERREIRA
+Frequência: Personalizado
+Valor contrato: 500
+Valor a receber: 2650
+Vencimento: 08/09/25
+Dias vencidos: 449
+Data de registro: 07/09/25
+Cliente de: Quitações Santos
+Juros: 100%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 1650
+Valor juros: 8000
+Multa pagamento atual: 10
+Pagamento esperado: 8010
 
 Nome: CARLOS AUGUSTO CARDOSO FILHO_
 Frequência: Diária
 Valor contrato: 1000
 Valor a receber: 2000
 Vencimento: 30/06/26
-Dias vencidos: 131
+Dias vencidos: 132
 Data de registro: 10/06/26
 Cliente de: Quitações Santos
 Juros: 100%
@@ -5741,46 +5709,14 @@ Total pago: 27500
 Multa quitação: 0
 Valor juros: 2500
 Multa pagamento atual: 30
-Pagamento esperado: 330030
-
-Nome: ANGEL DA SILVA MOTA
-Frequência: Personalizado
-Valor contrato: 500
-Valor a receber: 1000
-Vencimento: 25/04/26
-Dias vencidos: 219
-Data de registro: 25/03/26
-Cliente de: Quitações Santos
-Juros: 100%
-Vezes pago: 21
-Total pago: 42000
-Multa quitação: 0
-Valor juros: 2000
-Multa pagamento atual: 15
-Pagamento esperado: 2015
-
-Nome: ALINE BARRETO DE FREITAS
-Frequência: Personalizado
-Valor contrato: 700
-Valor a receber: 2000
-Vencimento: 02/02/26
-Dias vencidos: 301
-Data de registro: 15/07/25
-Cliente de: Quitações Santos
-Juros: 40%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 0
-Valor juros: 2000
-Multa pagamento atual: 10
-Pagamento esperado: 2010
+Pagamento esperado: 332530
 
 Nome: ORLANY DE SOUZA ALVES
 Frequência: Personalizado
 Valor contrato: 1000
 Valor a receber: 2900
 Vencimento: 10/09/25
-Dias vencidos: 446
+Dias vencidos: 447
 Data de registro: 28/07/25
 Cliente de: Quitações Santos
 Juros: 25%
@@ -5791,28 +5727,92 @@ Valor juros: 6000
 Multa pagamento atual: 10
 Pagamento esperado: 6010
 
-Nome: GARDNER TAAT GOMES
+Nome: ALINE BARRETO DE FREITAS
+Frequência: Personalizado
+Valor contrato: 700
+Valor a receber: 2000
+Vencimento: 02/02/26
+Dias vencidos: 302
+Data de registro: 15/07/25
+Cliente de: Quitações Santos
+Juros: 40%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 0
+Valor juros: 2000
+Multa pagamento atual: 10
+Pagamento esperado: 2010
+
+Nome: ANGEL DA SILVA MOTA
+Frequência: Personalizado
+Valor contrato: 500
+Valor a receber: 1000
+Vencimento: 25/04/26
+Dias vencidos: 220
+Data de registro: 25/03/26
+Cliente de: Quitações Santos
+Juros: 100%
+Vezes pago: 21
+Total pago: 42000
+Multa quitação: 0
+Valor juros: 2000
+Multa pagamento atual: 15
+Pagamento esperado: 2015
+
+Nome: EVERTON COSTA DE SOUZA
 Frequência: Personalizado
 Valor contrato: 1000
-Valor a receber: 2900
-Vencimento: 29/11/25
-Dias vencidos: 366
-Data de registro: 15/09/25
+Valor a receber: 5000
+Vencimento: 09/05/26
+Dias vencidos: 206
+Data de registro: 02/05/26
 Cliente de: Quitações Santos
-Juros: 25%
+Parcelas: 8
+Parcelas pagas: 0
+Total pago: 0
+Em aberto: 5000
+Valor parcela: 5000
+Multa pagamento atual: 0
+Pagamento esperado: 5000
+
+Nome: WANDRILL DE ALBUQUERQUE OLIVEIRA
+Frequência: Personalizado
+Valor contrato: 700
+Valor a receber: 3050
+Vencimento: 23/09/25
+Dias vencidos: 434
+Data de registro: 18/09/25
+Cliente de: Quitações Santos
+Juros: 100%
 Vezes pago: 0
 Total pago: 0
 Multa quitação: 1650
-Valor juros: 3000
+Valor juros: 7000
 Multa pagamento atual: 10
-Pagamento esperado: 3010
+Pagamento esperado: 7010
+
+Nome: ANTONIO CALVACANTE QUEIROZ NETO
+Frequência: Personalizado
+Valor contrato: 1000
+Valor a receber: 1000
+Vencimento: 16/03/26
+Dias vencidos: 260
+Data de registro: 04/02/26
+Cliente de: Quitações Santos
+Juros: 100%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 0
+Valor juros: 1000
+Multa pagamento atual: 10
+Pagamento esperado: 1010
 
 Nome: JERDESON DA SILVA BARBOSA
 Frequência: Personalizado
 Valor contrato: 1000
 Valor a receber: 0
 Vencimento: 11/01/26
-Dias vencidos: 323
+Dias vencidos: 324
 Data de registro: 07/01/26
 Cliente de: Quitações Santos
 Parcelas: 18
@@ -5828,7 +5828,7 @@ Frequência: Personalizado
 Valor contrato: 3200
 Valor a receber: 6950
 Vencimento: 03/05/26
-Dias vencidos: 211
+Dias vencidos: 212
 Data de registro: 02/04/26
 Cliente de: Quitações Santos
 Juros: 35.95%
@@ -5844,7 +5844,7 @@ Frequência: Personalizado
 Valor contrato: 541
 Valor a receber: 1633
 Vencimento: 24/03/26
-Dias vencidos: 251
+Dias vencidos: 252
 Data de registro: 17/03/26
 Cliente de: Quitações Santos
 Juros: 26.3%
@@ -5860,7 +5860,7 @@ Frequência: Personalizado
 Valor contrato: 500
 Valor a receber: 4775
 Vencimento: 19/04/26
-Dias vencidos: 225
+Dias vencidos: 226
 Data de registro: 17/03/26
 Cliente de: Quitações Santos
 Juros: 45%
@@ -5871,12 +5871,28 @@ Valor juros: 1500
 Multa pagamento atual: 525
 Pagamento esperado: 2025
 
+Nome: AXEL AHDREL DA GAMA NUNES
+Frequência: Personalizado
+Valor contrato: 350
+Valor a receber: 1200
+Vencimento: 01/01/26
+Dias vencidos: 334
+Data de registro: 26/12/25
+Cliente de: Quitações Santos
+Juros: 100%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 0
+Valor juros: 1200
+Multa pagamento atual: 10
+Pagamento esperado: 1210
+
 Nome: WILDESON NEVES SILVA
 Frequência: Personalizado
 Valor contrato: 500
 Valor a receber: 2650
 Vencimento: 01/12/25
-Dias vencidos: 364
+Dias vencidos: 365
 Data de registro: 15/11/25
 Cliente de: Quitações Santos
 Juros: 100%
@@ -5892,7 +5908,7 @@ Frequência: Personalizado
 Valor contrato: 1000
 Valor a receber: 3150
 Vencimento: 05/01/26
-Dias vencidos: 329
+Dias vencidos: 330
 Data de registro: 01/11/25
 Cliente de: Quitações Santos
 Juros: 100%
@@ -5903,124 +5919,12 @@ Valor juros: 3000
 Multa pagamento atual: 10
 Pagamento esperado: 3010
 
-Nome: Francisco Charles Valente De Andrade
-Frequência: Personalizado
-Valor contrato: 1000
-Valor a receber: 3500
-Vencimento: 08/12/25
-Dias vencidos: 357
-Data de registro: 25/10/25
-Cliente de: Quitações Santos
-Juros: 100%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 1050
-Valor juros: 3500
-Multa pagamento atual: 10
-Pagamento esperado: 3510
-
-Nome: Zuriel Mota Ferreira
-Frequência: Personalizado
-Valor contrato: 0
-Valor a receber: 5950
-Vencimento: 30/08/25
-Dias vencidos: 457
-Data de registro: 22/09/25
-Cliente de: Quitações Santos
-Juros: 100%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 4650
-Valor juros: 1
-Multa pagamento atual: 10
-Pagamento esperado: 11
-
-Nome: Shelziane Coelho Batista
-Frequência: Personalizado
-Valor contrato: 800
-Valor a receber: 920
-Vencimento: 24/12/25
-Dias vencidos: 341
-Data de registro: 28/07/25
-Cliente de: Quitações Santos
-Juros: 15%
-Vezes pago: 10
-Total pago: 20000
-Multa quitação: 0
-Valor juros: 2000
-Multa pagamento atual: -30
-Pagamento esperado: 1970
-
-Nome: WANDRILL DE ALBUQUERQUE OLIVEIRA
-Frequência: Personalizado
-Valor contrato: 700
-Valor a receber: 3050
-Vencimento: 23/09/25
-Dias vencidos: 433
-Data de registro: 18/09/25
-Cliente de: Quitações Santos
-Juros: 100%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 1650
-Valor juros: 7000
-Multa pagamento atual: 10
-Pagamento esperado: 7010
-
-Nome: RAMON BARBOSA AMARAL
-Frequência: Personalizado
-Valor contrato: 1000
-Valor a receber: 0
-Vencimento: 16/12/25
-Dias vencidos: 349
-Data de registro: 19/08/25
-Cliente de: Quitações Santos
-Parcelas: 16
-Parcelas pagas: 0
-Total pago: 0
-Em aberto: 0
-Valor parcela: 5000
-Multa pagamento atual: 10
-Pagamento esperado: 5010
-
-Nome: FELIPE JOSE DO NASCIMENTO FERREIRA
-Frequência: Personalizado
-Valor contrato: 500
-Valor a receber: 2650
-Vencimento: 08/09/25
-Dias vencidos: 448
-Data de registro: 07/09/25
-Cliente de: Quitações Santos
-Juros: 100%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 1650
-Valor juros: 8000
-Multa pagamento atual: 10
-Pagamento esperado: 8010
-
-Nome: ANTONIO CALVACANTE QUEIROZ NETO
-Frequência: Personalizado
-Valor contrato: 1000
-Valor a receber: 1000
-Vencimento: 16/03/26
-Dias vencidos: 259
-Data de registro: 04/02/26
-Cliente de: Quitações Santos
-Juros: 100%
-Vezes pago: 0
-Total pago: 0
-Multa quitação: 0
-Valor juros: 1000
-Multa pagamento atual: 10
-Pagamento esperado: 1010
-
 Nome: THAYLAN PEREIRA DE MELO_
 Frequência: Personalizado
 Valor contrato: 1500
 Valor a receber: 4650
 Vencimento: 05/09/25
-Dias vencidos: 451
+Dias vencidos: 452
 Data de registro: 24/08/25
 Cliente de: Quitações Santos
 Juros: 100%
@@ -6031,28 +5935,92 @@ Valor juros: 6000
 Multa pagamento atual: 10
 Pagamento esperado: 6010
 
-Nome: AXEL AHDREL DA GAMA NUNES
+Nome: Zuriel Mota Ferreira
 Frequência: Personalizado
-Valor contrato: 350
-Valor a receber: 1200
-Vencimento: 01/01/26
-Dias vencidos: 333
-Data de registro: 26/12/25
+Valor contrato: 0
+Valor a receber: 5950
+Vencimento: 30/08/25
+Dias vencidos: 458
+Data de registro: 22/09/25
 Cliente de: Quitações Santos
 Juros: 100%
 Vezes pago: 0
 Total pago: 0
-Multa quitação: 0
-Valor juros: 1200
+Multa quitação: 4650
+Valor juros: 1
 Multa pagamento atual: 10
-Pagamento esperado: 1210
+Pagamento esperado: 11
+
+Nome: RAMON BARBOSA AMARAL
+Frequência: Personalizado
+Valor contrato: 1000
+Valor a receber: 0
+Vencimento: 16/12/25
+Dias vencidos: 350
+Data de registro: 19/08/25
+Cliente de: Quitações Santos
+Parcelas: 16
+Parcelas pagas: 0
+Total pago: 0
+Em aberto: 0
+Valor parcela: 5000
+Multa pagamento atual: 10
+Pagamento esperado: 5010
+
+Nome: GARDNER TAAT GOMES
+Frequência: Personalizado
+Valor contrato: 1000
+Valor a receber: 2900
+Vencimento: 29/11/25
+Dias vencidos: 367
+Data de registro: 15/09/25
+Cliente de: Quitações Santos
+Juros: 25%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 1650
+Valor juros: 3000
+Multa pagamento atual: 10
+Pagamento esperado: 3010
+
+Nome: DIADORIM RIBEIRO DA SILVA
+Frequência: Personalizado
+Valor contrato: 500
+Valor a receber: 5320
+Vencimento: 13/09/25
+Dias vencidos: 444
+Data de registro: 06/09/25
+Cliente de: Quitações Santos
+Juros: 34%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 4650
+Valor juros: 3000
+Multa pagamento atual: 10
+Pagamento esperado: 3010
+
+Nome: Shelziane Coelho Batista
+Frequência: Personalizado
+Valor contrato: 800
+Valor a receber: 920
+Vencimento: 24/12/25
+Dias vencidos: 342
+Data de registro: 28/07/25
+Cliente de: Quitações Santos
+Juros: 15%
+Vezes pago: 10
+Total pago: 20000
+Multa quitação: 0
+Valor juros: 2000
+Multa pagamento atual: -30
+Pagamento esperado: 1970
 
 Nome: AMBROSI CANDALLO
 Frequência: Personalizado
 Valor contrato: 800
 Valor a receber: 1620
 Vencimento: 22/01/26
-Dias vencidos: 312
+Dias vencidos: 313
 Data de registro: 23/07/25
 Cliente de: Quitações Santos
 Juros: 15%
@@ -6063,12 +6031,44 @@ Valor juros: 1500
 Multa pagamento atual: 10
 Pagamento esperado: 1510
 
+Nome: Francisco Charles Valente De Andrade
+Frequência: Personalizado
+Valor contrato: 1000
+Valor a receber: 3500
+Vencimento: 08/12/25
+Dias vencidos: 358
+Data de registro: 25/10/25
+Cliente de: Quitações Santos
+Juros: 100%
+Vezes pago: 0
+Total pago: 0
+Multa quitação: 1050
+Valor juros: 3500
+Multa pagamento atual: 10
+Pagamento esperado: 3510
+
+Nome: JANDSON COLARES DIAS
+Frequência: Semanal
+Valor contrato: 700
+Valor a receber: 1125
+Vencimento: 01/12/26
+Dias vencidos: 0
+Data de registro: 16/09/25
+Cliente de: Sysjuros
+Juros: 25%
+Vezes pago: 62
+Total pago: 10850
+Multa quitação: 250
+Valor juros: 175
+Multa pagamento atual: 0
+Pagamento esperado: 175
+
 Nome: CARLISON FERREIRA DA SILVA
 Frequência: Semanal
 Valor contrato: 1000
 Valor a receber: 6200
 Vencimento: 03/12/26
-Dias vencidos: -3
+Dias vencidos: -2
 Data de registro: 04/08/25
 Cliente de: Sysjuros
 Parcelas: 120
@@ -6084,7 +6084,7 @@ Frequência: Semanal
 Valor contrato: 1000
 Valor a receber: 1150
 Vencimento: 03/12/26
-Dias vencidos: -3
+Dias vencidos: -2
 Data de registro: 23/07/25
 Cliente de: Sysjuros
 Juros: 15%
@@ -6095,28 +6095,12 @@ Valor juros: 150
 Multa pagamento atual: 0
 Pagamento esperado: 150
 
-Nome: DARLYSON SILVA DA SILVA
-Frequência: Semanal
-Valor contrato: 1000
-Valor a receber: 2000
-Vencimento: 25/11/26
-Dias vencidos: 5
-Data de registro: 23/07/25
-Cliente de: Sysjuros
-Juros: 15%
-Vezes pago: 70
-Total pago: 10500
-Multa quitação: 850
-Valor juros: 150
-Multa pagamento atual: 280
-Pagamento esperado: 430
-
 Nome: Erica Carvalho Macedo
 Frequência: Semanal
 Valor contrato: 800
 Valor a receber: 1920
 Vencimento: 04/12/26
-Dias vencidos: -4
+Dias vencidos: -3
 Data de registro: 23/07/25
 Cliente de: Sysjuros
 Juros: 15%
@@ -6132,7 +6116,7 @@ Frequência: Semanal
 Valor contrato: 520
 Valor a receber: 1600
 Vencimento: 30/11/26
-Dias vencidos: 0
+Dias vencidos: 1
 Data de registro: 23/07/25
 Cliente de: Sysjuros
 Parcelas: 15
@@ -6140,31 +6124,15 @@ Parcelas pagas: 7
 Total pago: 1400
 Em aberto: 1600
 Valor parcela: 200
-Multa pagamento atual: 140
-Pagamento esperado: 340
-
-Nome: JANDSON COLARES DIAS
-Frequência: Semanal
-Valor contrato: 700
-Valor a receber: 1125
-Vencimento: 01/12/26
-Dias vencidos: -1
-Data de registro: 16/09/25
-Cliente de: Sysjuros
-Juros: 25%
-Vezes pago: 62
-Total pago: 10850
-Multa quitação: 250
-Valor juros: 175
-Multa pagamento atual: 0
-Pagamento esperado: 175
+Multa pagamento atual: 180
+Pagamento esperado: 380
 
 Nome: ANLTO20
 Frequência: Semanal
 Valor contrato: 900
 Valor a receber: 1850
 Vencimento: 28/07/84
-Dias vencidos: -21060
+Dias vencidos: -21059
 Data de registro: 28/07/06
 Cliente de: Teste
 Juros: 100%
